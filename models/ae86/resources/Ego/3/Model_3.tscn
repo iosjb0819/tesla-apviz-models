@@ -1,0 +1,928 @@
+[gd_scene load_steps=68 format=2]
+[ext_resource path="res://mobile/scripts/Vehicles/Model_3.gd" type="Script" id=1]
+[ext_resource path="res://mobile/materials/airflow.material" type="Material" id=2]
+[ext_resource path="res://mobile/scripts/Airflow.gd" type="Script" id=3]
+[ext_resource path="res://mobile/scripts/Marker.gd" type="Script" id=4]
+[ext_resource path="res://mobile/materials/defrost_front.material" type="Material" id=5]
+[ext_resource path="res://mobile/materials/defrost_rear_3.material" type="Material" id=6]
+[ext_resource path="res://mobile/scripts/DefrostFront.gd" type="Script" id=7]
+[ext_resource path="res://mobile/scripts/DefrostRear.gd" type="Script" id=8]
+[ext_resource path="res://misc_geom/Plate_Viewport.tscn" type="PackedScene" id=9]
+[ext_resource path="res://scripts/ChargePortLED.gd" type="Script" id=10]
+[ext_resource path="res://Ego/3/Chargeport.material" type="Material" id=11]
+[ext_resource path="res://Ego/3/Objects/Headlights_Projections.obj" type="ArrayMesh" id=12]
+[ext_resource path="res://Ego/3/Objects/Stoplights_Projections.obj" type="ArrayMesh" id=13]
+[ext_resource path="res://Ego/3/Headlights_Projection.material" type="Material" id=14]
+[ext_resource path="res://Ego/3/Stoplights_Projection.material" type="Material" id=15]
+[ext_resource path="res://Ego/AE86/Brakes_F.tscn" type="PackedScene" id=16]
+[ext_resource path="res://Ego/AE86/Brakes_R.tscn" type="PackedScene" id=17]
+[ext_resource path="res://Ego/AE86/Meshes/Empty.tres" type="ArrayMesh" id=18]
+[ext_resource path="res://Ego/AE86/Meshes/Body.tres" type="ArrayMesh" id=19]
+[ext_resource path="res://Ego/AE86/Meshes/DRL.tres" type="ArrayMesh" id=20]
+[ext_resource path="res://Ego/AE86/Meshes/Floor.tres" type="ArrayMesh" id=21]
+[ext_resource path="res://Ego/AE86/Meshes/Headlights.tres" type="ArrayMesh" id=22]
+[ext_resource path="res://Ego/AE86/Meshes/Turn_FL.tres" type="ArrayMesh" id=23]
+[ext_resource path="res://Ego/AE86/Meshes/Turn_FR.tres" type="ArrayMesh" id=24]
+[ext_resource path="res://Ego/AE86/Meshes/ParkLights.tres" type="ArrayMesh" id=25]
+[ext_resource path="res://Ego/AE86/Meshes/Brake_Center.tres" type="ArrayMesh" id=26]
+[ext_resource path="res://Ego/AE86/Meshes/Brake_L.tres" type="ArrayMesh" id=27]
+[ext_resource path="res://Ego/AE86/Meshes/Brake_R.tres" type="ArrayMesh" id=28]
+[ext_resource path="res://Ego/AE86/Meshes/Brake_All.tres" type="ArrayMesh" id=29]
+[ext_resource path="res://Ego/AE86/Meshes/TailBar_L.tres" type="ArrayMesh" id=30]
+[ext_resource path="res://Ego/AE86/Meshes/TailBar_R.tres" type="ArrayMesh" id=31]
+[ext_resource path="res://Ego/AE86/Meshes/HeadlightsRear.tres" type="ArrayMesh" id=32]
+[ext_resource path="res://Ego/AE86/Meshes/LightsTrunk.tres" type="ArrayMesh" id=33]
+[ext_resource path="res://Ego/AE86/Meshes/Mirror_L.tres" type="ArrayMesh" id=34]
+[ext_resource path="res://Ego/AE86/Meshes/Door_LF.tres" type="ArrayMesh" id=35]
+[ext_resource path="res://Ego/AE86/Meshes/Window_LF.tres" type="ArrayMesh" id=36]
+[ext_resource path="res://Ego/AE86/Meshes/Mirror_R.tres" type="ArrayMesh" id=37]
+[ext_resource path="res://Ego/AE86/Meshes/Door_RF.tres" type="ArrayMesh" id=38]
+[ext_resource path="res://Ego/AE86/Meshes/Window_RF.tres" type="ArrayMesh" id=39]
+[ext_resource path="res://Ego/AE86/Meshes/Door_LR.tres" type="ArrayMesh" id=40]
+[ext_resource path="res://Ego/AE86/Meshes/Window_LR.tres" type="ArrayMesh" id=41]
+[ext_resource path="res://Ego/AE86/Meshes/Door_RR.tres" type="ArrayMesh" id=42]
+[ext_resource path="res://Ego/AE86/Meshes/Window_RR.tres" type="ArrayMesh" id=43]
+[ext_resource path="res://Ego/AE86/Meshes/Hood.tres" type="ArrayMesh" id=44]
+[ext_resource path="res://Ego/AE86/Meshes/ChargeCap.tres" type="ArrayMesh" id=45]
+[ext_resource path="res://Ego/AE86/Meshes/FogRear_L.tres" type="ArrayMesh" id=46]
+[ext_resource path="res://Ego/AE86/Meshes/FogRear_R.tres" type="ArrayMesh" id=47]
+[ext_resource path="res://Ego/AE86/Meshes/Reverse_L.tres" type="ArrayMesh" id=48]
+[ext_resource path="res://Ego/AE86/Meshes/Reverse_R.tres" type="ArrayMesh" id=49]
+[ext_resource path="res://Ego/AE86/Meshes/Trunk.tres" type="ArrayMesh" id=50]
+[ext_resource path="res://Ego/AE86/Meshes/ChargeportLight.tres" type="ArrayMesh" id=51]
+[ext_resource path="res://Ego/AE86/Meshes/FogFront.tres" type="ArrayMesh" id=52]
+
+[sub_resource type="BoxShape" id=1]
+extents = Vector3( 0.1, 0.1, 0.1 )
+
+[sub_resource type="QuadMesh" id=2]
+
+[sub_resource type="Animation" id=3]
+length = 1.0
+tracks/0/type = "value"
+tracks/0/path = NodePath("Hood_Spatial:rotation_degrees")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0, 0, 0 ), Vector3( 0, 0, 50 ) ]
+}
+
+[sub_resource type="Animation" id=4]
+length = 1.0
+tracks/0/type = "value"
+tracks/0/path = NodePath("Trunk_Bracket_Main_Spatial/Trunk_Spatial:rotation_degrees")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0, 0, 0 ), Vector3( 0, 0, -55 ) ]
+}
+
+[sub_resource type="Animation" id=5]
+length = 1.0
+tracks/0/type = "value"
+tracks/0/path = NodePath("Door_LF_Spatial:rotation_degrees")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0, 0, 0 ), Vector3( 0, -65, 0 ) ]
+}
+
+[sub_resource type="Animation" id=6]
+length = 1.0
+tracks/0/type = "value"
+tracks/0/path = NodePath("Door_LF_Spatial:rotation_degrees")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0, 0, 0 ), Vector3( 0, -65, 0 ) ]
+}
+
+[sub_resource type="Animation" id=7]
+length = 1.0
+tracks/0/type = "value"
+tracks/0/path = NodePath("Door_RF_Spatial:rotation_degrees")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0, 0, 0 ), Vector3( 0, 65, 0 ) ]
+}
+
+[sub_resource type="Animation" id=8]
+length = 1.0
+tracks/0/type = "value"
+tracks/0/path = NodePath("Door_RF_Spatial:rotation_degrees")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0, 0, 0 ), Vector3( 0, 65, 0 ) ]
+}
+
+[sub_resource type="Animation" id=9]
+length = 1.0
+tracks/0/type = "value"
+tracks/0/path = NodePath("Door_LF_Spatial/Door_LF_Mirror_Spatial:rotation_degrees")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0, 0, 0 ), Vector3( 0, 42.2, 0 ) ]
+}
+
+[sub_resource type="Animation" id=10]
+length = 1.0
+tracks/0/type = "value"
+tracks/0/path = NodePath("Door_RF_Spatial/Door_RF_Mirror_Spatial:rotation_degrees")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0, 0, 0 ), Vector3( 0, -42.2, 0 ) ]
+}
+
+[sub_resource type="Animation" id=11]
+length = 1.5
+tracks/0/type = "value"
+tracks/0/path = NodePath("Door_LF_Spatial/Window_LF_Spatial:rotation_degrees")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 1.5 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0, 0, 0 ), Vector3( -14, 0, 0 ) ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("Door_LF_Spatial/Window_LF_Spatial:translation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0, 1.5 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.78549, 0.85942, 0.20648 ), Vector3( -0.78549, 0.43942, 0.20648 ) ]
+}
+
+[sub_resource type="Animation" id=12]
+length = 1.5
+tracks/0/type = "value"
+tracks/0/path = NodePath("Door_LR_Spatial/Window_LR_Spatial:rotation_degrees")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 1.5 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0, 0, 0 ), Vector3( -12.8, 0, 0 ) ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("Door_LR_Spatial/Window_LR_Spatial:translation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0, 1.5 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.09666, 0.82944, 0.19273 ), Vector3( -0.09666, 0.46944, 0.19273 ) ]
+}
+
+[sub_resource type="Animation" id=13]
+length = 1.5
+tracks/0/type = "value"
+tracks/0/path = NodePath("Door_RF_Spatial/Window_RF_Spatial:rotation_degrees")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 1.5 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0, 0, 0 ), Vector3( 14, 0, 0 ) ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("Door_RF_Spatial/Window_RF_Spatial:translation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0, 1.5 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.78548, 0.85942, -0.20648 ), Vector3( -0.78548, 0.43942, -0.20648 ) ]
+}
+
+[sub_resource type="Animation" id=14]
+length = 1.5
+tracks/0/type = "value"
+tracks/0/path = NodePath("Door_RR_Spatial/Window_RR_Spatial:rotation_degrees")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 1.5 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0, 0, 0 ), Vector3( 12.8, 0, 0 ) ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("Door_RR_Spatial/Window_RR_Spatial:translation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0, 1.5 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.09667, 0.82944, -0.19272 ), Vector3( -0.09667, 0.46944, -0.19272 ) ]
+}
+
+[sub_resource type="Animation" id=15]
+length = 1.0
+tracks/0/type = "value"
+tracks/0/path = NodePath("Charge_Cap_Spatial:rotation_degrees")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0, 0, 0 ), Vector3( 0, -80, 0 ) ]
+}
+
+[node name="ROOT" type="Spatial"]
+transform = Transform( -1.62921e-07, 0, 1, 0, 1, 0, -1, 0, -1.62921e-07, 0, 0, 0 )
+script = ExtResource( 1 )
+has_perf_brakes = true
+has_us_plate = true
+wheel_type = 3
+RHD = false
+skybox_enable = true
+body_path = NodePath("Body/BodyMesh")
+ground_shadow_path = NodePath("Floor")
+spoiler_path = NodePath("Trunk_Bracket_Main_Spatial/Trunk_Spatial/Spoiler1")
+plate_us_path = NodePath("Trunk_Bracket_Main_Spatial/Trunk_Spatial/Plate_US")
+plate_eu_path = NodePath("Trunk_Bracket_Main_Spatial/Trunk_Spatial/Plate_EU")
+plate_viewport_path = NodePath("Plate_Viewport")
+fog_lights_path = NodePath("Fog_Lights_Front")
+reverse_lights_path = NodePath("Trunk_Bracket_Main_Spatial/Trunk_Spatial/Reverse_Lights_Left")
+turn_signal_r_path = NodePath("Right_Turn_Signal")
+turn_signal_l_path = NodePath("Left_Turn_Signal")
+drl_path = NodePath("DRL")
+headlights_path = NodePath("Headlights")
+headlights_trunk_path = NodePath("Trunk_Bracket_Main_Spatial/Trunk_Spatial/Headlights_Trunk")
+brake_lights_l_path = NodePath("Brake_Lights_Left")
+brake_lights_r_path = NodePath("Brake_Lights_Right")
+brake_lights_center_path = NodePath("Brake_Lights_Center")
+taillights_projection_path = NodePath("Taillights_Projection")
+headlights_projection_path = NodePath("Headlights_Projections")
+charge_port_path = NodePath("Spatials/ChargePort")
+charge_port_led_path = NodePath("Chargeport")
+lf_door_path = NodePath("Door_LF_Spatial/Door_LF/Door_LF")
+lr_door_path = NodePath("Door_LR_Spatial/Door_LR/Door_LR")
+rf_door_path = NodePath("Door_RF_Spatial/Door_RF/Door_RF")
+rr_door_path = NodePath("Door_RR_Spatial/Door_RR/Door_RR")
+trunk_path = NodePath("Trunk_Bracket_Main_Spatial/Trunk_Spatial/Trunk/Trunk")
+hood_path = NodePath("Hood_Spatial/Hood/Hood")
+lf_wheel_path = NodePath("Spatials/Wheel_LF_Spatial")
+lr_wheel_path = NodePath("Spatials/Wheel_LR_Spatial")
+rf_wheel_path = NodePath("Spatials/Wheel_RF_Spatial")
+rr_wheel_path = NodePath("Spatials/Wheel_RR_Spatial")
+front_marker_path = NodePath("FrontMarker")
+rear_marker_path = NodePath("RearMarker")
+lf_brake_path = NodePath("Spatials/Brakes_LF_Spatial")
+lr_brake_path = NodePath("Spatials/Brakes_LR_Spatial")
+rf_brake_path = NodePath("Spatials/Brakes_RF_Spatial")
+rr_brake_path = NodePath("Spatials/Brakes_RR_Spatial")
+interior_rhd_path = NodePath("Interior_RHD")
+interior_lhd_path = NodePath("Interior")
+local_dir = "Ego/3"
+terrain_dir = "Ego/v2023/Poppyseed/Terrain"
+brakes_standard_front_left = ExtResource( 16 )
+brakes_standard_rear_left = ExtResource( 17 )
+brakes_standard_front_right = ExtResource( 16 )
+brakes_standard_rear_right = ExtResource( 17 )
+brakes_perf_front_left = ExtResource( 16 )
+brakes_perf_rear_left = ExtResource( 17 )
+brakes_perf_front_right = ExtResource( 16 )
+brakes_perf_rear_right = ExtResource( 17 )
+defrost_front_path = NodePath("Spatials/Defrost_Front")
+defrost_rear_path = NodePath("Spatials/Defrost_Rear")
+marker_locators_paths = [ NodePath("Chargeport_Marker"), NodePath("Hood_Spatial/Frunk_Marker"), NodePath("Trunk_Bracket_Main_Spatial/Trunk_Spatial/Trunk_Marker"), NodePath("Lock_Marker"), NodePath("Trunk_Bracket_Main_Spatial/Trunk_Spatial/Plate_Marker") ]
+paint_color = 4
+headlamp_type = 2
+rearlight_type = 2
+headlights_object_original_path = NodePath("Lights")
+headlights_object_global_path = NodePath("Lights_GLOBAL")
+headlights_global_path = NodePath("Headlights_GLOBAL")
+headlights_rear_original_path = NodePath("Headlights_Rear")
+headlights_rear_global_path = NodePath("Headlights_Rear_GLOBAL")
+headlights_trunk_original_path = NodePath("Trunk_Bracket_Main_Spatial/Trunk_Spatial/Headlights_Trunk")
+headlights_trunk_global_path = NodePath("Trunk_Bracket_Main_Spatial/Trunk_Spatial/Headlights_Trunk_GLOBAL")
+lights_trunk_original_path = NodePath("Trunk_Bracket_Main_Spatial/Trunk_Spatial/Lights_Trunk")
+lights_trunk_global_path = NodePath("Trunk_Bracket_Main_Spatial/Trunk_Spatial/Lights_Trunk_GLOBAL")
+lights_rear_object_original_path = NodePath("Lights_Rear")
+lights_rear_object_global_path = NodePath("Lights_Rear_GLOBAL")
+brake_lights_global_path = NodePath("Brake_Lights_GLOBAL")
+brake_lights_l_eu_cn_path = NodePath("Brake_Lights_Left_ECE")
+brake_lights_r_eu_cn_path = NodePath("Brake_Lights_Right_ECE")
+fog_lights_global_path = NodePath("Fog_Lights_Front_GLOBAL")
+fog_rear_lights_left_path = NodePath("Trunk_Bracket_Main_Spatial/Trunk_Spatial/Fog_Lights_Rear_Left_GLOBAL")
+fog_rear_lights_right_path = NodePath("Trunk_Bracket_Main_Spatial/Trunk_Spatial/Fog_Lights_Rear_Right_GLOBAL")
+reverse_lights_right_path = NodePath("Trunk_Bracket_Main_Spatial/Trunk_Spatial/Reverse_Lights_Right")
+turn_signal_r_global_path = NodePath("Right_Turn_Signal_GLOBAL")
+turn_signal_l_global_path = NodePath("Left_Turn_Signal_GLOBAL")
+turn_signal_r_rear_global_path = NodePath("Right_Turn_Signal_Rear_GLOBAL")
+turn_signal_l_rear_global_path = NodePath("Left_Turn_Signal_Rear_GLOBAL")
+turn_signal_r_rear_eu_cn_path = NodePath("Right_Turn_Signal_Rear_ECE")
+turn_signal_l_rear_eu_cn_path = NodePath("Left_Turn_Signal_Rear_ECE")
+drl_global_path = NodePath("DRL_GLOBAL")
+charge_cap_original_path = NodePath("Charge_Cap_Spatial/Charge_Cap")
+charge_cap_global_path = NodePath("Charge_Cap_Spatial/Charge_Cap_GLOBAL")
+fog_lights_cover_path = NodePath("Foglights_Cover")
+vehicle_scale = 1.0
+charger_scene_origin_path = NodePath("Spatials/ChargerOrigin")
+
+[node name="Body" type="Spatial" parent="."]
+
+[node name="BodyMesh" type="MeshInstance" parent="Body"]
+mesh = ExtResource( 19 )
+
+[node name="DRL" type="MeshInstance" parent="."]
+visible = false
+mesh = ExtResource( 20 )
+
+[node name="DRL_GLOBAL" type="MeshInstance" parent="."]
+visible = false
+mesh = ExtResource( 20 )
+
+[node name="Floor" type="MeshInstance" parent="."]
+mesh = ExtResource( 21 )
+
+[node name="Fog_Lights_Front" type="MeshInstance" parent="."]
+visible = false
+mesh = ExtResource( 52 )
+
+[node name="Fog_Lights_Front_GLOBAL" type="MeshInstance" parent="."]
+visible = false
+mesh = ExtResource( 52 )
+
+[node name="Foglights_Cover" type="MeshInstance" parent="."]
+visible = false
+mesh = ExtResource( 18 )
+
+[node name="Headlights" type="MeshInstance" parent="."]
+visible = false
+mesh = ExtResource( 22 )
+
+[node name="Headlights_GLOBAL" type="MeshInstance" parent="."]
+visible = false
+mesh = ExtResource( 22 )
+
+[node name="Headlights_Projections" type="MeshInstance" parent="."]
+visible = false
+mesh = ExtResource( 12 )
+mesh = ExtResource( 12 )
+material/0 = ExtResource( 14 )
+
+[node name="Taillights_Projection" type="MeshInstance" parent="."]
+visible = false
+mesh = ExtResource( 13 )
+material/0 = ExtResource( 15 )
+
+[node name="Interior" type="MeshInstance" parent="."]
+mesh = ExtResource( 18 )
+
+[node name="SteeringWheelMarker" type="Spatial" parent="Interior"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 1.1, -0.39 )
+script = ExtResource( 4 )
+marker_name = "steeringWheel"
+
+[node name="Interior_RHD" type="MeshInstance" parent="."]
+visible = false
+mesh = ExtResource( 18 )
+
+[node name="SteeringWheelMarker" type="Spatial" parent="Interior_RHD"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 1.1, 0.39 )
+script = ExtResource( 4 )
+marker_name = "steeringWheel"
+
+[node name="Left_Turn_Signal" type="MeshInstance" parent="."]
+visible = false
+mesh = ExtResource( 23 )
+
+[node name="Left_Turn_Signal_GLOBAL" type="MeshInstance" parent="."]
+visible = false
+mesh = ExtResource( 23 )
+
+[node name="Right_Turn_Signal" type="MeshInstance" parent="."]
+visible = false
+mesh = ExtResource( 24 )
+
+[node name="Right_Turn_Signal_GLOBAL" type="MeshInstance" parent="."]
+visible = false
+mesh = ExtResource( 24 )
+
+[node name="Lights" type="MeshInstance" parent="."]
+visible = false
+mesh = ExtResource( 25 )
+
+[node name="Lights_GLOBAL" type="MeshInstance" parent="."]
+visible = false
+mesh = ExtResource( 25 )
+
+[node name="Lights_Glass" type="MeshInstance" parent="."]
+mesh = ExtResource( 18 )
+
+[node name="Windows_Top" type="MeshInstance" parent="."]
+mesh = ExtResource( 18 )
+
+[node name="Brake_Lights_Center" type="MeshInstance" parent="."]
+visible = false
+mesh = ExtResource( 26 )
+
+[node name="Brake_Lights_Left" type="MeshInstance" parent="."]
+visible = false
+mesh = ExtResource( 27 )
+
+[node name="Brake_Lights_Right" type="MeshInstance" parent="."]
+visible = false
+mesh = ExtResource( 28 )
+
+[node name="Brake_Lights_Left_ECE" type="MeshInstance" parent="."]
+visible = false
+mesh = ExtResource( 27 )
+
+[node name="Brake_Lights_Right_ECE" type="MeshInstance" parent="."]
+visible = false
+mesh = ExtResource( 28 )
+
+[node name="Brake_Lights_GLOBAL" type="MeshInstance" parent="."]
+visible = false
+mesh = ExtResource( 29 )
+
+[node name="Left_Turn_Signal_Rear_ECE" type="MeshInstance" parent="."]
+visible = false
+mesh = ExtResource( 30 )
+
+[node name="Right_Turn_Signal_Rear_ECE" type="MeshInstance" parent="."]
+visible = false
+mesh = ExtResource( 31 )
+
+[node name="Left_Turn_Signal_Rear_GLOBAL" type="MeshInstance" parent="."]
+visible = false
+mesh = ExtResource( 30 )
+
+[node name="Right_Turn_Signal_Rear_GLOBAL" type="MeshInstance" parent="."]
+visible = false
+mesh = ExtResource( 31 )
+
+[node name="Headlights_Rear" type="MeshInstance" parent="."]
+visible = false
+mesh = ExtResource( 32 )
+
+[node name="Headlights_Rear_GLOBAL" type="MeshInstance" parent="."]
+visible = false
+mesh = ExtResource( 32 )
+
+[node name="Lights_Rear" type="MeshInstance" parent="."]
+visible = false
+mesh = ExtResource( 33 )
+
+[node name="Lights_Rear_GLOBAL" type="MeshInstance" parent="."]
+visible = false
+mesh = ExtResource( 33 )
+
+[node name="Door_LF_Spatial" type="Spatial" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.64900, 0.75000, -0.92700 )
+
+[node name="Door_LF_Mirror_Spatial" type="Spatial" parent="Door_LF_Spatial"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.09372, 0.43595, -0.08436 )
+
+[node name="Door_LF_Mirror" type="Spatial" parent="Door_LF_Spatial/Door_LF_Mirror_Spatial"]
+
+[node name="Door_LF_Mirror" type="MeshInstance" parent="Door_LF_Spatial/Door_LF_Mirror_Spatial/Door_LF_Mirror"]
+mesh = ExtResource( 34 )
+
+[node name="Door_LF" type="Spatial" parent="Door_LF_Spatial"]
+
+[node name="Door_LF" type="MeshInstance" parent="Door_LF_Spatial/Door_LF"]
+mesh = ExtResource( 35 )
+
+[node name="Window_LF_Spatial" type="Spatial" parent="Door_LF_Spatial"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.78549, 0.85942, 0.20648 )
+
+[node name="Window_LF" type="MeshInstance" parent="Door_LF_Spatial/Window_LF_Spatial"]
+mesh = ExtResource( 36 )
+
+[node name="Door_RF_Spatial" type="Spatial" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.64900, 0.75000, 0.92700 )
+
+[node name="Door_RF_Mirror_Spatial" type="Spatial" parent="Door_RF_Spatial"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.09372, 0.43595, 0.08436 )
+
+[node name="Door_RF_Mirror" type="Spatial" parent="Door_RF_Spatial/Door_RF_Mirror_Spatial"]
+
+[node name="Door_RF_Mirror" type="MeshInstance" parent="Door_RF_Spatial/Door_RF_Mirror_Spatial/Door_RF_Mirror"]
+mesh = ExtResource( 37 )
+
+[node name="Door_RF" type="Spatial" parent="Door_RF_Spatial"]
+
+[node name="Door_RF" type="MeshInstance" parent="Door_RF_Spatial/Door_RF"]
+mesh = ExtResource( 38 )
+
+[node name="Window_RF_Spatial" type="Spatial" parent="Door_RF_Spatial"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.78548, 0.85942, -0.20648 )
+
+[node name="Window_RF" type="MeshInstance" parent="Door_RF_Spatial/Window_RF_Spatial"]
+mesh = ExtResource( 39 )
+
+[node name="Door_LR_Spatial" type="Spatial" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.18982, 0.76553, -0.89574 )
+
+[node name="Door_LR" type="Spatial" parent="Door_LR_Spatial"]
+
+[node name="Door_LR" type="MeshInstance" parent="Door_LR_Spatial/Door_LR"]
+mesh = ExtResource( 40 )
+
+[node name="Window_LR_Spatial" type="Spatial" parent="Door_LR_Spatial"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.09666, 0.82944, 0.19273 )
+
+[node name="Window_LR" type="MeshInstance" parent="Door_LR_Spatial/Window_LR_Spatial"]
+mesh = ExtResource( 41 )
+
+[node name="Door_RR_Spatial" type="Spatial" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.18981, 0.76553, 0.89573 )
+
+[node name="Door_RR" type="Spatial" parent="Door_RR_Spatial"]
+
+[node name="Door_RR" type="MeshInstance" parent="Door_RR_Spatial/Door_RR"]
+mesh = ExtResource( 42 )
+
+[node name="Window_RR_Spatial" type="Spatial" parent="Door_RR_Spatial"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.09667, 0.82944, -0.19272 )
+
+[node name="Window_RR" type="MeshInstance" parent="Door_RR_Spatial/Window_RR_Spatial"]
+mesh = ExtResource( 43 )
+
+[node name="Hood_Spatial" type="Spatial" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.64900, 1.10000, 0.00000 )
+
+[node name="Hood" type="Spatial" parent="Hood_Spatial"]
+
+[node name="Hood" type="MeshInstance" parent="Hood_Spatial/Hood"]
+mesh = ExtResource( 44 )
+
+[node name="Frunk_Marker" type="Spatial" parent="Hood_Spatial"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.45, -0.25, 0 )
+
+[node name="Frunk_Marker_Dynamic_Collision_Area" type="Area" parent="Hood_Spatial/Frunk_Marker"]
+
+[node name="Frunk_Marker_Collision" type="CollisionShape" parent="Hood_Spatial/Frunk_Marker/Frunk_Marker_Dynamic_Collision_Area"]
+shape = SubResource( 1 )
+
+[node name="Charge_Cap_Spatial" type="Spatial" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -2.55000, 0.95000, -0.92000 )
+
+[node name="Charge_Cap" type="MeshInstance" parent="Charge_Cap_Spatial"]
+visible = false
+mesh = ExtResource( 45 )
+
+[node name="Charge_Cap_GLOBAL" type="MeshInstance" parent="Charge_Cap_Spatial"]
+mesh = ExtResource( 45 )
+
+[node name="Trunk_Bracket_Main_Spatial" type="Spatial" parent="."]
+
+[node name="Trunk_Bracket_Main" type="MeshInstance" parent="Trunk_Bracket_Main_Spatial"]
+mesh = ExtResource( 18 )
+
+[node name="Trunk_Spatial" type="Spatial" parent="Trunk_Bracket_Main_Spatial"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.38900, 1.55000, 0.00000 )
+
+[node name="Fog_Lights_Rear_Left_GLOBAL" type="MeshInstance" parent="Trunk_Bracket_Main_Spatial/Trunk_Spatial"]
+visible = false
+mesh = ExtResource( 46 )
+
+[node name="Fog_Lights_Rear_Right_GLOBAL" type="MeshInstance" parent="Trunk_Bracket_Main_Spatial/Trunk_Spatial"]
+visible = false
+mesh = ExtResource( 47 )
+
+[node name="Reverse_Lights_Left" type="MeshInstance" parent="Trunk_Bracket_Main_Spatial/Trunk_Spatial"]
+visible = false
+mesh = ExtResource( 48 )
+
+[node name="Reverse_Lights_Right" type="MeshInstance" parent="Trunk_Bracket_Main_Spatial/Trunk_Spatial"]
+visible = false
+mesh = ExtResource( 49 )
+
+[node name="Headlights_Trunk_GLOBAL" type="MeshInstance" parent="Trunk_Bracket_Main_Spatial/Trunk_Spatial"]
+visible = false
+mesh = ExtResource( 33 )
+
+[node name="Lights_Trunk_GLOBAL" type="MeshInstance" parent="Trunk_Bracket_Main_Spatial/Trunk_Spatial"]
+visible = false
+mesh = ExtResource( 33 )
+
+[node name="Lights_Trunk" type="MeshInstance" parent="Trunk_Bracket_Main_Spatial/Trunk_Spatial"]
+visible = false
+mesh = ExtResource( 33 )
+
+[node name="Lights_Trunk_Glass" type="MeshInstance" parent="Trunk_Bracket_Main_Spatial/Trunk_Spatial"]
+mesh = ExtResource( 18 )
+
+[node name="Trunk_Card" type="MeshInstance" parent="Trunk_Bracket_Main_Spatial/Trunk_Spatial"]
+mesh = ExtResource( 18 )
+
+[node name="Trunk" type="Spatial" parent="Trunk_Bracket_Main_Spatial/Trunk_Spatial"]
+
+[node name="Trunk" type="MeshInstance" parent="Trunk_Bracket_Main_Spatial/Trunk_Spatial/Trunk"]
+mesh = ExtResource( 50 )
+
+[node name="Plate_EU" type="MeshInstance" parent="Trunk_Bracket_Main_Spatial/Trunk_Spatial"]
+visible = false
+mesh = ExtResource( 18 )
+
+[node name="Plate_US" type="MeshInstance" parent="Trunk_Bracket_Main_Spatial/Trunk_Spatial"]
+mesh = ExtResource( 18 )
+
+[node name="Spoiler1" type="MeshInstance" parent="Trunk_Bracket_Main_Spatial/Trunk_Spatial"]
+visible = false
+mesh = ExtResource( 18 )
+
+[node name="Headlights_Trunk" type="MeshInstance" parent="Trunk_Bracket_Main_Spatial/Trunk_Spatial"]
+visible = false
+mesh = ExtResource( 33 )
+
+[node name="Trunk_Marker" type="Spatial" parent="Trunk_Bracket_Main_Spatial/Trunk_Spatial"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.72, 0 )
+
+[node name="Trunk_Marker_Dynamic_Collision_Area" type="Area" parent="Trunk_Bracket_Main_Spatial/Trunk_Spatial/Trunk_Marker"]
+
+[node name="Trunk_Marker_Collision" type="CollisionShape" parent="Trunk_Bracket_Main_Spatial/Trunk_Spatial/Trunk_Marker/Trunk_Marker_Dynamic_Collision_Area"]
+shape = SubResource( 1 )
+
+[node name="Plate_Marker" type="Spatial" parent="Trunk_Bracket_Main_Spatial/Trunk_Spatial"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.05, -0.15, 0 )
+
+[node name="Plate_Marker_Dynamic_Collision_Area" type="Area" parent="Trunk_Bracket_Main_Spatial/Trunk_Spatial/Plate_Marker"]
+
+[node name="Plate_Marker_Collision" type="CollisionShape" parent="Trunk_Bracket_Main_Spatial/Trunk_Spatial/Plate_Marker/Plate_Marker_Dynamic_Collision_Area"]
+shape = SubResource( 1 )
+
+[node name="Trunk_Bracket2_Spatial" type="Spatial" parent="."]
+
+[node name="Trunk_Bracket2" type="MeshInstance" parent="Trunk_Bracket2_Spatial"]
+mesh = ExtResource( 18 )
+
+[node name="HoodAnimation" type="AnimationPlayer" parent="."]
+anims/Main = SubResource( 3 )
+
+[node name="TrunkAnimation" type="AnimationPlayer" parent="."]
+anims/Main = SubResource( 4 )
+
+[node name="LFDoorAnimation" type="AnimationPlayer" parent="."]
+anims/Main = SubResource( 5 )
+
+[node name="LRDoorAnimation" type="AnimationPlayer" parent="."]
+anims/Main = SubResource( 6 )
+
+[node name="RFDoorAnimation" type="AnimationPlayer" parent="."]
+anims/Main = SubResource( 7 )
+
+[node name="RRDoorAnimation" type="AnimationPlayer" parent="."]
+anims/Main = SubResource( 8 )
+
+[node name="LFDoorMirrorAnimation" type="AnimationPlayer" parent="."]
+anims/LFDoorMirror = SubResource( 9 )
+
+[node name="RFDoorMirrorAnimation" type="AnimationPlayer" parent="."]
+anims/RFDoorMirror = SubResource( 10 )
+
+[node name="LFWindowAnimation" type="AnimationPlayer" parent="."]
+anims/Main = SubResource( 11 )
+
+[node name="LRWindowAnimation" type="AnimationPlayer" parent="."]
+anims/Main = SubResource( 12 )
+
+[node name="RFWindowAnimation" type="AnimationPlayer" parent="."]
+anims/Main = SubResource( 13 )
+
+[node name="RRWindowAnimation" type="AnimationPlayer" parent="."]
+anims/Main = SubResource( 14 )
+
+[node name="ChargeportAnimation" type="AnimationPlayer" parent="."]
+anims/Main = SubResource( 15 )
+
+[node name="FrontMarker" type="Position3D" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 2.3, 0, 0 )
+visible = false
+
+[node name="RearMarker" type="Position3D" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -3.05, 0, 0 )
+visible = false
+
+[node name="FrontLeftMarker" type="Position3D" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 2.0, 0, -0.95 )
+visible = false
+
+[node name="FrontRightMarker" type="Position3D" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 2.0, 0, 0.95 )
+visible = false
+
+[node name="RearLeftMarker" type="Position3D" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -2.85, 0, -0.9 )
+visible = false
+
+[node name="RearRightMarker" type="Position3D" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -2.85, 0, 0.9 )
+visible = false
+
+[node name="RearAxleCenter" type="Position3D" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.942, 0.407, 0 )
+visible = false
+
+[node name="LeftMarker" type="Position3D" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.98 )
+visible = false
+
+[node name="RightMarker" type="Position3D" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.98 )
+visible = false
+
+[node name="Spatials" type="Spatial" parent="."]
+
+[node name="Airflow_left" type="CSGMesh" parent="Spatials"]
+transform = Transform( 0.001, 0, 0, 0, 0.001, 0, 0, 0, 0.001, 0, 0.5, 0 )
+visible = false
+mesh = SubResource( 2 )
+material = ExtResource( 2 )
+script = ExtResource( 3 )
+
+[node name="Airflow_right" type="CSGMesh" parent="Spatials"]
+transform = Transform( 0.001, 0, 0, 0, 0.001, 0, 0, 0, 0.001, 0, 0.5, 0 )
+visible = false
+mesh = SubResource( 2 )
+material = ExtResource( 2 )
+script = ExtResource( 3 )
+
+[node name="Wheel_LF_Spatial" type="Spatial" parent="Spatials"]
+transform = Transform( -1, 0, 0, 0, 1, 0, 0, 0, -1, 1.458, 0.40656, -0.78115 )
+
+[node name="Brakes_LF_Spatial" type="Spatial" parent="Spatials"]
+transform = Transform( -1, 0, 0, 0, 1, 0, 0, 0, -1, 1.458, 0.40656, -0.78115 )
+
+[node name="Wheel_LR_Spatial" type="Spatial" parent="Spatials"]
+transform = Transform( -1, 0, 0, 0, 1, 0, 0, 0, -1, -1.942, 0.40656, -0.78115 )
+
+[node name="Brakes_LR_Spatial" type="Spatial" parent="Spatials"]
+transform = Transform( -1, 0, 0, 0, 1, 0, 0, 0, -1, -1.942, 0.40656, -0.78115 )
+
+[node name="Wheel_RF_Spatial" type="Spatial" parent="Spatials"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 1.458, 0.40656, 0.78115 )
+
+[node name="Brakes_RF_Spatial" type="Spatial" parent="Spatials"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 1.458, 0.40656, 0.78115 )
+
+[node name="Wheel_RR_Spatial" type="Spatial" parent="Spatials"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.942, 0.40656, 0.78115 )
+
+[node name="Brakes_RR_Spatial" type="Spatial" parent="Spatials"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.942, 0.40656, 0.78115 )
+
+[node name="Defrost_Front" type="MeshInstance" parent="Spatials"]
+visible = false
+script = ExtResource( 7 )
+mesh = ExtResource( 18 )
+material/0 = ExtResource( 5 )
+
+[node name="Defrost_Rear" type="MeshInstance" parent="Spatials"]
+visible = false
+script = ExtResource( 8 )
+mesh = ExtResource( 18 )
+material/0 = ExtResource( 6 )
+
+[node name="ChargePort" type="Spatial" parent="Spatials"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -2.3, 0.96, -0.9 )
+
+[node name="ChargerOrigin" type="Spatial" parent="Spatials"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -2.3, 0.96, -0.9 )
+
+[node name="Tween" type="Tween" parent="Spatials"]
+
+[node name="Dashboard" type="Spatial" parent="Spatials"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.55, 1.05, 0 )
+script = ExtResource( 4 )
+marker_name = "dashboard"
+
+[node name="SeatRow1LMarker" type="Spatial" parent="Spatials"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.35, 0.85, -0.42 )
+script = ExtResource( 4 )
+marker_name = "seatRow1L"
+
+[node name="SeatRow1RMarker" type="Spatial" parent="Spatials"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.35, 0.85, 0.42 )
+script = ExtResource( 4 )
+marker_name = "seatRow1R"
+
+[node name="SeatRow2LMarker" type="Spatial" parent="Spatials"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.55, 0.85, -0.42 )
+script = ExtResource( 4 )
+marker_name = "seatRow2L"
+
+[node name="SeatRow2RMarker" type="Spatial" parent="Spatials"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.55, 0.85, 0.42 )
+script = ExtResource( 4 )
+marker_name = "seatRow2R"
+
+[node name="SeatRow2MMarker" type="Spatial" parent="Spatials"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.55, 0.85, 0 )
+script = ExtResource( 4 )
+marker_name = "seatRow2M"
+
+[node name="FrunkMarker" type="Spatial" parent="Spatials"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 1.9, 0.95, 0 )
+script = ExtResource( 4 )
+marker_name = "frunk"
+
+[node name="TrunkMarker" type="Spatial" parent="Spatials"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -2.92, 1.45, 0 )
+script = ExtResource( 4 )
+marker_name = "trunk"
+
+[node name="ChargePortMarker" type="Spatial" parent="Spatials"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -2.3, 0.96, -0.9 )
+script = ExtResource( 4 )
+marker_name = "chargePort"
+
+[node name="Chargeport_Marker" type="Spatial" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -2.3, 1.05, -0.95 )
+
+[node name="Chargeport_Static_Collision_Area" type="Area" parent="."]
+
+[node name="CollisionShape" type="CollisionShape" parent="Chargeport_Static_Collision_Area"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -2.3, 1.05, -0.95 )
+shape = SubResource( 1 )
+
+[node name="Lock_Marker" type="Spatial" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.55, 0 )
+
+[node name="Plate_Viewport" parent="." instance=ExtResource( 9 )]
+
+[node name="Chargeport" type="MeshInstance" parent="."]
+mesh = ExtResource( 51 )
+script = ExtResource( 10 )
+mode = 0
+color = Color( 1, 1, 1, 1 )
+pulse_phase = 0.0
+material_slot = 0
+material/0 = ExtResource( 11 )

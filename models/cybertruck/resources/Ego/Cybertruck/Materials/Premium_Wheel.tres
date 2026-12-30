@@ -1,0 +1,15 @@
+[gd_resource type="SpatialMaterial" load_steps=3 format=2]
+
+[ext_resource path="res://Ego/Cybertruck/Textures/wheel_albedo.png" type="Texture" id=1]
+[ext_resource path="res://Ego/Cybertruck/Textures/tex16.png" type="Texture" id=2]
+
+[resource]
+albedo_color = Color( 1.00000, 1.00000, 1.00000, 1.00000 )
+albedo_texture = ExtResource( 1 )
+metallic = 0.3500
+metallic_specular = 0.6000
+roughness = 0.4500
+ao_enabled = true
+ao_texture = ExtResource( 2 )
+ao_texture_channel = 0
+ao_light_affect = 0.3500

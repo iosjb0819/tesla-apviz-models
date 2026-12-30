@@ -1,0 +1,35 @@
+[remap]
+
+importer="texture"
+type="StreamTexture"
+path="res://.import/tex04.png-8d6c4d2a6714992846f7a1043c297207.stex"
+metadata={
+"vram_texture": false
+}
+
+[deps]
+
+source_file="res://Ego/Cybertruck/Textures/tex04.png"
+dest_files=[ "res://.import/tex04.png-8d6c4d2a6714992846f7a1043c297207.stex" ]
+
+[params]
+
+compress/mode=0
+compress/lossy_quality=1.0
+compress/hdr_mode=0
+compress/bptc_ldr=0
+compress/normal_map=0
+flags/repeat=true
+flags/filter=true
+flags/mipmaps=true
+flags/anisotropic=false
+flags/srgb=0
+process/fix_alpha_border=true
+process/premult_alpha=false
+process/HDR_as_SRGB=false
+process/invert_color=false
+process/normal_map_invert_y=false
+stream=false
+size_limit=0
+detect_3d=false
+svg/scale=1.0

@@ -1,0 +1,8 @@
+[gd_resource type="SpatialMaterial" load_steps=1 format=2]
+
+[resource]
+flags_transparent = true
+params_depth_draw_mode = 3
+albedo_color = Color( 0.01563, 0.01563, 0.01563, 0.90196 )
+metallic = 0.0000
+roughness = 0.0500

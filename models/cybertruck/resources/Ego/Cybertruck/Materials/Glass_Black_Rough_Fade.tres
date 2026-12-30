@@ -1,0 +1,11 @@
+[gd_resource type="SpatialMaterial" load_steps=2 format=2]
+
+[ext_resource path="res://Ego/Cybertruck/Textures/tex00.png" type="Texture" id=1]
+
+[resource]
+albedo_color = Color( 0.00000, 0.00000, 0.00000, 1.00000 )
+metallic = 0.0000
+roughness = 1.0000
+ao_enabled = true
+ao_texture = ExtResource( 1 )
+ao_texture_channel = 0

@@ -1,0 +1,16 @@
+[gd_resource type="ArrayMesh" load_steps=2 format=2]
+[ext_resource path="res://Ego/HarrierGR7/Materials/Lamp_Green.tres" type="Material" id=1]
+
+[resource]
+surfaces/0 = {
+"aabb": AABB( -0.90000, 0.51000, 1.05000, 0.18000, 0.10000, 0.00100 ),
+"array_data": PoolByteArray( 102, 102, 102, 191, 92, 143, 2, 63, 102, 102, 134, 63, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 128, 63, 0, 0, 0, 0, 0, 0, 0, 0, 236, 81, 56, 191, 92, 143, 2, 63, 102, 102, 134, 63, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 128, 63, 0, 0, 128, 63, 0, 0, 0, 0, 236, 81, 56, 191, 246, 40, 28, 63, 102, 102, 134, 63, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 128, 63, 0, 0, 128, 63, 0, 0, 128, 63, 102, 102, 102, 191, 246, 40, 28, 63, 102, 102, 134, 63, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 128, 63, 0, 0, 0, 0, 0, 0, 128, 63 ),
+"array_index_data": PoolByteArray( 0, 0, 1, 0, 2, 0, 0, 0, 2, 0, 3, 0 ),
+"blend_shape_data": [  ],
+"format": 275,
+"index_count": 6,
+"material": ExtResource( 1 ),
+"primitive": 4,
+"skeleton_aabb": [  ],
+"vertex_count": 4
+}

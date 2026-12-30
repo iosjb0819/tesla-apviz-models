@@ -1,0 +1,5875 @@
+[gd_scene load_steps=104 format=2]
+[ext_resource path="res://mobile/scripts/Vehicles/Model_3.gd" type="Script" id=1]
+[ext_resource path="res://mobile/materials/airflow.material" type="Material" id=2]
+[ext_resource path="res://mobile/scripts/Airflow.gd" type="Script" id=3]
+[ext_resource path="res://mobile/scripts/Marker.gd" type="Script" id=4]
+[ext_resource path="res://mobile/materials/defrost_front.material" type="Material" id=5]
+[ext_resource path="res://mobile/materials/defrost_rear_3.material" type="Material" id=6]
+[ext_resource path="res://mobile/scripts/DefrostFront.gd" type="Script" id=7]
+[ext_resource path="res://mobile/scripts/DefrostRear.gd" type="Script" id=8]
+[ext_resource path="res://misc_geom/Plate_Viewport.tscn" type="PackedScene" id=9]
+[ext_resource path="res://scripts/ChargePortLED.gd" type="Script" id=10]
+[ext_resource path="res://Ego/3/Chargeport.material" type="Material" id=11]
+[ext_resource path="res://Ego/3/Objects/Headlights_Projections.obj" type="ArrayMesh" id=12]
+[ext_resource path="res://Ego/3/Objects/Stoplights_Projections.obj" type="ArrayMesh" id=13]
+[ext_resource path="res://Ego/3/Headlights_Projection.material" type="Material" id=14]
+[ext_resource path="res://Ego/3/Stoplights_Projection.material" type="Material" id=15]
+[ext_resource path="res://Ego/HarrierGR7/Brakes_F.tscn" type="PackedScene" id=16]
+[ext_resource path="res://Ego/HarrierGR7/Brakes_R.tscn" type="PackedScene" id=17]
+[ext_resource path="res://Ego/HarrierGR7/Meshes/Empty.tres" type="ArrayMesh" id=18]
+[ext_resource path="res://Ego/HarrierGR7/Meshes/Body.tres" type="ArrayMesh" id=19]
+[ext_resource path="res://Ego/HarrierGR7/Meshes/DRL.tres" type="ArrayMesh" id=20]
+[ext_resource path="res://Ego/HarrierGR7/Meshes/Floor.tres" type="ArrayMesh" id=21]
+[ext_resource path="res://Ego/HarrierGR7/Meshes/Headlights.tres" type="ArrayMesh" id=22]
+[ext_resource path="res://Ego/HarrierGR7/Meshes/Turn_FL.tres" type="ArrayMesh" id=23]
+[ext_resource path="res://Ego/HarrierGR7/Meshes/Turn_FR.tres" type="ArrayMesh" id=24]
+[ext_resource path="res://Ego/HarrierGR7/Meshes/ParkLights.tres" type="ArrayMesh" id=25]
+[ext_resource path="res://Ego/HarrierGR7/Meshes/Brake_Center.tres" type="ArrayMesh" id=26]
+[ext_resource path="res://Ego/HarrierGR7/Meshes/Brake_L.tres" type="ArrayMesh" id=27]
+[ext_resource path="res://Ego/HarrierGR7/Meshes/Brake_R.tres" type="ArrayMesh" id=28]
+[ext_resource path="res://Ego/HarrierGR7/Meshes/Brake_All.tres" type="ArrayMesh" id=29]
+[ext_resource path="res://Ego/HarrierGR7/Meshes/TailBar_L.tres" type="ArrayMesh" id=30]
+[ext_resource path="res://Ego/HarrierGR7/Meshes/TailBar_R.tres" type="ArrayMesh" id=31]
+[ext_resource path="res://Ego/HarrierGR7/Meshes/HeadlightsRear.tres" type="ArrayMesh" id=32]
+[ext_resource path="res://Ego/HarrierGR7/Meshes/LightsTrunk.tres" type="ArrayMesh" id=33]
+[ext_resource path="res://Ego/HarrierGR7/Meshes/Mirror_L.tres" type="ArrayMesh" id=34]
+[ext_resource path="res://Ego/HarrierGR7/Meshes/Door_LF.tres" type="ArrayMesh" id=35]
+[ext_resource path="res://Ego/HarrierGR7/Meshes/Window_LF.tres" type="ArrayMesh" id=36]
+[ext_resource path="res://Ego/HarrierGR7/Meshes/Mirror_R.tres" type="ArrayMesh" id=37]
+[ext_resource path="res://Ego/HarrierGR7/Meshes/Door_RF.tres" type="ArrayMesh" id=38]
+[ext_resource path="res://Ego/HarrierGR7/Meshes/Window_RF.tres" type="ArrayMesh" id=39]
+[ext_resource path="res://Ego/HarrierGR7/Meshes/Door_LR.tres" type="ArrayMesh" id=40]
+[ext_resource path="res://Ego/HarrierGR7/Meshes/Window_LR.tres" type="ArrayMesh" id=41]
+[ext_resource path="res://Ego/HarrierGR7/Meshes/Door_RR.tres" type="ArrayMesh" id=42]
+[ext_resource path="res://Ego/HarrierGR7/Meshes/Window_RR.tres" type="ArrayMesh" id=43]
+[ext_resource path="res://Ego/HarrierGR7/Meshes/Hood.tres" type="ArrayMesh" id=44]
+[ext_resource path="res://Ego/HarrierGR7/Meshes/ChargeCap.tres" type="ArrayMesh" id=45]
+[ext_resource path="res://Ego/HarrierGR7/Meshes/FogRear_L.tres" type="ArrayMesh" id=46]
+[ext_resource path="res://Ego/HarrierGR7/Meshes/FogRear_R.tres" type="ArrayMesh" id=47]
+[ext_resource path="res://Ego/HarrierGR7/Meshes/Reverse_L.tres" type="ArrayMesh" id=48]
+[ext_resource path="res://Ego/HarrierGR7/Meshes/Reverse_R.tres" type="ArrayMesh" id=49]
+[ext_resource path="res://Ego/HarrierGR7/Meshes/Trunk.tres" type="ArrayMesh" id=50]
+[ext_resource path="res://Ego/HarrierGR7/Meshes/ChargeportLight.tres" type="ArrayMesh" id=51]
+[ext_resource path="res://Ego/HarrierGR7/Meshes/FogFront.tres" type="ArrayMesh" id=52]
+[ext_resource path="res://Ego/HarrierGR7/Meshes/Gear_1.tres" type="ArrayMesh" id=100]
+[ext_resource path="res://Ego/HarrierGR7/Meshes/Gear_2.tres" type="ArrayMesh" id=101]
+[ext_resource path="res://Ego/HarrierGR7/Meshes/Gear_4.tres" type="ArrayMesh" id=103]
+[ext_resource path="res://Ego/HarrierGR7/Meshes/Gear_5.tres" type="ArrayMesh" id=104]
+[ext_resource path="res://Ego/HarrierGR7/Meshes/Gear_6.tres" type="ArrayMesh" id=105]
+[ext_resource path="res://Ego/HarrierGR7/Meshes/Gear_7.tres" type="ArrayMesh" id=106]
+[ext_resource path="res://Ego/HarrierGR7/Meshes/Gear_8.tres" type="ArrayMesh" id=107]
+[ext_resource path="res://Ego/HarrierGR7/Meshes/Gear_9.tres" type="ArrayMesh" id=108]
+[ext_resource path="res://Ego/HarrierGR7/Meshes/Gear_10.tres" type="ArrayMesh" id=109]
+[ext_resource path="res://Ego/HarrierGR7/Meshes/Gear_11.tres" type="ArrayMesh" id=110]
+[ext_resource path="res://Ego/HarrierGR7/Meshes/Gear_12.tres" type="ArrayMesh" id=111]
+[ext_resource path="res://Ego/HarrierGR7/Meshes/Gear_13.tres" type="ArrayMesh" id=112]
+[ext_resource path="res://Ego/HarrierGR7/Meshes/Gear_14.tres" type="ArrayMesh" id=113]
+[ext_resource path="res://Ego/HarrierGR7/Meshes/Gear_15.tres" type="ArrayMesh" id=114]
+[ext_resource path="res://Ego/HarrierGR7/Meshes/Gear_16.tres" type="ArrayMesh" id=115]
+[ext_resource path="res://Ego/HarrierGR7/Meshes/Gear_17.tres" type="ArrayMesh" id=116]
+[ext_resource path="res://Ego/HarrierGR7/Meshes/Gear_18.tres" type="ArrayMesh" id=117]
+[ext_resource path="res://Ego/HarrierGR7/Meshes/Gear_19.tres" type="ArrayMesh" id=118]
+[ext_resource path="res://Ego/HarrierGR7/Meshes/Gear_20.tres" type="ArrayMesh" id=119]
+[ext_resource path="res://Ego/HarrierGR7/Meshes/Gear_21.tres" type="ArrayMesh" id=120]
+[ext_resource path="res://Ego/HarrierGR7/Meshes/Gear_22.tres" type="ArrayMesh" id=121]
+[ext_resource path="res://Ego/HarrierGR7/Meshes/Gear_23.tres" type="ArrayMesh" id=122]
+[ext_resource path="res://Ego/HarrierGR7/Meshes/Gear_24.tres" type="ArrayMesh" id=123]
+[ext_resource path="res://Ego/HarrierGR7/Meshes/Gear_25.tres" type="ArrayMesh" id=124]
+[ext_resource path="res://Ego/HarrierGR7/Meshes/Gear_27.tres" type="ArrayMesh" id=126]
+[ext_resource path="res://Ego/HarrierGR7/Meshes/Gear_29.tres" type="ArrayMesh" id=128]
+[ext_resource path="res://Ego/HarrierGR7/Meshes/Gear_31.tres" type="ArrayMesh" id=130]
+[ext_resource path="res://Ego/HarrierGR7/Meshes/Gear_33.tres" type="ArrayMesh" id=132]
+[ext_resource path="res://Ego/HarrierGR7/Meshes/Gear_35.tres" type="ArrayMesh" id=134]
+[ext_resource path="res://Ego/HarrierGR7/Meshes/Gear_37.tres" type="ArrayMesh" id=136]
+[ext_resource path="res://Ego/HarrierGR7/Meshes/Gear_39.tres" type="ArrayMesh" id=138]
+[ext_resource path="res://Ego/HarrierGR7/Meshes/Gear_41.tres" type="ArrayMesh" id=140]
+[ext_resource path="res://Ego/HarrierGR7/Meshes/Gear_43.tres" type="ArrayMesh" id=142]
+[ext_resource path="res://Ego/HarrierGR7/Meshes/Gear_45.tres" type="ArrayMesh" id=144]
+[ext_resource path="res://Ego/HarrierGR7/Meshes/Gear_47.tres" type="ArrayMesh" id=146]
+[ext_resource path="res://Ego/HarrierGR7/Meshes/Gear_49.tres" type="ArrayMesh" id=148]
+
+[sub_resource type="BoxShape" id=1]
+extents = Vector3( 0.1, 0.1, 0.1 )
+
+[sub_resource type="QuadMesh" id=2]
+
+[sub_resource type="Animation" id=3]
+length = 1.0
+tracks/0/type = "value"
+tracks/0/path = NodePath("Hood_Spatial:rotation_degrees")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0, 0, 0 ), Vector3( 0, 0, 35 ) ]
+}
+
+[sub_resource type="Animation" id=4]
+length = 1.0
+tracks/0/type = "value"
+tracks/0/path = NodePath("Trunk_Bracket_Main_Spatial/Trunk_Spatial:rotation_degrees")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0, 0, 0 ), Vector3( 0, 0, 50 ) ]
+}
+
+[sub_resource type="Animation" id=5]
+length = 1.0
+tracks/0/type = "value"
+tracks/0/path = NodePath("Gear_1:rotation_degrees")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0, 0, 129.91 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("Gear_1:translation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0.75363, 0.37751, 0 ), Vector3( 0.75363, 0.37751, 0 ) ]
+}
+tracks/2/type = "value"
+tracks/2/path = NodePath("Gear_1/Gear_2:rotation_degrees")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0, 0, -8.629e-15 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/3/type = "value"
+tracks/3/path = NodePath("Gear_1/Gear_2:translation")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0.046513, -0.21732, 0 ), Vector3( 0.05748, -0.20924, 0 ) ]
+}
+tracks/4/type = "value"
+tracks/4/path = NodePath("Gear_1/Gear_3:rotation_degrees")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0, 0, -8.629e-15 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/5/type = "value"
+tracks/5/path = NodePath("Gear_1/Gear_3:translation")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.0050288, -0.054772, 0 ), Vector3( -0.0030953, -0.052067, 0 ) ]
+}
+tracks/6/type = "value"
+tracks/6/path = NodePath("Gear_1/Gear_3/Gear_4:rotation_degrees")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -4.581e-06, -3.7181e-06, -101.11 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/7/type = "value"
+tracks/7/path = NodePath("Gear_1/Gear_3/Gear_4:translation")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0.00016648, 0.00016116, 0 ), Vector3( 0.00016831, 0.00014716, 0 ) ]
+}
+tracks/8/type = "value"
+tracks/8/path = NodePath("Gear_1/Gear_5:rotation_degrees")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0, 0, -8.629e-15 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/9/type = "value"
+tracks/9/path = NodePath("Gear_1/Gear_5:translation")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0.041074, -0.13916, 0 ), Vector3( 0.048656, -0.13444, 0 ) ]
+}
+tracks/10/type = "value"
+tracks/10/path = NodePath("Gear_1/Gear_6:rotation_degrees")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0, 0, -8.629e-15 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/11/type = "value"
+tracks/11/path = NodePath("Gear_1/Gear_6:translation")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.00019176, -0.21484, -2.5961e-08 ), Vector3( 0.0083607, -0.20692, -2.5961e-08 ) ]
+}
+tracks/12/type = "value"
+tracks/12/path = NodePath("Gear_7:rotation_degrees")
+tracks/12/interp = 1
+tracks/12/loop_wrap = true
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 1.2505e-06, 2.1065e-06, 118.61 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/13/type = "value"
+tracks/13/path = NodePath("Gear_7:translation")
+tracks/13/interp = 1
+tracks/13/loop_wrap = true
+tracks/13/imported = false
+tracks/13/enabled = true
+tracks/13/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0.70321, 0.35088, 0 ), Vector3( 0.70321, 0.35088, 0 ) ]
+}
+tracks/14/type = "value"
+tracks/14/path = NodePath("Gear_8:rotation_degrees")
+tracks/14/interp = 1
+tracks/14/loop_wrap = true
+tracks/14/imported = false
+tracks/14/enabled = true
+tracks/14/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -1.291e-06, 2.6114e-06, -127.39 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/15/type = "value"
+tracks/15/path = NodePath("Gear_8:translation")
+tracks/15/interp = 1
+tracks/15/loop_wrap = true
+tracks/15/imported = false
+tracks/15/enabled = true
+tracks/15/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.43481, 0.36503, 0 ), Vector3( -0.43481, 0.36503, 0 ) ]
+}
+tracks/16/type = "value"
+tracks/16/path = NodePath("Gear_9:rotation_degrees")
+tracks/16/interp = 1
+tracks/16/loop_wrap = true
+tracks/16/imported = false
+tracks/16/enabled = true
+tracks/16/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0, 0, -114.93 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/17/type = "value"
+tracks/17/path = NodePath("Gear_9:translation")
+tracks/17/interp = 1
+tracks/17/loop_wrap = true
+tracks/17/imported = false
+tracks/17/enabled = true
+tracks/17/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.49092, 0.40457, 0 ), Vector3( -0.49092, 0.40457, 0 ) ]
+}
+tracks/18/type = "value"
+tracks/18/path = NodePath("Gear_9/Gear_10:rotation_degrees")
+tracks/18/interp = 1
+tracks/18/loop_wrap = true
+tracks/18/imported = false
+tracks/18/enabled = true
+tracks/18/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 4.8382e-05, 4.5977e-05, 88.17 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/19/type = "value"
+tracks/19/path = NodePath("Gear_9/Gear_10:translation")
+tracks/19/interp = 1
+tracks/19/loop_wrap = true
+tracks/19/imported = false
+tracks/19/enabled = true
+tracks/19/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.0018882, -0.055663, 0 ), Vector3( -0.0037434, -0.052162, 0 ) ]
+}
+tracks/20/type = "value"
+tracks/20/path = NodePath("Gear_9/Gear_11:rotation_degrees")
+tracks/20/interp = 1
+tracks/20/loop_wrap = true
+tracks/20/imported = false
+tracks/20/enabled = true
+tracks/20/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0, 0, 3.8219e-15 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/21/type = "value"
+tracks/21/path = NodePath("Gear_9/Gear_11:translation")
+tracks/21/interp = 1
+tracks/21/loop_wrap = true
+tracks/21/imported = false
+tracks/21/enabled = true
+tracks/21/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0.0073394, -0.25336, 2.2456e-14 ), Vector3( 2.0683e-08, -0.22706, 2.2394e-14 ) ]
+}
+tracks/22/type = "value"
+tracks/22/path = NodePath("Gear_12:rotation_degrees")
+tracks/22/interp = 1
+tracks/22/loop_wrap = true
+tracks/22/imported = false
+tracks/22/enabled = true
+tracks/22/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 5.8529e-06, -5.0904e-06, -82.029 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/23/type = "value"
+tracks/23/path = NodePath("Gear_12:translation")
+tracks/23/interp = 1
+tracks/23/loop_wrap = true
+tracks/23/imported = false
+tracks/23/enabled = true
+tracks/23/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.66258, 0.57824, -0.64052 ), Vector3( -0.66258, 0.57824, -0.64052 ) ]
+}
+tracks/24/type = "value"
+tracks/24/path = NodePath("Gear_12/Gear_13:rotation_degrees")
+tracks/24/interp = 1
+tracks/24/loop_wrap = true
+tracks/24/imported = false
+tracks/24/enabled = true
+tracks/24/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -8.523e-07, 3.3563e-06, 39.641 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/25/type = "value"
+tracks/25/path = NodePath("Gear_12/Gear_13:translation")
+tracks/25/interp = 1
+tracks/25/loop_wrap = true
+tracks/25/imported = false
+tracks/25/enabled = true
+tracks/25/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.01909, -0.29495, 0.00049023 ), Vector3( -0.017385, -0.27223, 0.00049022 ) ]
+}
+tracks/26/type = "value"
+tracks/26/path = NodePath("Gear_12/Gear_14:rotation_degrees")
+tracks/26/interp = 1
+tracks/26/loop_wrap = true
+tracks/26/imported = false
+tracks/26/enabled = true
+tracks/26/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 6.4624e-06, -5.9199e-06, -39.391 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/27/type = "value"
+tracks/27/path = NodePath("Gear_12/Gear_14:translation")
+tracks/27/interp = 1
+tracks/27/loop_wrap = true
+tracks/27/imported = false
+tracks/27/enabled = true
+tracks/27/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.018404, -0.41972, 6.5841e-05 ), Vector3( -0.015252, -0.3561, 6.5745e-05 ) ]
+}
+tracks/28/type = "value"
+tracks/28/path = NodePath("Gear_12/Gear_15:rotation_degrees")
+tracks/28/interp = 1
+tracks/28/loop_wrap = true
+tracks/28/imported = false
+tracks/28/enabled = true
+tracks/28/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -5.4395e-20, -8.2554e-21, 8.188e-15 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/29/type = "value"
+tracks/29/path = NodePath("Gear_12/Gear_15:translation")
+tracks/29/interp = 1
+tracks/29/loop_wrap = true
+tracks/29/imported = false
+tracks/29/enabled = true
+tracks/29/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.00034626, -0.033649, 1.342e-07 ), Vector3( -8.7736e-08, -5.9056e-09, 1.6355e-08 ) ]
+}
+tracks/30/type = "value"
+tracks/30/path = NodePath("Gear_16:rotation_degrees")
+tracks/30/interp = 1
+tracks/30/loop_wrap = true
+tracks/30/imported = false
+tracks/30/enabled = true
+tracks/30/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -8.1653e-05, 1.8222e-05, -25.16 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/31/type = "value"
+tracks/31/path = NodePath("Gear_16:translation")
+tracks/31/interp = 1
+tracks/31/loop_wrap = true
+tracks/31/imported = false
+tracks/31/enabled = true
+tracks/31/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.40216, 0.54326, -0.64007 ), Vector3( -0.40216, 0.54326, -0.64007 ) ]
+}
+tracks/32/type = "value"
+tracks/32/path = NodePath("Gear_16/Gear_17:rotation_degrees")
+tracks/32/interp = 1
+tracks/32/loop_wrap = true
+tracks/32/imported = false
+tracks/32/enabled = true
+tracks/32/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0.00010294, 1.4208e-05, 15.934 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/33/type = "value"
+tracks/33/path = NodePath("Gear_16/Gear_17:translation")
+tracks/33/interp = 1
+tracks/33/loop_wrap = true
+tracks/33/imported = false
+tracks/33/enabled = true
+tracks/33/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.20319, -0.099327, 3.5155e-05 ), Vector3( -0.20318, -0.09161, 3.5178e-05 ) ]
+}
+tracks/34/type = "value"
+tracks/34/path = NodePath("Gear_16/Gear_18:rotation_degrees")
+tracks/34/interp = 1
+tracks/34/loop_wrap = true
+tracks/34/imported = false
+tracks/34/enabled = true
+tracks/34/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -5.0166e-19, 2.3599e-19, -2.4371e-14 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/35/type = "value"
+tracks/35/path = NodePath("Gear_16/Gear_18:translation")
+tracks/35/interp = 1
+tracks/35/loop_wrap = true
+tracks/35/imported = false
+tracks/35/enabled = true
+tracks/35/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.3264, -0.15685, 0.00010785 ), Vector3( -0.19416, -0.087364, 0.00010794 ) ]
+}
+tracks/36/type = "value"
+tracks/36/path = NodePath("Gear_19:rotation_degrees")
+tracks/36/interp = 1
+tracks/36/loop_wrap = true
+tracks/36/imported = false
+tracks/36/enabled = true
+tracks/36/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -7.2003, 65.62, -86.718 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/37/type = "value"
+tracks/37/path = NodePath("Gear_19:translation")
+tracks/37/interp = 1
+tracks/37/loop_wrap = true
+tracks/37/imported = false
+tracks/37/enabled = true
+tracks/37/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.66258, 0.57824, 0.64052 ), Vector3( -0.66258, 0.57824, 0.64052 ) ]
+}
+tracks/38/type = "value"
+tracks/38/path = NodePath("Gear_19/Gear_20:rotation_degrees")
+tracks/38/interp = 1
+tracks/38/loop_wrap = true
+tracks/38/imported = false
+tracks/38/enabled = true
+tracks/38/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 65.825, -0.06855, 39.64 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/39/type = "value"
+tracks/39/path = NodePath("Gear_19/Gear_20:translation")
+tracks/39/interp = 1
+tracks/39/loop_wrap = true
+tracks/39/imported = false
+tracks/39/enabled = true
+tracks/39/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.01877, -0.12034, -0.26931 ), Vector3( -0.017385, -0.27223, -0.0004902 ) ]
+}
+tracks/40/type = "value"
+tracks/40/path = NodePath("Gear_19/Gear_21:rotation_degrees")
+tracks/40/interp = 1
+tracks/40/loop_wrap = true
+tracks/40/imported = false
+tracks/40/enabled = true
+tracks/40/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 65.825, -0.068559, -39.391 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/41/type = "value"
+tracks/41/path = NodePath("Gear_19/Gear_21:translation")
+tracks/41/interp = 1
+tracks/41/loop_wrap = true
+tracks/41/imported = false
+tracks/41/enabled = true
+tracks/41/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.017948, -0.17183, -0.38296 ), Vector3( -0.015252, -0.3561, -6.5729e-05 ) ]
+}
+tracks/42/type = "value"
+tracks/42/path = NodePath("Gear_19/Gear_22:rotation_degrees")
+tracks/42/interp = 1
+tracks/42/loop_wrap = true
+tracks/42/imported = false
+tracks/42/enabled = true
+tracks/42/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -8.2919e-15, 2.4178e-14, 9.6553e-15 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/43/type = "value"
+tracks/43/path = NodePath("Gear_19/Gear_22:translation")
+tracks/43/interp = 1
+tracks/43/loop_wrap = true
+tracks/43/imported = false
+tracks/43/enabled = true
+tracks/43/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.00030974, -0.01378, -0.030698 ), Vector3( -8.2677e-08, -2.0822e-12, -6.0057e-08 ) ]
+}
+tracks/44/type = "value"
+tracks/44/path = NodePath("Gear_23:rotation_degrees")
+tracks/44/interp = 1
+tracks/44/loop_wrap = true
+tracks/44/imported = false
+tracks/44/enabled = true
+tracks/44/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0.0010915, -180, -154.76 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/45/type = "value"
+tracks/45/path = NodePath("Gear_23:translation")
+tracks/45/interp = 1
+tracks/45/loop_wrap = true
+tracks/45/imported = false
+tracks/45/enabled = true
+tracks/45/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.40216, 0.54326, 0.64007 ), Vector3( -0.40216, 0.54326, 0.64007 ) ]
+}
+tracks/46/type = "value"
+tracks/46/path = NodePath("Gear_23/Gear_24:rotation_degrees")
+tracks/46/interp = 1
+tracks/46/loop_wrap = true
+tracks/46/imported = false
+tracks/46/enabled = true
+tracks/46/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0.00084344, 3.2167e-05, 15.912 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/47/type = "value"
+tracks/47/path = NodePath("Gear_23/Gear_24:translation")
+tracks/47/interp = 1
+tracks/47/loop_wrap = true
+tracks/47/imported = false
+tracks/47/enabled = true
+tracks/47/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.20304, 0.099615, 3.7662e-05 ), Vector3( -0.20318, -0.09161, -3.3976e-05 ) ]
+}
+tracks/48/type = "value"
+tracks/48/path = NodePath("Gear_23/Gear_25:rotation_degrees")
+tracks/48/interp = 1
+tracks/48/loop_wrap = true
+tracks/48/imported = false
+tracks/48/enabled = true
+tracks/48/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 2.056e-18, 7.4571e-19, 2.7872e-14 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/49/type = "value"
+tracks/49/path = NodePath("Gear_23/Gear_25:translation")
+tracks/49/interp = 1
+tracks/49/loop_wrap = true
+tracks/49/imported = false
+tracks/49/enabled = true
+tracks/49/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.32618, 0.15732, 0.0001118 ), Vector3( -0.19416, -0.087364, -0.00010679 ) ]
+}
+tracks/50/type = "value"
+tracks/50/path = NodePath("Gear_26:rotation_degrees")
+tracks/50/interp = 1
+tracks/50/loop_wrap = true
+tracks/50/imported = false
+tracks/50/enabled = true
+tracks/50/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.91055, -0.04693, -6.1845e-05 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/51/type = "value"
+tracks/51/path = NodePath("Gear_26:translation")
+tracks/51/interp = 1
+tracks/51/loop_wrap = true
+tracks/51/imported = false
+tracks/51/enabled = true
+tracks/51/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0.99284, 0.36616, -0.055191 ), Vector3( 0.99284, 0.36616, -0.055191 ) ]
+}
+tracks/52/type = "value"
+tracks/52/path = NodePath("Gear_26/Gear_27:rotation_degrees")
+tracks/52/interp = 1
+tracks/52/loop_wrap = true
+tracks/52/imported = false
+tracks/52/enabled = true
+tracks/52/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 5.8301e-14, 4.7241e-15, -1.0738e-14 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/53/type = "value"
+tracks/53/path = NodePath("Gear_26/Gear_27:translation")
+tracks/53/interp = 1
+tracks/53/loop_wrap = true
+tracks/53/imported = false
+tracks/53/enabled = true
+tracks/53/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0, 0, 0 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/54/type = "value"
+tracks/54/path = NodePath("Gear_28:rotation_degrees")
+tracks/54/interp = 1
+tracks/54/loop_wrap = true
+tracks/54/imported = false
+tracks/54/enabled = true
+tracks/54/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0.91055, 0.04693, -6.1845e-05 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/55/type = "value"
+tracks/55/path = NodePath("Gear_28:translation")
+tracks/55/interp = 1
+tracks/55/loop_wrap = true
+tracks/55/imported = false
+tracks/55/enabled = true
+tracks/55/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0.99284, 0.36616, 0.055191 ), Vector3( 0.99284, 0.36616, 0.055191 ) ]
+}
+tracks/56/type = "value"
+tracks/56/path = NodePath("Gear_28/Gear_29:rotation_degrees")
+tracks/56/interp = 1
+tracks/56/loop_wrap = true
+tracks/56/imported = false
+tracks/56/enabled = true
+tracks/56/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -1.5307e-14, -1.8399e-15, 1.8307e-14 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/57/type = "value"
+tracks/57/path = NodePath("Gear_28/Gear_29:translation")
+tracks/57/interp = 1
+tracks/57/loop_wrap = true
+tracks/57/imported = false
+tracks/57/enabled = true
+tracks/57/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0, 0, 0 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/58/type = "value"
+tracks/58/path = NodePath("Gear_30:rotation_degrees")
+tracks/58/interp = 1
+tracks/58/loop_wrap = true
+tracks/58/imported = false
+tracks/58/enabled = true
+tracks/58/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.91112, 0.033307, -0.00026466 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/59/type = "value"
+tracks/59/path = NodePath("Gear_30:translation")
+tracks/59/interp = 1
+tracks/59/loop_wrap = true
+tracks/59/imported = false
+tracks/59/enabled = true
+tracks/59/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.70664, 0.39756, -0.083607 ), Vector3( -0.70664, 0.39756, -0.083607 ) ]
+}
+tracks/60/type = "value"
+tracks/60/path = NodePath("Gear_30/Gear_31:rotation_degrees")
+tracks/60/interp = 1
+tracks/60/loop_wrap = true
+tracks/60/imported = false
+tracks/60/enabled = true
+tracks/60/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 1.0778e-14, 1.6279e-15, -3.7324e-14 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/61/type = "value"
+tracks/61/path = NodePath("Gear_30/Gear_31:translation")
+tracks/61/interp = 1
+tracks/61/loop_wrap = true
+tracks/61/imported = false
+tracks/61/enabled = true
+tracks/61/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0, 0, 0 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/62/type = "value"
+tracks/62/path = NodePath("Gear_32:rotation_degrees")
+tracks/62/interp = 1
+tracks/62/loop_wrap = true
+tracks/62/imported = false
+tracks/62/enabled = true
+tracks/62/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0.91112, -0.033307, -0.00026465 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/63/type = "value"
+tracks/63/path = NodePath("Gear_32:translation")
+tracks/63/interp = 1
+tracks/63/loop_wrap = true
+tracks/63/imported = false
+tracks/63/enabled = true
+tracks/63/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.70664, 0.39756, 0.083607 ), Vector3( -0.70664, 0.39756, 0.083607 ) ]
+}
+tracks/64/type = "value"
+tracks/64/path = NodePath("Gear_32/Gear_33:rotation_degrees")
+tracks/64/interp = 1
+tracks/64/loop_wrap = true
+tracks/64/imported = false
+tracks/64/enabled = true
+tracks/64/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -5.8435e-15, -1.759e-16, -3.2309e-15 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/65/type = "value"
+tracks/65/path = NodePath("Gear_32/Gear_33:translation")
+tracks/65/interp = 1
+tracks/65/loop_wrap = true
+tracks/65/imported = false
+tracks/65/enabled = true
+tracks/65/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0, 0, 0 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/66/type = "value"
+tracks/66/path = NodePath("Gear_34:rotation_degrees")
+tracks/66/interp = 1
+tracks/66/loop_wrap = true
+tracks/66/imported = false
+tracks/66/enabled = true
+tracks/66/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.7405, -0.017602, 0.00011354 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/67/type = "value"
+tracks/67/path = NodePath("Gear_34:translation")
+tracks/67/interp = 1
+tracks/67/loop_wrap = true
+tracks/67/imported = false
+tracks/67/enabled = true
+tracks/67/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.89251, 0.51849, -0.66643 ), Vector3( -0.89251, 0.51849, -0.66643 ) ]
+}
+tracks/68/type = "value"
+tracks/68/path = NodePath("Gear_34/Gear_35:rotation_degrees")
+tracks/68/interp = 1
+tracks/68/loop_wrap = true
+tracks/68/imported = false
+tracks/68/enabled = true
+tracks/68/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 1.7952e-14, 1.1854e-15, 2.6268e-15 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/69/type = "value"
+tracks/69/path = NodePath("Gear_34/Gear_35:translation")
+tracks/69/interp = 1
+tracks/69/loop_wrap = true
+tracks/69/imported = false
+tracks/69/enabled = true
+tracks/69/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0, 0, 0 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/70/type = "value"
+tracks/70/path = NodePath("Gear_36:rotation_degrees")
+tracks/70/interp = 1
+tracks/70/loop_wrap = true
+tracks/70/imported = false
+tracks/70/enabled = true
+tracks/70/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0.7405, 0.017602, 0.00011354 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/71/type = "value"
+tracks/71/path = NodePath("Gear_36:translation")
+tracks/71/interp = 1
+tracks/71/loop_wrap = true
+tracks/71/imported = false
+tracks/71/enabled = true
+tracks/71/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.89251, 0.51849, -0.61347 ), Vector3( -0.89251, 0.51849, -0.61347 ) ]
+}
+tracks/72/type = "value"
+tracks/72/path = NodePath("Gear_36/Gear_37:rotation_degrees")
+tracks/72/interp = 1
+tracks/72/loop_wrap = true
+tracks/72/imported = false
+tracks/72/enabled = true
+tracks/72/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 3.4936e-14, 1.3907e-15, 1.7866e-15 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/73/type = "value"
+tracks/73/path = NodePath("Gear_36/Gear_37:translation")
+tracks/73/interp = 1
+tracks/73/loop_wrap = true
+tracks/73/imported = false
+tracks/73/enabled = true
+tracks/73/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0, 0, 0 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/74/type = "value"
+tracks/74/path = NodePath("Gear_38:rotation_degrees")
+tracks/74/interp = 1
+tracks/74/loop_wrap = true
+tracks/74/imported = false
+tracks/74/enabled = true
+tracks/74/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.7405, -0.017602, 0.00011354 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/75/type = "value"
+tracks/75/path = NodePath("Gear_38:translation")
+tracks/75/interp = 1
+tracks/75/loop_wrap = true
+tracks/75/imported = false
+tracks/75/enabled = true
+tracks/75/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.89251, 0.51849, 0.61347 ), Vector3( -0.89251, 0.51849, 0.61347 ) ]
+}
+tracks/76/type = "value"
+tracks/76/path = NodePath("Gear_38/Gear_39:rotation_degrees")
+tracks/76/interp = 1
+tracks/76/loop_wrap = true
+tracks/76/imported = false
+tracks/76/enabled = true
+tracks/76/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 1.7952e-14, 1.1854e-15, 2.6268e-15 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/77/type = "value"
+tracks/77/path = NodePath("Gear_38/Gear_39:translation")
+tracks/77/interp = 1
+tracks/77/loop_wrap = true
+tracks/77/imported = false
+tracks/77/enabled = true
+tracks/77/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0, 0, 0 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/78/type = "value"
+tracks/78/path = NodePath("Gear_40:rotation_degrees")
+tracks/78/interp = 1
+tracks/78/loop_wrap = true
+tracks/78/imported = false
+tracks/78/enabled = true
+tracks/78/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0.7405, 0.017602, 0.00011354 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/79/type = "value"
+tracks/79/path = NodePath("Gear_40:translation")
+tracks/79/interp = 1
+tracks/79/loop_wrap = true
+tracks/79/imported = false
+tracks/79/enabled = true
+tracks/79/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.89251, 0.51849, 0.66643 ), Vector3( -0.89251, 0.51849, 0.66643 ) ]
+}
+tracks/80/type = "value"
+tracks/80/path = NodePath("Gear_40/Gear_41:rotation_degrees")
+tracks/80/interp = 1
+tracks/80/loop_wrap = true
+tracks/80/imported = false
+tracks/80/enabled = true
+tracks/80/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 3.4936e-14, 1.3907e-15, 1.7866e-15 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/81/type = "value"
+tracks/81/path = NodePath("Gear_40/Gear_41:translation")
+tracks/81/interp = 1
+tracks/81/loop_wrap = true
+tracks/81/imported = false
+tracks/81/enabled = true
+tracks/81/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0, 0, 0 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/82/type = "value"
+tracks/82/path = NodePath("Gear_42:rotation_degrees")
+tracks/82/interp = 1
+tracks/82/loop_wrap = true
+tracks/82/imported = false
+tracks/82/enabled = true
+tracks/82/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.15025, -0.072435, -0.38873 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/83/type = "value"
+tracks/83/path = NodePath("Gear_42:translation")
+tracks/83/interp = 1
+tracks/83/loop_wrap = true
+tracks/83/imported = false
+tracks/83/enabled = true
+tracks/83/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.52339, 0.65493, -0.42338 ), Vector3( -0.52339, 0.65493, -0.42338 ) ]
+}
+tracks/84/type = "value"
+tracks/84/path = NodePath("Gear_42/Gear_43:rotation_degrees")
+tracks/84/interp = 1
+tracks/84/loop_wrap = true
+tracks/84/imported = false
+tracks/84/enabled = true
+tracks/84/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 2.4115e-14, -1.0878e-14, -4.158e-15 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/85/type = "value"
+tracks/85/path = NodePath("Gear_42/Gear_43:translation")
+tracks/85/interp = 1
+tracks/85/loop_wrap = true
+tracks/85/imported = false
+tracks/85/enabled = true
+tracks/85/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.049572, -0.012807, 0.0041783 ), Vector3( -0.049563, -0.012782, 0.0041665 ) ]
+}
+tracks/86/type = "value"
+tracks/86/path = NodePath("Gear_42/Gear_44:rotation_degrees")
+tracks/86/interp = 1
+tracks/86/loop_wrap = true
+tracks/86/imported = false
+tracks/86/enabled = true
+tracks/86/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.10282, -0.055989, -0.40557 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/87/type = "value"
+tracks/87/path = NodePath("Gear_42/Gear_44:translation")
+tracks/87/interp = 1
+tracks/87/loop_wrap = true
+tracks/87/imported = false
+tracks/87/enabled = true
+tracks/87/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.12598, -0.045695, 0.0098489 ), Vector3( -0.12595, -0.045632, 0.009827 ) ]
+}
+tracks/88/type = "value"
+tracks/88/path = NodePath("Gear_42/Gear_44/Gear_45:rotation_degrees")
+tracks/88/interp = 1
+tracks/88/loop_wrap = true
+tracks/88/imported = false
+tracks/88/enabled = true
+tracks/88/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -1.448e-14, -3.447e-15, 2.1577e-14 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/89/type = "value"
+tracks/89/path = NodePath("Gear_42/Gear_44/Gear_45:translation")
+tracks/89/interp = 1
+tracks/89/loop_wrap = true
+tracks/89/imported = false
+tracks/89/enabled = true
+tracks/89/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.059598, -0.037415, 0.0055361 ), Vector3( -0.059554, -0.037353, 0.0055325 ) ]
+}
+tracks/90/type = "value"
+tracks/90/path = NodePath("Gear_46:rotation_degrees")
+tracks/90/interp = 1
+tracks/90/loop_wrap = true
+tracks/90/imported = false
+tracks/90/enabled = true
+tracks/90/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0.15025, 0.072434, -0.38872 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/91/type = "value"
+tracks/91/path = NodePath("Gear_46:translation")
+tracks/91/interp = 1
+tracks/91/loop_wrap = true
+tracks/91/imported = false
+tracks/91/enabled = true
+tracks/91/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.52339, 0.65493, 0.42338 ), Vector3( -0.52339, 0.65493, 0.42338 ) ]
+}
+tracks/92/type = "value"
+tracks/92/path = NodePath("Gear_46/Gear_47:rotation_degrees")
+tracks/92/interp = 1
+tracks/92/loop_wrap = true
+tracks/92/imported = false
+tracks/92/enabled = true
+tracks/92/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 3.9398e-14, 1.1699e-15, 1.285e-14 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/93/type = "value"
+tracks/93/path = NodePath("Gear_46/Gear_47:translation")
+tracks/93/interp = 1
+tracks/93/loop_wrap = true
+tracks/93/imported = false
+tracks/93/enabled = true
+tracks/93/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.049572, -0.012807, -0.0041783 ), Vector3( -0.049563, -0.012782, -0.0041665 ) ]
+}
+tracks/94/type = "value"
+tracks/94/path = NodePath("Gear_46/Gear_48:rotation_degrees")
+tracks/94/interp = 1
+tracks/94/loop_wrap = true
+tracks/94/imported = false
+tracks/94/enabled = true
+tracks/94/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0.10282, 0.055991, -0.40558 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/95/type = "value"
+tracks/95/path = NodePath("Gear_46/Gear_48:translation")
+tracks/95/interp = 1
+tracks/95/loop_wrap = true
+tracks/95/imported = false
+tracks/95/enabled = true
+tracks/95/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.12598, -0.045695, -0.0098489 ), Vector3( -0.12595, -0.045632, -0.0098271 ) ]
+}
+tracks/96/type = "value"
+tracks/96/path = NodePath("Gear_46/Gear_48/Gear_49:rotation_degrees")
+tracks/96/interp = 1
+tracks/96/loop_wrap = true
+tracks/96/imported = false
+tracks/96/enabled = true
+tracks/96/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 1.8787e-14, 1.525e-14, 3.3246e-15 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/97/type = "value"
+tracks/97/path = NodePath("Gear_46/Gear_48/Gear_49:translation")
+tracks/97/interp = 1
+tracks/97/loop_wrap = true
+tracks/97/imported = false
+tracks/97/enabled = true
+tracks/97/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.059599, -0.037415, -0.0055361 ), Vector3( -0.059554, -0.037353, -0.0055326 ) ]
+}
+
+[sub_resource type="Animation" id=6]
+length = 1.0
+tracks/0/type = "value"
+tracks/0/path = NodePath("Gear_1:rotation_degrees")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0, 0, 129.91 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("Gear_1:translation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0.75363, 0.37751, 0 ), Vector3( 0.75363, 0.37751, 0 ) ]
+}
+tracks/2/type = "value"
+tracks/2/path = NodePath("Gear_1/Gear_2:rotation_degrees")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0, 0, -8.629e-15 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/3/type = "value"
+tracks/3/path = NodePath("Gear_1/Gear_2:translation")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0.046513, -0.21732, 0 ), Vector3( 0.05748, -0.20924, 0 ) ]
+}
+tracks/4/type = "value"
+tracks/4/path = NodePath("Gear_1/Gear_3:rotation_degrees")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0, 0, -8.629e-15 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/5/type = "value"
+tracks/5/path = NodePath("Gear_1/Gear_3:translation")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.0050288, -0.054772, 0 ), Vector3( -0.0030953, -0.052067, 0 ) ]
+}
+tracks/6/type = "value"
+tracks/6/path = NodePath("Gear_1/Gear_3/Gear_4:rotation_degrees")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -4.581e-06, -3.7181e-06, -101.11 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/7/type = "value"
+tracks/7/path = NodePath("Gear_1/Gear_3/Gear_4:translation")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0.00016648, 0.00016116, 0 ), Vector3( 0.00016831, 0.00014716, 0 ) ]
+}
+tracks/8/type = "value"
+tracks/8/path = NodePath("Gear_1/Gear_5:rotation_degrees")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0, 0, -8.629e-15 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/9/type = "value"
+tracks/9/path = NodePath("Gear_1/Gear_5:translation")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0.041074, -0.13916, 0 ), Vector3( 0.048656, -0.13444, 0 ) ]
+}
+tracks/10/type = "value"
+tracks/10/path = NodePath("Gear_1/Gear_6:rotation_degrees")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0, 0, -8.629e-15 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/11/type = "value"
+tracks/11/path = NodePath("Gear_1/Gear_6:translation")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.00019176, -0.21484, -2.5961e-08 ), Vector3( 0.0083607, -0.20692, -2.5961e-08 ) ]
+}
+tracks/12/type = "value"
+tracks/12/path = NodePath("Gear_7:rotation_degrees")
+tracks/12/interp = 1
+tracks/12/loop_wrap = true
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 1.2505e-06, 2.1065e-06, 118.61 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/13/type = "value"
+tracks/13/path = NodePath("Gear_7:translation")
+tracks/13/interp = 1
+tracks/13/loop_wrap = true
+tracks/13/imported = false
+tracks/13/enabled = true
+tracks/13/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0.70321, 0.35088, 0 ), Vector3( 0.70321, 0.35088, 0 ) ]
+}
+tracks/14/type = "value"
+tracks/14/path = NodePath("Gear_8:rotation_degrees")
+tracks/14/interp = 1
+tracks/14/loop_wrap = true
+tracks/14/imported = false
+tracks/14/enabled = true
+tracks/14/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -1.291e-06, 2.6114e-06, -127.39 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/15/type = "value"
+tracks/15/path = NodePath("Gear_8:translation")
+tracks/15/interp = 1
+tracks/15/loop_wrap = true
+tracks/15/imported = false
+tracks/15/enabled = true
+tracks/15/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.43481, 0.36503, 0 ), Vector3( -0.43481, 0.36503, 0 ) ]
+}
+tracks/16/type = "value"
+tracks/16/path = NodePath("Gear_9:rotation_degrees")
+tracks/16/interp = 1
+tracks/16/loop_wrap = true
+tracks/16/imported = false
+tracks/16/enabled = true
+tracks/16/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0, 0, -114.93 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/17/type = "value"
+tracks/17/path = NodePath("Gear_9:translation")
+tracks/17/interp = 1
+tracks/17/loop_wrap = true
+tracks/17/imported = false
+tracks/17/enabled = true
+tracks/17/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.49092, 0.40457, 0 ), Vector3( -0.49092, 0.40457, 0 ) ]
+}
+tracks/18/type = "value"
+tracks/18/path = NodePath("Gear_9/Gear_10:rotation_degrees")
+tracks/18/interp = 1
+tracks/18/loop_wrap = true
+tracks/18/imported = false
+tracks/18/enabled = true
+tracks/18/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 4.8382e-05, 4.5977e-05, 88.17 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/19/type = "value"
+tracks/19/path = NodePath("Gear_9/Gear_10:translation")
+tracks/19/interp = 1
+tracks/19/loop_wrap = true
+tracks/19/imported = false
+tracks/19/enabled = true
+tracks/19/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.0018882, -0.055663, 0 ), Vector3( -0.0037434, -0.052162, 0 ) ]
+}
+tracks/20/type = "value"
+tracks/20/path = NodePath("Gear_9/Gear_11:rotation_degrees")
+tracks/20/interp = 1
+tracks/20/loop_wrap = true
+tracks/20/imported = false
+tracks/20/enabled = true
+tracks/20/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0, 0, 3.8219e-15 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/21/type = "value"
+tracks/21/path = NodePath("Gear_9/Gear_11:translation")
+tracks/21/interp = 1
+tracks/21/loop_wrap = true
+tracks/21/imported = false
+tracks/21/enabled = true
+tracks/21/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0.0073394, -0.25336, 2.2456e-14 ), Vector3( 2.0683e-08, -0.22706, 2.2394e-14 ) ]
+}
+tracks/22/type = "value"
+tracks/22/path = NodePath("Gear_12:rotation_degrees")
+tracks/22/interp = 1
+tracks/22/loop_wrap = true
+tracks/22/imported = false
+tracks/22/enabled = true
+tracks/22/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 5.8529e-06, -5.0904e-06, -82.029 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/23/type = "value"
+tracks/23/path = NodePath("Gear_12:translation")
+tracks/23/interp = 1
+tracks/23/loop_wrap = true
+tracks/23/imported = false
+tracks/23/enabled = true
+tracks/23/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.66258, 0.57824, -0.64052 ), Vector3( -0.66258, 0.57824, -0.64052 ) ]
+}
+tracks/24/type = "value"
+tracks/24/path = NodePath("Gear_12/Gear_13:rotation_degrees")
+tracks/24/interp = 1
+tracks/24/loop_wrap = true
+tracks/24/imported = false
+tracks/24/enabled = true
+tracks/24/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -8.523e-07, 3.3563e-06, 39.641 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/25/type = "value"
+tracks/25/path = NodePath("Gear_12/Gear_13:translation")
+tracks/25/interp = 1
+tracks/25/loop_wrap = true
+tracks/25/imported = false
+tracks/25/enabled = true
+tracks/25/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.01909, -0.29495, 0.00049023 ), Vector3( -0.017385, -0.27223, 0.00049022 ) ]
+}
+tracks/26/type = "value"
+tracks/26/path = NodePath("Gear_12/Gear_14:rotation_degrees")
+tracks/26/interp = 1
+tracks/26/loop_wrap = true
+tracks/26/imported = false
+tracks/26/enabled = true
+tracks/26/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 6.4624e-06, -5.9199e-06, -39.391 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/27/type = "value"
+tracks/27/path = NodePath("Gear_12/Gear_14:translation")
+tracks/27/interp = 1
+tracks/27/loop_wrap = true
+tracks/27/imported = false
+tracks/27/enabled = true
+tracks/27/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.018404, -0.41972, 6.5841e-05 ), Vector3( -0.015252, -0.3561, 6.5745e-05 ) ]
+}
+tracks/28/type = "value"
+tracks/28/path = NodePath("Gear_12/Gear_15:rotation_degrees")
+tracks/28/interp = 1
+tracks/28/loop_wrap = true
+tracks/28/imported = false
+tracks/28/enabled = true
+tracks/28/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -5.4395e-20, -8.2554e-21, 8.188e-15 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/29/type = "value"
+tracks/29/path = NodePath("Gear_12/Gear_15:translation")
+tracks/29/interp = 1
+tracks/29/loop_wrap = true
+tracks/29/imported = false
+tracks/29/enabled = true
+tracks/29/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.00034626, -0.033649, 1.342e-07 ), Vector3( -8.7736e-08, -5.9056e-09, 1.6355e-08 ) ]
+}
+tracks/30/type = "value"
+tracks/30/path = NodePath("Gear_16:rotation_degrees")
+tracks/30/interp = 1
+tracks/30/loop_wrap = true
+tracks/30/imported = false
+tracks/30/enabled = true
+tracks/30/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -8.1653e-05, 1.8222e-05, -25.16 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/31/type = "value"
+tracks/31/path = NodePath("Gear_16:translation")
+tracks/31/interp = 1
+tracks/31/loop_wrap = true
+tracks/31/imported = false
+tracks/31/enabled = true
+tracks/31/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.40216, 0.54326, -0.64007 ), Vector3( -0.40216, 0.54326, -0.64007 ) ]
+}
+tracks/32/type = "value"
+tracks/32/path = NodePath("Gear_16/Gear_17:rotation_degrees")
+tracks/32/interp = 1
+tracks/32/loop_wrap = true
+tracks/32/imported = false
+tracks/32/enabled = true
+tracks/32/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0.00010294, 1.4208e-05, 15.934 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/33/type = "value"
+tracks/33/path = NodePath("Gear_16/Gear_17:translation")
+tracks/33/interp = 1
+tracks/33/loop_wrap = true
+tracks/33/imported = false
+tracks/33/enabled = true
+tracks/33/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.20319, -0.099327, 3.5155e-05 ), Vector3( -0.20318, -0.09161, 3.5178e-05 ) ]
+}
+tracks/34/type = "value"
+tracks/34/path = NodePath("Gear_16/Gear_18:rotation_degrees")
+tracks/34/interp = 1
+tracks/34/loop_wrap = true
+tracks/34/imported = false
+tracks/34/enabled = true
+tracks/34/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -5.0166e-19, 2.3599e-19, -2.4371e-14 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/35/type = "value"
+tracks/35/path = NodePath("Gear_16/Gear_18:translation")
+tracks/35/interp = 1
+tracks/35/loop_wrap = true
+tracks/35/imported = false
+tracks/35/enabled = true
+tracks/35/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.3264, -0.15685, 0.00010785 ), Vector3( -0.19416, -0.087364, 0.00010794 ) ]
+}
+tracks/36/type = "value"
+tracks/36/path = NodePath("Gear_19:rotation_degrees")
+tracks/36/interp = 1
+tracks/36/loop_wrap = true
+tracks/36/imported = false
+tracks/36/enabled = true
+tracks/36/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -7.2003, 65.62, -86.718 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/37/type = "value"
+tracks/37/path = NodePath("Gear_19:translation")
+tracks/37/interp = 1
+tracks/37/loop_wrap = true
+tracks/37/imported = false
+tracks/37/enabled = true
+tracks/37/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.66258, 0.57824, 0.64052 ), Vector3( -0.66258, 0.57824, 0.64052 ) ]
+}
+tracks/38/type = "value"
+tracks/38/path = NodePath("Gear_19/Gear_20:rotation_degrees")
+tracks/38/interp = 1
+tracks/38/loop_wrap = true
+tracks/38/imported = false
+tracks/38/enabled = true
+tracks/38/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 65.825, -0.06855, 39.64 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/39/type = "value"
+tracks/39/path = NodePath("Gear_19/Gear_20:translation")
+tracks/39/interp = 1
+tracks/39/loop_wrap = true
+tracks/39/imported = false
+tracks/39/enabled = true
+tracks/39/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.01877, -0.12034, -0.26931 ), Vector3( -0.017385, -0.27223, -0.0004902 ) ]
+}
+tracks/40/type = "value"
+tracks/40/path = NodePath("Gear_19/Gear_21:rotation_degrees")
+tracks/40/interp = 1
+tracks/40/loop_wrap = true
+tracks/40/imported = false
+tracks/40/enabled = true
+tracks/40/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 65.825, -0.068559, -39.391 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/41/type = "value"
+tracks/41/path = NodePath("Gear_19/Gear_21:translation")
+tracks/41/interp = 1
+tracks/41/loop_wrap = true
+tracks/41/imported = false
+tracks/41/enabled = true
+tracks/41/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.017948, -0.17183, -0.38296 ), Vector3( -0.015252, -0.3561, -6.5729e-05 ) ]
+}
+tracks/42/type = "value"
+tracks/42/path = NodePath("Gear_19/Gear_22:rotation_degrees")
+tracks/42/interp = 1
+tracks/42/loop_wrap = true
+tracks/42/imported = false
+tracks/42/enabled = true
+tracks/42/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -8.2919e-15, 2.4178e-14, 9.6553e-15 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/43/type = "value"
+tracks/43/path = NodePath("Gear_19/Gear_22:translation")
+tracks/43/interp = 1
+tracks/43/loop_wrap = true
+tracks/43/imported = false
+tracks/43/enabled = true
+tracks/43/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.00030974, -0.01378, -0.030698 ), Vector3( -8.2677e-08, -2.0822e-12, -6.0057e-08 ) ]
+}
+tracks/44/type = "value"
+tracks/44/path = NodePath("Gear_23:rotation_degrees")
+tracks/44/interp = 1
+tracks/44/loop_wrap = true
+tracks/44/imported = false
+tracks/44/enabled = true
+tracks/44/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0.0010915, -180, -154.76 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/45/type = "value"
+tracks/45/path = NodePath("Gear_23:translation")
+tracks/45/interp = 1
+tracks/45/loop_wrap = true
+tracks/45/imported = false
+tracks/45/enabled = true
+tracks/45/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.40216, 0.54326, 0.64007 ), Vector3( -0.40216, 0.54326, 0.64007 ) ]
+}
+tracks/46/type = "value"
+tracks/46/path = NodePath("Gear_23/Gear_24:rotation_degrees")
+tracks/46/interp = 1
+tracks/46/loop_wrap = true
+tracks/46/imported = false
+tracks/46/enabled = true
+tracks/46/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0.00084344, 3.2167e-05, 15.912 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/47/type = "value"
+tracks/47/path = NodePath("Gear_23/Gear_24:translation")
+tracks/47/interp = 1
+tracks/47/loop_wrap = true
+tracks/47/imported = false
+tracks/47/enabled = true
+tracks/47/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.20304, 0.099615, 3.7662e-05 ), Vector3( -0.20318, -0.09161, -3.3976e-05 ) ]
+}
+tracks/48/type = "value"
+tracks/48/path = NodePath("Gear_23/Gear_25:rotation_degrees")
+tracks/48/interp = 1
+tracks/48/loop_wrap = true
+tracks/48/imported = false
+tracks/48/enabled = true
+tracks/48/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 2.056e-18, 7.4571e-19, 2.7872e-14 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/49/type = "value"
+tracks/49/path = NodePath("Gear_23/Gear_25:translation")
+tracks/49/interp = 1
+tracks/49/loop_wrap = true
+tracks/49/imported = false
+tracks/49/enabled = true
+tracks/49/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.32618, 0.15732, 0.0001118 ), Vector3( -0.19416, -0.087364, -0.00010679 ) ]
+}
+tracks/50/type = "value"
+tracks/50/path = NodePath("Gear_26:rotation_degrees")
+tracks/50/interp = 1
+tracks/50/loop_wrap = true
+tracks/50/imported = false
+tracks/50/enabled = true
+tracks/50/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.91055, -0.04693, -6.1845e-05 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/51/type = "value"
+tracks/51/path = NodePath("Gear_26:translation")
+tracks/51/interp = 1
+tracks/51/loop_wrap = true
+tracks/51/imported = false
+tracks/51/enabled = true
+tracks/51/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0.99284, 0.36616, -0.055191 ), Vector3( 0.99284, 0.36616, -0.055191 ) ]
+}
+tracks/52/type = "value"
+tracks/52/path = NodePath("Gear_26/Gear_27:rotation_degrees")
+tracks/52/interp = 1
+tracks/52/loop_wrap = true
+tracks/52/imported = false
+tracks/52/enabled = true
+tracks/52/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 5.8301e-14, 4.7241e-15, -1.0738e-14 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/53/type = "value"
+tracks/53/path = NodePath("Gear_26/Gear_27:translation")
+tracks/53/interp = 1
+tracks/53/loop_wrap = true
+tracks/53/imported = false
+tracks/53/enabled = true
+tracks/53/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0, 0, 0 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/54/type = "value"
+tracks/54/path = NodePath("Gear_28:rotation_degrees")
+tracks/54/interp = 1
+tracks/54/loop_wrap = true
+tracks/54/imported = false
+tracks/54/enabled = true
+tracks/54/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0.91055, 0.04693, -6.1845e-05 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/55/type = "value"
+tracks/55/path = NodePath("Gear_28:translation")
+tracks/55/interp = 1
+tracks/55/loop_wrap = true
+tracks/55/imported = false
+tracks/55/enabled = true
+tracks/55/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0.99284, 0.36616, 0.055191 ), Vector3( 0.99284, 0.36616, 0.055191 ) ]
+}
+tracks/56/type = "value"
+tracks/56/path = NodePath("Gear_28/Gear_29:rotation_degrees")
+tracks/56/interp = 1
+tracks/56/loop_wrap = true
+tracks/56/imported = false
+tracks/56/enabled = true
+tracks/56/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -1.5307e-14, -1.8399e-15, 1.8307e-14 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/57/type = "value"
+tracks/57/path = NodePath("Gear_28/Gear_29:translation")
+tracks/57/interp = 1
+tracks/57/loop_wrap = true
+tracks/57/imported = false
+tracks/57/enabled = true
+tracks/57/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0, 0, 0 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/58/type = "value"
+tracks/58/path = NodePath("Gear_30:rotation_degrees")
+tracks/58/interp = 1
+tracks/58/loop_wrap = true
+tracks/58/imported = false
+tracks/58/enabled = true
+tracks/58/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.91112, 0.033307, -0.00026466 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/59/type = "value"
+tracks/59/path = NodePath("Gear_30:translation")
+tracks/59/interp = 1
+tracks/59/loop_wrap = true
+tracks/59/imported = false
+tracks/59/enabled = true
+tracks/59/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.70664, 0.39756, -0.083607 ), Vector3( -0.70664, 0.39756, -0.083607 ) ]
+}
+tracks/60/type = "value"
+tracks/60/path = NodePath("Gear_30/Gear_31:rotation_degrees")
+tracks/60/interp = 1
+tracks/60/loop_wrap = true
+tracks/60/imported = false
+tracks/60/enabled = true
+tracks/60/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 1.0778e-14, 1.6279e-15, -3.7324e-14 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/61/type = "value"
+tracks/61/path = NodePath("Gear_30/Gear_31:translation")
+tracks/61/interp = 1
+tracks/61/loop_wrap = true
+tracks/61/imported = false
+tracks/61/enabled = true
+tracks/61/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0, 0, 0 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/62/type = "value"
+tracks/62/path = NodePath("Gear_32:rotation_degrees")
+tracks/62/interp = 1
+tracks/62/loop_wrap = true
+tracks/62/imported = false
+tracks/62/enabled = true
+tracks/62/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0.91112, -0.033307, -0.00026465 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/63/type = "value"
+tracks/63/path = NodePath("Gear_32:translation")
+tracks/63/interp = 1
+tracks/63/loop_wrap = true
+tracks/63/imported = false
+tracks/63/enabled = true
+tracks/63/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.70664, 0.39756, 0.083607 ), Vector3( -0.70664, 0.39756, 0.083607 ) ]
+}
+tracks/64/type = "value"
+tracks/64/path = NodePath("Gear_32/Gear_33:rotation_degrees")
+tracks/64/interp = 1
+tracks/64/loop_wrap = true
+tracks/64/imported = false
+tracks/64/enabled = true
+tracks/64/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -5.8435e-15, -1.759e-16, -3.2309e-15 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/65/type = "value"
+tracks/65/path = NodePath("Gear_32/Gear_33:translation")
+tracks/65/interp = 1
+tracks/65/loop_wrap = true
+tracks/65/imported = false
+tracks/65/enabled = true
+tracks/65/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0, 0, 0 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/66/type = "value"
+tracks/66/path = NodePath("Gear_34:rotation_degrees")
+tracks/66/interp = 1
+tracks/66/loop_wrap = true
+tracks/66/imported = false
+tracks/66/enabled = true
+tracks/66/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.7405, -0.017602, 0.00011354 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/67/type = "value"
+tracks/67/path = NodePath("Gear_34:translation")
+tracks/67/interp = 1
+tracks/67/loop_wrap = true
+tracks/67/imported = false
+tracks/67/enabled = true
+tracks/67/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.89251, 0.51849, -0.66643 ), Vector3( -0.89251, 0.51849, -0.66643 ) ]
+}
+tracks/68/type = "value"
+tracks/68/path = NodePath("Gear_34/Gear_35:rotation_degrees")
+tracks/68/interp = 1
+tracks/68/loop_wrap = true
+tracks/68/imported = false
+tracks/68/enabled = true
+tracks/68/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 1.7952e-14, 1.1854e-15, 2.6268e-15 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/69/type = "value"
+tracks/69/path = NodePath("Gear_34/Gear_35:translation")
+tracks/69/interp = 1
+tracks/69/loop_wrap = true
+tracks/69/imported = false
+tracks/69/enabled = true
+tracks/69/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0, 0, 0 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/70/type = "value"
+tracks/70/path = NodePath("Gear_36:rotation_degrees")
+tracks/70/interp = 1
+tracks/70/loop_wrap = true
+tracks/70/imported = false
+tracks/70/enabled = true
+tracks/70/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0.7405, 0.017602, 0.00011354 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/71/type = "value"
+tracks/71/path = NodePath("Gear_36:translation")
+tracks/71/interp = 1
+tracks/71/loop_wrap = true
+tracks/71/imported = false
+tracks/71/enabled = true
+tracks/71/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.89251, 0.51849, -0.61347 ), Vector3( -0.89251, 0.51849, -0.61347 ) ]
+}
+tracks/72/type = "value"
+tracks/72/path = NodePath("Gear_36/Gear_37:rotation_degrees")
+tracks/72/interp = 1
+tracks/72/loop_wrap = true
+tracks/72/imported = false
+tracks/72/enabled = true
+tracks/72/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 3.4936e-14, 1.3907e-15, 1.7866e-15 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/73/type = "value"
+tracks/73/path = NodePath("Gear_36/Gear_37:translation")
+tracks/73/interp = 1
+tracks/73/loop_wrap = true
+tracks/73/imported = false
+tracks/73/enabled = true
+tracks/73/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0, 0, 0 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/74/type = "value"
+tracks/74/path = NodePath("Gear_38:rotation_degrees")
+tracks/74/interp = 1
+tracks/74/loop_wrap = true
+tracks/74/imported = false
+tracks/74/enabled = true
+tracks/74/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.7405, -0.017602, 0.00011354 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/75/type = "value"
+tracks/75/path = NodePath("Gear_38:translation")
+tracks/75/interp = 1
+tracks/75/loop_wrap = true
+tracks/75/imported = false
+tracks/75/enabled = true
+tracks/75/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.89251, 0.51849, 0.61347 ), Vector3( -0.89251, 0.51849, 0.61347 ) ]
+}
+tracks/76/type = "value"
+tracks/76/path = NodePath("Gear_38/Gear_39:rotation_degrees")
+tracks/76/interp = 1
+tracks/76/loop_wrap = true
+tracks/76/imported = false
+tracks/76/enabled = true
+tracks/76/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 1.7952e-14, 1.1854e-15, 2.6268e-15 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/77/type = "value"
+tracks/77/path = NodePath("Gear_38/Gear_39:translation")
+tracks/77/interp = 1
+tracks/77/loop_wrap = true
+tracks/77/imported = false
+tracks/77/enabled = true
+tracks/77/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0, 0, 0 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/78/type = "value"
+tracks/78/path = NodePath("Gear_40:rotation_degrees")
+tracks/78/interp = 1
+tracks/78/loop_wrap = true
+tracks/78/imported = false
+tracks/78/enabled = true
+tracks/78/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0.7405, 0.017602, 0.00011354 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/79/type = "value"
+tracks/79/path = NodePath("Gear_40:translation")
+tracks/79/interp = 1
+tracks/79/loop_wrap = true
+tracks/79/imported = false
+tracks/79/enabled = true
+tracks/79/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.89251, 0.51849, 0.66643 ), Vector3( -0.89251, 0.51849, 0.66643 ) ]
+}
+tracks/80/type = "value"
+tracks/80/path = NodePath("Gear_40/Gear_41:rotation_degrees")
+tracks/80/interp = 1
+tracks/80/loop_wrap = true
+tracks/80/imported = false
+tracks/80/enabled = true
+tracks/80/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 3.4936e-14, 1.3907e-15, 1.7866e-15 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/81/type = "value"
+tracks/81/path = NodePath("Gear_40/Gear_41:translation")
+tracks/81/interp = 1
+tracks/81/loop_wrap = true
+tracks/81/imported = false
+tracks/81/enabled = true
+tracks/81/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0, 0, 0 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/82/type = "value"
+tracks/82/path = NodePath("Gear_42:rotation_degrees")
+tracks/82/interp = 1
+tracks/82/loop_wrap = true
+tracks/82/imported = false
+tracks/82/enabled = true
+tracks/82/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.15025, -0.072435, -0.38873 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/83/type = "value"
+tracks/83/path = NodePath("Gear_42:translation")
+tracks/83/interp = 1
+tracks/83/loop_wrap = true
+tracks/83/imported = false
+tracks/83/enabled = true
+tracks/83/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.52339, 0.65493, -0.42338 ), Vector3( -0.52339, 0.65493, -0.42338 ) ]
+}
+tracks/84/type = "value"
+tracks/84/path = NodePath("Gear_42/Gear_43:rotation_degrees")
+tracks/84/interp = 1
+tracks/84/loop_wrap = true
+tracks/84/imported = false
+tracks/84/enabled = true
+tracks/84/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 2.4115e-14, -1.0878e-14, -4.158e-15 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/85/type = "value"
+tracks/85/path = NodePath("Gear_42/Gear_43:translation")
+tracks/85/interp = 1
+tracks/85/loop_wrap = true
+tracks/85/imported = false
+tracks/85/enabled = true
+tracks/85/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.049572, -0.012807, 0.0041783 ), Vector3( -0.049563, -0.012782, 0.0041665 ) ]
+}
+tracks/86/type = "value"
+tracks/86/path = NodePath("Gear_42/Gear_44:rotation_degrees")
+tracks/86/interp = 1
+tracks/86/loop_wrap = true
+tracks/86/imported = false
+tracks/86/enabled = true
+tracks/86/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.10282, -0.055989, -0.40557 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/87/type = "value"
+tracks/87/path = NodePath("Gear_42/Gear_44:translation")
+tracks/87/interp = 1
+tracks/87/loop_wrap = true
+tracks/87/imported = false
+tracks/87/enabled = true
+tracks/87/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.12598, -0.045695, 0.0098489 ), Vector3( -0.12595, -0.045632, 0.009827 ) ]
+}
+tracks/88/type = "value"
+tracks/88/path = NodePath("Gear_42/Gear_44/Gear_45:rotation_degrees")
+tracks/88/interp = 1
+tracks/88/loop_wrap = true
+tracks/88/imported = false
+tracks/88/enabled = true
+tracks/88/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -1.448e-14, -3.447e-15, 2.1577e-14 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/89/type = "value"
+tracks/89/path = NodePath("Gear_42/Gear_44/Gear_45:translation")
+tracks/89/interp = 1
+tracks/89/loop_wrap = true
+tracks/89/imported = false
+tracks/89/enabled = true
+tracks/89/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.059598, -0.037415, 0.0055361 ), Vector3( -0.059554, -0.037353, 0.0055325 ) ]
+}
+tracks/90/type = "value"
+tracks/90/path = NodePath("Gear_46:rotation_degrees")
+tracks/90/interp = 1
+tracks/90/loop_wrap = true
+tracks/90/imported = false
+tracks/90/enabled = true
+tracks/90/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0.15025, 0.072434, -0.38872 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/91/type = "value"
+tracks/91/path = NodePath("Gear_46:translation")
+tracks/91/interp = 1
+tracks/91/loop_wrap = true
+tracks/91/imported = false
+tracks/91/enabled = true
+tracks/91/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.52339, 0.65493, 0.42338 ), Vector3( -0.52339, 0.65493, 0.42338 ) ]
+}
+tracks/92/type = "value"
+tracks/92/path = NodePath("Gear_46/Gear_47:rotation_degrees")
+tracks/92/interp = 1
+tracks/92/loop_wrap = true
+tracks/92/imported = false
+tracks/92/enabled = true
+tracks/92/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 3.9398e-14, 1.1699e-15, 1.285e-14 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/93/type = "value"
+tracks/93/path = NodePath("Gear_46/Gear_47:translation")
+tracks/93/interp = 1
+tracks/93/loop_wrap = true
+tracks/93/imported = false
+tracks/93/enabled = true
+tracks/93/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.049572, -0.012807, -0.0041783 ), Vector3( -0.049563, -0.012782, -0.0041665 ) ]
+}
+tracks/94/type = "value"
+tracks/94/path = NodePath("Gear_46/Gear_48:rotation_degrees")
+tracks/94/interp = 1
+tracks/94/loop_wrap = true
+tracks/94/imported = false
+tracks/94/enabled = true
+tracks/94/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0.10282, 0.055991, -0.40558 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/95/type = "value"
+tracks/95/path = NodePath("Gear_46/Gear_48:translation")
+tracks/95/interp = 1
+tracks/95/loop_wrap = true
+tracks/95/imported = false
+tracks/95/enabled = true
+tracks/95/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.12598, -0.045695, -0.0098489 ), Vector3( -0.12595, -0.045632, -0.0098271 ) ]
+}
+tracks/96/type = "value"
+tracks/96/path = NodePath("Gear_46/Gear_48/Gear_49:rotation_degrees")
+tracks/96/interp = 1
+tracks/96/loop_wrap = true
+tracks/96/imported = false
+tracks/96/enabled = true
+tracks/96/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 1.8787e-14, 1.525e-14, 3.3246e-15 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/97/type = "value"
+tracks/97/path = NodePath("Gear_46/Gear_48/Gear_49:translation")
+tracks/97/interp = 1
+tracks/97/loop_wrap = true
+tracks/97/imported = false
+tracks/97/enabled = true
+tracks/97/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.059599, -0.037415, -0.0055361 ), Vector3( -0.059554, -0.037353, -0.0055326 ) ]
+}
+
+[sub_resource type="Animation" id=7]
+length = 1.0
+tracks/0/type = "value"
+tracks/0/path = NodePath("Gear_1:rotation_degrees")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0, 0, 129.91 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("Gear_1:translation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0.75363, 0.37751, 0 ), Vector3( 0.75363, 0.37751, 0 ) ]
+}
+tracks/2/type = "value"
+tracks/2/path = NodePath("Gear_1/Gear_2:rotation_degrees")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0, 0, -8.629e-15 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/3/type = "value"
+tracks/3/path = NodePath("Gear_1/Gear_2:translation")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0.046513, -0.21732, 0 ), Vector3( 0.05748, -0.20924, 0 ) ]
+}
+tracks/4/type = "value"
+tracks/4/path = NodePath("Gear_1/Gear_3:rotation_degrees")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0, 0, -8.629e-15 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/5/type = "value"
+tracks/5/path = NodePath("Gear_1/Gear_3:translation")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.0050288, -0.054772, 0 ), Vector3( -0.0030953, -0.052067, 0 ) ]
+}
+tracks/6/type = "value"
+tracks/6/path = NodePath("Gear_1/Gear_3/Gear_4:rotation_degrees")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -4.581e-06, -3.7181e-06, -101.11 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/7/type = "value"
+tracks/7/path = NodePath("Gear_1/Gear_3/Gear_4:translation")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0.00016648, 0.00016116, 0 ), Vector3( 0.00016831, 0.00014716, 0 ) ]
+}
+tracks/8/type = "value"
+tracks/8/path = NodePath("Gear_1/Gear_5:rotation_degrees")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0, 0, -8.629e-15 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/9/type = "value"
+tracks/9/path = NodePath("Gear_1/Gear_5:translation")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0.041074, -0.13916, 0 ), Vector3( 0.048656, -0.13444, 0 ) ]
+}
+tracks/10/type = "value"
+tracks/10/path = NodePath("Gear_1/Gear_6:rotation_degrees")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0, 0, -8.629e-15 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/11/type = "value"
+tracks/11/path = NodePath("Gear_1/Gear_6:translation")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.00019176, -0.21484, -2.5961e-08 ), Vector3( 0.0083607, -0.20692, -2.5961e-08 ) ]
+}
+tracks/12/type = "value"
+tracks/12/path = NodePath("Gear_7:rotation_degrees")
+tracks/12/interp = 1
+tracks/12/loop_wrap = true
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 1.2505e-06, 2.1065e-06, 118.61 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/13/type = "value"
+tracks/13/path = NodePath("Gear_7:translation")
+tracks/13/interp = 1
+tracks/13/loop_wrap = true
+tracks/13/imported = false
+tracks/13/enabled = true
+tracks/13/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0.70321, 0.35088, 0 ), Vector3( 0.70321, 0.35088, 0 ) ]
+}
+tracks/14/type = "value"
+tracks/14/path = NodePath("Gear_8:rotation_degrees")
+tracks/14/interp = 1
+tracks/14/loop_wrap = true
+tracks/14/imported = false
+tracks/14/enabled = true
+tracks/14/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -1.291e-06, 2.6114e-06, -127.39 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/15/type = "value"
+tracks/15/path = NodePath("Gear_8:translation")
+tracks/15/interp = 1
+tracks/15/loop_wrap = true
+tracks/15/imported = false
+tracks/15/enabled = true
+tracks/15/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.43481, 0.36503, 0 ), Vector3( -0.43481, 0.36503, 0 ) ]
+}
+tracks/16/type = "value"
+tracks/16/path = NodePath("Gear_9:rotation_degrees")
+tracks/16/interp = 1
+tracks/16/loop_wrap = true
+tracks/16/imported = false
+tracks/16/enabled = true
+tracks/16/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0, 0, -114.93 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/17/type = "value"
+tracks/17/path = NodePath("Gear_9:translation")
+tracks/17/interp = 1
+tracks/17/loop_wrap = true
+tracks/17/imported = false
+tracks/17/enabled = true
+tracks/17/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.49092, 0.40457, 0 ), Vector3( -0.49092, 0.40457, 0 ) ]
+}
+tracks/18/type = "value"
+tracks/18/path = NodePath("Gear_9/Gear_10:rotation_degrees")
+tracks/18/interp = 1
+tracks/18/loop_wrap = true
+tracks/18/imported = false
+tracks/18/enabled = true
+tracks/18/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 4.8382e-05, 4.5977e-05, 88.17 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/19/type = "value"
+tracks/19/path = NodePath("Gear_9/Gear_10:translation")
+tracks/19/interp = 1
+tracks/19/loop_wrap = true
+tracks/19/imported = false
+tracks/19/enabled = true
+tracks/19/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.0018882, -0.055663, 0 ), Vector3( -0.0037434, -0.052162, 0 ) ]
+}
+tracks/20/type = "value"
+tracks/20/path = NodePath("Gear_9/Gear_11:rotation_degrees")
+tracks/20/interp = 1
+tracks/20/loop_wrap = true
+tracks/20/imported = false
+tracks/20/enabled = true
+tracks/20/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0, 0, 3.8219e-15 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/21/type = "value"
+tracks/21/path = NodePath("Gear_9/Gear_11:translation")
+tracks/21/interp = 1
+tracks/21/loop_wrap = true
+tracks/21/imported = false
+tracks/21/enabled = true
+tracks/21/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0.0073394, -0.25336, 2.2456e-14 ), Vector3( 2.0683e-08, -0.22706, 2.2394e-14 ) ]
+}
+tracks/22/type = "value"
+tracks/22/path = NodePath("Gear_12:rotation_degrees")
+tracks/22/interp = 1
+tracks/22/loop_wrap = true
+tracks/22/imported = false
+tracks/22/enabled = true
+tracks/22/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 5.8529e-06, -5.0904e-06, -82.029 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/23/type = "value"
+tracks/23/path = NodePath("Gear_12:translation")
+tracks/23/interp = 1
+tracks/23/loop_wrap = true
+tracks/23/imported = false
+tracks/23/enabled = true
+tracks/23/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.66258, 0.57824, -0.64052 ), Vector3( -0.66258, 0.57824, -0.64052 ) ]
+}
+tracks/24/type = "value"
+tracks/24/path = NodePath("Gear_12/Gear_13:rotation_degrees")
+tracks/24/interp = 1
+tracks/24/loop_wrap = true
+tracks/24/imported = false
+tracks/24/enabled = true
+tracks/24/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -8.523e-07, 3.3563e-06, 39.641 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/25/type = "value"
+tracks/25/path = NodePath("Gear_12/Gear_13:translation")
+tracks/25/interp = 1
+tracks/25/loop_wrap = true
+tracks/25/imported = false
+tracks/25/enabled = true
+tracks/25/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.01909, -0.29495, 0.00049023 ), Vector3( -0.017385, -0.27223, 0.00049022 ) ]
+}
+tracks/26/type = "value"
+tracks/26/path = NodePath("Gear_12/Gear_14:rotation_degrees")
+tracks/26/interp = 1
+tracks/26/loop_wrap = true
+tracks/26/imported = false
+tracks/26/enabled = true
+tracks/26/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 6.4624e-06, -5.9199e-06, -39.391 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/27/type = "value"
+tracks/27/path = NodePath("Gear_12/Gear_14:translation")
+tracks/27/interp = 1
+tracks/27/loop_wrap = true
+tracks/27/imported = false
+tracks/27/enabled = true
+tracks/27/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.018404, -0.41972, 6.5841e-05 ), Vector3( -0.015252, -0.3561, 6.5745e-05 ) ]
+}
+tracks/28/type = "value"
+tracks/28/path = NodePath("Gear_12/Gear_15:rotation_degrees")
+tracks/28/interp = 1
+tracks/28/loop_wrap = true
+tracks/28/imported = false
+tracks/28/enabled = true
+tracks/28/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -5.4395e-20, -8.2554e-21, 8.188e-15 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/29/type = "value"
+tracks/29/path = NodePath("Gear_12/Gear_15:translation")
+tracks/29/interp = 1
+tracks/29/loop_wrap = true
+tracks/29/imported = false
+tracks/29/enabled = true
+tracks/29/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.00034626, -0.033649, 1.342e-07 ), Vector3( -8.7736e-08, -5.9056e-09, 1.6355e-08 ) ]
+}
+tracks/30/type = "value"
+tracks/30/path = NodePath("Gear_16:rotation_degrees")
+tracks/30/interp = 1
+tracks/30/loop_wrap = true
+tracks/30/imported = false
+tracks/30/enabled = true
+tracks/30/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -8.1653e-05, 1.8222e-05, -25.16 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/31/type = "value"
+tracks/31/path = NodePath("Gear_16:translation")
+tracks/31/interp = 1
+tracks/31/loop_wrap = true
+tracks/31/imported = false
+tracks/31/enabled = true
+tracks/31/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.40216, 0.54326, -0.64007 ), Vector3( -0.40216, 0.54326, -0.64007 ) ]
+}
+tracks/32/type = "value"
+tracks/32/path = NodePath("Gear_16/Gear_17:rotation_degrees")
+tracks/32/interp = 1
+tracks/32/loop_wrap = true
+tracks/32/imported = false
+tracks/32/enabled = true
+tracks/32/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0.00010294, 1.4208e-05, 15.934 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/33/type = "value"
+tracks/33/path = NodePath("Gear_16/Gear_17:translation")
+tracks/33/interp = 1
+tracks/33/loop_wrap = true
+tracks/33/imported = false
+tracks/33/enabled = true
+tracks/33/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.20319, -0.099327, 3.5155e-05 ), Vector3( -0.20318, -0.09161, 3.5178e-05 ) ]
+}
+tracks/34/type = "value"
+tracks/34/path = NodePath("Gear_16/Gear_18:rotation_degrees")
+tracks/34/interp = 1
+tracks/34/loop_wrap = true
+tracks/34/imported = false
+tracks/34/enabled = true
+tracks/34/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -5.0166e-19, 2.3599e-19, -2.4371e-14 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/35/type = "value"
+tracks/35/path = NodePath("Gear_16/Gear_18:translation")
+tracks/35/interp = 1
+tracks/35/loop_wrap = true
+tracks/35/imported = false
+tracks/35/enabled = true
+tracks/35/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.3264, -0.15685, 0.00010785 ), Vector3( -0.19416, -0.087364, 0.00010794 ) ]
+}
+tracks/36/type = "value"
+tracks/36/path = NodePath("Gear_19:rotation_degrees")
+tracks/36/interp = 1
+tracks/36/loop_wrap = true
+tracks/36/imported = false
+tracks/36/enabled = true
+tracks/36/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -7.2003, 65.62, -86.718 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/37/type = "value"
+tracks/37/path = NodePath("Gear_19:translation")
+tracks/37/interp = 1
+tracks/37/loop_wrap = true
+tracks/37/imported = false
+tracks/37/enabled = true
+tracks/37/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.66258, 0.57824, 0.64052 ), Vector3( -0.66258, 0.57824, 0.64052 ) ]
+}
+tracks/38/type = "value"
+tracks/38/path = NodePath("Gear_19/Gear_20:rotation_degrees")
+tracks/38/interp = 1
+tracks/38/loop_wrap = true
+tracks/38/imported = false
+tracks/38/enabled = true
+tracks/38/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 65.825, -0.06855, 39.64 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/39/type = "value"
+tracks/39/path = NodePath("Gear_19/Gear_20:translation")
+tracks/39/interp = 1
+tracks/39/loop_wrap = true
+tracks/39/imported = false
+tracks/39/enabled = true
+tracks/39/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.01877, -0.12034, -0.26931 ), Vector3( -0.017385, -0.27223, -0.0004902 ) ]
+}
+tracks/40/type = "value"
+tracks/40/path = NodePath("Gear_19/Gear_21:rotation_degrees")
+tracks/40/interp = 1
+tracks/40/loop_wrap = true
+tracks/40/imported = false
+tracks/40/enabled = true
+tracks/40/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 65.825, -0.068559, -39.391 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/41/type = "value"
+tracks/41/path = NodePath("Gear_19/Gear_21:translation")
+tracks/41/interp = 1
+tracks/41/loop_wrap = true
+tracks/41/imported = false
+tracks/41/enabled = true
+tracks/41/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.017948, -0.17183, -0.38296 ), Vector3( -0.015252, -0.3561, -6.5729e-05 ) ]
+}
+tracks/42/type = "value"
+tracks/42/path = NodePath("Gear_19/Gear_22:rotation_degrees")
+tracks/42/interp = 1
+tracks/42/loop_wrap = true
+tracks/42/imported = false
+tracks/42/enabled = true
+tracks/42/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -8.2919e-15, 2.4178e-14, 9.6553e-15 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/43/type = "value"
+tracks/43/path = NodePath("Gear_19/Gear_22:translation")
+tracks/43/interp = 1
+tracks/43/loop_wrap = true
+tracks/43/imported = false
+tracks/43/enabled = true
+tracks/43/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.00030974, -0.01378, -0.030698 ), Vector3( -8.2677e-08, -2.0822e-12, -6.0057e-08 ) ]
+}
+tracks/44/type = "value"
+tracks/44/path = NodePath("Gear_23:rotation_degrees")
+tracks/44/interp = 1
+tracks/44/loop_wrap = true
+tracks/44/imported = false
+tracks/44/enabled = true
+tracks/44/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0.0010915, -180, -154.76 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/45/type = "value"
+tracks/45/path = NodePath("Gear_23:translation")
+tracks/45/interp = 1
+tracks/45/loop_wrap = true
+tracks/45/imported = false
+tracks/45/enabled = true
+tracks/45/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.40216, 0.54326, 0.64007 ), Vector3( -0.40216, 0.54326, 0.64007 ) ]
+}
+tracks/46/type = "value"
+tracks/46/path = NodePath("Gear_23/Gear_24:rotation_degrees")
+tracks/46/interp = 1
+tracks/46/loop_wrap = true
+tracks/46/imported = false
+tracks/46/enabled = true
+tracks/46/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0.00084344, 3.2167e-05, 15.912 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/47/type = "value"
+tracks/47/path = NodePath("Gear_23/Gear_24:translation")
+tracks/47/interp = 1
+tracks/47/loop_wrap = true
+tracks/47/imported = false
+tracks/47/enabled = true
+tracks/47/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.20304, 0.099615, 3.7662e-05 ), Vector3( -0.20318, -0.09161, -3.3976e-05 ) ]
+}
+tracks/48/type = "value"
+tracks/48/path = NodePath("Gear_23/Gear_25:rotation_degrees")
+tracks/48/interp = 1
+tracks/48/loop_wrap = true
+tracks/48/imported = false
+tracks/48/enabled = true
+tracks/48/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 2.056e-18, 7.4571e-19, 2.7872e-14 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/49/type = "value"
+tracks/49/path = NodePath("Gear_23/Gear_25:translation")
+tracks/49/interp = 1
+tracks/49/loop_wrap = true
+tracks/49/imported = false
+tracks/49/enabled = true
+tracks/49/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.32618, 0.15732, 0.0001118 ), Vector3( -0.19416, -0.087364, -0.00010679 ) ]
+}
+tracks/50/type = "value"
+tracks/50/path = NodePath("Gear_26:rotation_degrees")
+tracks/50/interp = 1
+tracks/50/loop_wrap = true
+tracks/50/imported = false
+tracks/50/enabled = true
+tracks/50/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.91055, -0.04693, -6.1845e-05 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/51/type = "value"
+tracks/51/path = NodePath("Gear_26:translation")
+tracks/51/interp = 1
+tracks/51/loop_wrap = true
+tracks/51/imported = false
+tracks/51/enabled = true
+tracks/51/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0.99284, 0.36616, -0.055191 ), Vector3( 0.99284, 0.36616, -0.055191 ) ]
+}
+tracks/52/type = "value"
+tracks/52/path = NodePath("Gear_26/Gear_27:rotation_degrees")
+tracks/52/interp = 1
+tracks/52/loop_wrap = true
+tracks/52/imported = false
+tracks/52/enabled = true
+tracks/52/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 5.8301e-14, 4.7241e-15, -1.0738e-14 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/53/type = "value"
+tracks/53/path = NodePath("Gear_26/Gear_27:translation")
+tracks/53/interp = 1
+tracks/53/loop_wrap = true
+tracks/53/imported = false
+tracks/53/enabled = true
+tracks/53/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0, 0, 0 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/54/type = "value"
+tracks/54/path = NodePath("Gear_28:rotation_degrees")
+tracks/54/interp = 1
+tracks/54/loop_wrap = true
+tracks/54/imported = false
+tracks/54/enabled = true
+tracks/54/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0.91055, 0.04693, -6.1845e-05 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/55/type = "value"
+tracks/55/path = NodePath("Gear_28:translation")
+tracks/55/interp = 1
+tracks/55/loop_wrap = true
+tracks/55/imported = false
+tracks/55/enabled = true
+tracks/55/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0.99284, 0.36616, 0.055191 ), Vector3( 0.99284, 0.36616, 0.055191 ) ]
+}
+tracks/56/type = "value"
+tracks/56/path = NodePath("Gear_28/Gear_29:rotation_degrees")
+tracks/56/interp = 1
+tracks/56/loop_wrap = true
+tracks/56/imported = false
+tracks/56/enabled = true
+tracks/56/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -1.5307e-14, -1.8399e-15, 1.8307e-14 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/57/type = "value"
+tracks/57/path = NodePath("Gear_28/Gear_29:translation")
+tracks/57/interp = 1
+tracks/57/loop_wrap = true
+tracks/57/imported = false
+tracks/57/enabled = true
+tracks/57/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0, 0, 0 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/58/type = "value"
+tracks/58/path = NodePath("Gear_30:rotation_degrees")
+tracks/58/interp = 1
+tracks/58/loop_wrap = true
+tracks/58/imported = false
+tracks/58/enabled = true
+tracks/58/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.91112, 0.033307, -0.00026466 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/59/type = "value"
+tracks/59/path = NodePath("Gear_30:translation")
+tracks/59/interp = 1
+tracks/59/loop_wrap = true
+tracks/59/imported = false
+tracks/59/enabled = true
+tracks/59/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.70664, 0.39756, -0.083607 ), Vector3( -0.70664, 0.39756, -0.083607 ) ]
+}
+tracks/60/type = "value"
+tracks/60/path = NodePath("Gear_30/Gear_31:rotation_degrees")
+tracks/60/interp = 1
+tracks/60/loop_wrap = true
+tracks/60/imported = false
+tracks/60/enabled = true
+tracks/60/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 1.0778e-14, 1.6279e-15, -3.7324e-14 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/61/type = "value"
+tracks/61/path = NodePath("Gear_30/Gear_31:translation")
+tracks/61/interp = 1
+tracks/61/loop_wrap = true
+tracks/61/imported = false
+tracks/61/enabled = true
+tracks/61/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0, 0, 0 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/62/type = "value"
+tracks/62/path = NodePath("Gear_32:rotation_degrees")
+tracks/62/interp = 1
+tracks/62/loop_wrap = true
+tracks/62/imported = false
+tracks/62/enabled = true
+tracks/62/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0.91112, -0.033307, -0.00026465 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/63/type = "value"
+tracks/63/path = NodePath("Gear_32:translation")
+tracks/63/interp = 1
+tracks/63/loop_wrap = true
+tracks/63/imported = false
+tracks/63/enabled = true
+tracks/63/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.70664, 0.39756, 0.083607 ), Vector3( -0.70664, 0.39756, 0.083607 ) ]
+}
+tracks/64/type = "value"
+tracks/64/path = NodePath("Gear_32/Gear_33:rotation_degrees")
+tracks/64/interp = 1
+tracks/64/loop_wrap = true
+tracks/64/imported = false
+tracks/64/enabled = true
+tracks/64/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -5.8435e-15, -1.759e-16, -3.2309e-15 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/65/type = "value"
+tracks/65/path = NodePath("Gear_32/Gear_33:translation")
+tracks/65/interp = 1
+tracks/65/loop_wrap = true
+tracks/65/imported = false
+tracks/65/enabled = true
+tracks/65/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0, 0, 0 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/66/type = "value"
+tracks/66/path = NodePath("Gear_34:rotation_degrees")
+tracks/66/interp = 1
+tracks/66/loop_wrap = true
+tracks/66/imported = false
+tracks/66/enabled = true
+tracks/66/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.7405, -0.017602, 0.00011354 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/67/type = "value"
+tracks/67/path = NodePath("Gear_34:translation")
+tracks/67/interp = 1
+tracks/67/loop_wrap = true
+tracks/67/imported = false
+tracks/67/enabled = true
+tracks/67/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.89251, 0.51849, -0.66643 ), Vector3( -0.89251, 0.51849, -0.66643 ) ]
+}
+tracks/68/type = "value"
+tracks/68/path = NodePath("Gear_34/Gear_35:rotation_degrees")
+tracks/68/interp = 1
+tracks/68/loop_wrap = true
+tracks/68/imported = false
+tracks/68/enabled = true
+tracks/68/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 1.7952e-14, 1.1854e-15, 2.6268e-15 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/69/type = "value"
+tracks/69/path = NodePath("Gear_34/Gear_35:translation")
+tracks/69/interp = 1
+tracks/69/loop_wrap = true
+tracks/69/imported = false
+tracks/69/enabled = true
+tracks/69/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0, 0, 0 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/70/type = "value"
+tracks/70/path = NodePath("Gear_36:rotation_degrees")
+tracks/70/interp = 1
+tracks/70/loop_wrap = true
+tracks/70/imported = false
+tracks/70/enabled = true
+tracks/70/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0.7405, 0.017602, 0.00011354 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/71/type = "value"
+tracks/71/path = NodePath("Gear_36:translation")
+tracks/71/interp = 1
+tracks/71/loop_wrap = true
+tracks/71/imported = false
+tracks/71/enabled = true
+tracks/71/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.89251, 0.51849, -0.61347 ), Vector3( -0.89251, 0.51849, -0.61347 ) ]
+}
+tracks/72/type = "value"
+tracks/72/path = NodePath("Gear_36/Gear_37:rotation_degrees")
+tracks/72/interp = 1
+tracks/72/loop_wrap = true
+tracks/72/imported = false
+tracks/72/enabled = true
+tracks/72/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 3.4936e-14, 1.3907e-15, 1.7866e-15 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/73/type = "value"
+tracks/73/path = NodePath("Gear_36/Gear_37:translation")
+tracks/73/interp = 1
+tracks/73/loop_wrap = true
+tracks/73/imported = false
+tracks/73/enabled = true
+tracks/73/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0, 0, 0 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/74/type = "value"
+tracks/74/path = NodePath("Gear_38:rotation_degrees")
+tracks/74/interp = 1
+tracks/74/loop_wrap = true
+tracks/74/imported = false
+tracks/74/enabled = true
+tracks/74/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.7405, -0.017602, 0.00011354 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/75/type = "value"
+tracks/75/path = NodePath("Gear_38:translation")
+tracks/75/interp = 1
+tracks/75/loop_wrap = true
+tracks/75/imported = false
+tracks/75/enabled = true
+tracks/75/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.89251, 0.51849, 0.61347 ), Vector3( -0.89251, 0.51849, 0.61347 ) ]
+}
+tracks/76/type = "value"
+tracks/76/path = NodePath("Gear_38/Gear_39:rotation_degrees")
+tracks/76/interp = 1
+tracks/76/loop_wrap = true
+tracks/76/imported = false
+tracks/76/enabled = true
+tracks/76/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 1.7952e-14, 1.1854e-15, 2.6268e-15 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/77/type = "value"
+tracks/77/path = NodePath("Gear_38/Gear_39:translation")
+tracks/77/interp = 1
+tracks/77/loop_wrap = true
+tracks/77/imported = false
+tracks/77/enabled = true
+tracks/77/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0, 0, 0 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/78/type = "value"
+tracks/78/path = NodePath("Gear_40:rotation_degrees")
+tracks/78/interp = 1
+tracks/78/loop_wrap = true
+tracks/78/imported = false
+tracks/78/enabled = true
+tracks/78/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0.7405, 0.017602, 0.00011354 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/79/type = "value"
+tracks/79/path = NodePath("Gear_40:translation")
+tracks/79/interp = 1
+tracks/79/loop_wrap = true
+tracks/79/imported = false
+tracks/79/enabled = true
+tracks/79/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.89251, 0.51849, 0.66643 ), Vector3( -0.89251, 0.51849, 0.66643 ) ]
+}
+tracks/80/type = "value"
+tracks/80/path = NodePath("Gear_40/Gear_41:rotation_degrees")
+tracks/80/interp = 1
+tracks/80/loop_wrap = true
+tracks/80/imported = false
+tracks/80/enabled = true
+tracks/80/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 3.4936e-14, 1.3907e-15, 1.7866e-15 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/81/type = "value"
+tracks/81/path = NodePath("Gear_40/Gear_41:translation")
+tracks/81/interp = 1
+tracks/81/loop_wrap = true
+tracks/81/imported = false
+tracks/81/enabled = true
+tracks/81/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0, 0, 0 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/82/type = "value"
+tracks/82/path = NodePath("Gear_42:rotation_degrees")
+tracks/82/interp = 1
+tracks/82/loop_wrap = true
+tracks/82/imported = false
+tracks/82/enabled = true
+tracks/82/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.15025, -0.072435, -0.38873 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/83/type = "value"
+tracks/83/path = NodePath("Gear_42:translation")
+tracks/83/interp = 1
+tracks/83/loop_wrap = true
+tracks/83/imported = false
+tracks/83/enabled = true
+tracks/83/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.52339, 0.65493, -0.42338 ), Vector3( -0.52339, 0.65493, -0.42338 ) ]
+}
+tracks/84/type = "value"
+tracks/84/path = NodePath("Gear_42/Gear_43:rotation_degrees")
+tracks/84/interp = 1
+tracks/84/loop_wrap = true
+tracks/84/imported = false
+tracks/84/enabled = true
+tracks/84/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 2.4115e-14, -1.0878e-14, -4.158e-15 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/85/type = "value"
+tracks/85/path = NodePath("Gear_42/Gear_43:translation")
+tracks/85/interp = 1
+tracks/85/loop_wrap = true
+tracks/85/imported = false
+tracks/85/enabled = true
+tracks/85/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.049572, -0.012807, 0.0041783 ), Vector3( -0.049563, -0.012782, 0.0041665 ) ]
+}
+tracks/86/type = "value"
+tracks/86/path = NodePath("Gear_42/Gear_44:rotation_degrees")
+tracks/86/interp = 1
+tracks/86/loop_wrap = true
+tracks/86/imported = false
+tracks/86/enabled = true
+tracks/86/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.10282, -0.055989, -0.40557 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/87/type = "value"
+tracks/87/path = NodePath("Gear_42/Gear_44:translation")
+tracks/87/interp = 1
+tracks/87/loop_wrap = true
+tracks/87/imported = false
+tracks/87/enabled = true
+tracks/87/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.12598, -0.045695, 0.0098489 ), Vector3( -0.12595, -0.045632, 0.009827 ) ]
+}
+tracks/88/type = "value"
+tracks/88/path = NodePath("Gear_42/Gear_44/Gear_45:rotation_degrees")
+tracks/88/interp = 1
+tracks/88/loop_wrap = true
+tracks/88/imported = false
+tracks/88/enabled = true
+tracks/88/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -1.448e-14, -3.447e-15, 2.1577e-14 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/89/type = "value"
+tracks/89/path = NodePath("Gear_42/Gear_44/Gear_45:translation")
+tracks/89/interp = 1
+tracks/89/loop_wrap = true
+tracks/89/imported = false
+tracks/89/enabled = true
+tracks/89/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.059598, -0.037415, 0.0055361 ), Vector3( -0.059554, -0.037353, 0.0055325 ) ]
+}
+tracks/90/type = "value"
+tracks/90/path = NodePath("Gear_46:rotation_degrees")
+tracks/90/interp = 1
+tracks/90/loop_wrap = true
+tracks/90/imported = false
+tracks/90/enabled = true
+tracks/90/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0.15025, 0.072434, -0.38872 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/91/type = "value"
+tracks/91/path = NodePath("Gear_46:translation")
+tracks/91/interp = 1
+tracks/91/loop_wrap = true
+tracks/91/imported = false
+tracks/91/enabled = true
+tracks/91/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.52339, 0.65493, 0.42338 ), Vector3( -0.52339, 0.65493, 0.42338 ) ]
+}
+tracks/92/type = "value"
+tracks/92/path = NodePath("Gear_46/Gear_47:rotation_degrees")
+tracks/92/interp = 1
+tracks/92/loop_wrap = true
+tracks/92/imported = false
+tracks/92/enabled = true
+tracks/92/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 3.9398e-14, 1.1699e-15, 1.285e-14 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/93/type = "value"
+tracks/93/path = NodePath("Gear_46/Gear_47:translation")
+tracks/93/interp = 1
+tracks/93/loop_wrap = true
+tracks/93/imported = false
+tracks/93/enabled = true
+tracks/93/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.049572, -0.012807, -0.0041783 ), Vector3( -0.049563, -0.012782, -0.0041665 ) ]
+}
+tracks/94/type = "value"
+tracks/94/path = NodePath("Gear_46/Gear_48:rotation_degrees")
+tracks/94/interp = 1
+tracks/94/loop_wrap = true
+tracks/94/imported = false
+tracks/94/enabled = true
+tracks/94/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0.10282, 0.055991, -0.40558 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/95/type = "value"
+tracks/95/path = NodePath("Gear_46/Gear_48:translation")
+tracks/95/interp = 1
+tracks/95/loop_wrap = true
+tracks/95/imported = false
+tracks/95/enabled = true
+tracks/95/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.12598, -0.045695, -0.0098489 ), Vector3( -0.12595, -0.045632, -0.0098271 ) ]
+}
+tracks/96/type = "value"
+tracks/96/path = NodePath("Gear_46/Gear_48/Gear_49:rotation_degrees")
+tracks/96/interp = 1
+tracks/96/loop_wrap = true
+tracks/96/imported = false
+tracks/96/enabled = true
+tracks/96/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 1.8787e-14, 1.525e-14, 3.3246e-15 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/97/type = "value"
+tracks/97/path = NodePath("Gear_46/Gear_48/Gear_49:translation")
+tracks/97/interp = 1
+tracks/97/loop_wrap = true
+tracks/97/imported = false
+tracks/97/enabled = true
+tracks/97/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.059599, -0.037415, -0.0055361 ), Vector3( -0.059554, -0.037353, -0.0055326 ) ]
+}
+
+[sub_resource type="Animation" id=8]
+length = 1.0
+tracks/0/type = "value"
+tracks/0/path = NodePath("Gear_1:rotation_degrees")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0, 0, 129.91 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("Gear_1:translation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0.75363, 0.37751, 0 ), Vector3( 0.75363, 0.37751, 0 ) ]
+}
+tracks/2/type = "value"
+tracks/2/path = NodePath("Gear_1/Gear_2:rotation_degrees")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0, 0, -8.629e-15 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/3/type = "value"
+tracks/3/path = NodePath("Gear_1/Gear_2:translation")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0.046513, -0.21732, 0 ), Vector3( 0.05748, -0.20924, 0 ) ]
+}
+tracks/4/type = "value"
+tracks/4/path = NodePath("Gear_1/Gear_3:rotation_degrees")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0, 0, -8.629e-15 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/5/type = "value"
+tracks/5/path = NodePath("Gear_1/Gear_3:translation")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.0050288, -0.054772, 0 ), Vector3( -0.0030953, -0.052067, 0 ) ]
+}
+tracks/6/type = "value"
+tracks/6/path = NodePath("Gear_1/Gear_3/Gear_4:rotation_degrees")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -4.581e-06, -3.7181e-06, -101.11 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/7/type = "value"
+tracks/7/path = NodePath("Gear_1/Gear_3/Gear_4:translation")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0.00016648, 0.00016116, 0 ), Vector3( 0.00016831, 0.00014716, 0 ) ]
+}
+tracks/8/type = "value"
+tracks/8/path = NodePath("Gear_1/Gear_5:rotation_degrees")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0, 0, -8.629e-15 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/9/type = "value"
+tracks/9/path = NodePath("Gear_1/Gear_5:translation")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0.041074, -0.13916, 0 ), Vector3( 0.048656, -0.13444, 0 ) ]
+}
+tracks/10/type = "value"
+tracks/10/path = NodePath("Gear_1/Gear_6:rotation_degrees")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0, 0, -8.629e-15 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/11/type = "value"
+tracks/11/path = NodePath("Gear_1/Gear_6:translation")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.00019176, -0.21484, -2.5961e-08 ), Vector3( 0.0083607, -0.20692, -2.5961e-08 ) ]
+}
+tracks/12/type = "value"
+tracks/12/path = NodePath("Gear_7:rotation_degrees")
+tracks/12/interp = 1
+tracks/12/loop_wrap = true
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 1.2505e-06, 2.1065e-06, 118.61 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/13/type = "value"
+tracks/13/path = NodePath("Gear_7:translation")
+tracks/13/interp = 1
+tracks/13/loop_wrap = true
+tracks/13/imported = false
+tracks/13/enabled = true
+tracks/13/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0.70321, 0.35088, 0 ), Vector3( 0.70321, 0.35088, 0 ) ]
+}
+tracks/14/type = "value"
+tracks/14/path = NodePath("Gear_8:rotation_degrees")
+tracks/14/interp = 1
+tracks/14/loop_wrap = true
+tracks/14/imported = false
+tracks/14/enabled = true
+tracks/14/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -1.291e-06, 2.6114e-06, -127.39 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/15/type = "value"
+tracks/15/path = NodePath("Gear_8:translation")
+tracks/15/interp = 1
+tracks/15/loop_wrap = true
+tracks/15/imported = false
+tracks/15/enabled = true
+tracks/15/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.43481, 0.36503, 0 ), Vector3( -0.43481, 0.36503, 0 ) ]
+}
+tracks/16/type = "value"
+tracks/16/path = NodePath("Gear_9:rotation_degrees")
+tracks/16/interp = 1
+tracks/16/loop_wrap = true
+tracks/16/imported = false
+tracks/16/enabled = true
+tracks/16/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0, 0, -114.93 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/17/type = "value"
+tracks/17/path = NodePath("Gear_9:translation")
+tracks/17/interp = 1
+tracks/17/loop_wrap = true
+tracks/17/imported = false
+tracks/17/enabled = true
+tracks/17/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.49092, 0.40457, 0 ), Vector3( -0.49092, 0.40457, 0 ) ]
+}
+tracks/18/type = "value"
+tracks/18/path = NodePath("Gear_9/Gear_10:rotation_degrees")
+tracks/18/interp = 1
+tracks/18/loop_wrap = true
+tracks/18/imported = false
+tracks/18/enabled = true
+tracks/18/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 4.8382e-05, 4.5977e-05, 88.17 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/19/type = "value"
+tracks/19/path = NodePath("Gear_9/Gear_10:translation")
+tracks/19/interp = 1
+tracks/19/loop_wrap = true
+tracks/19/imported = false
+tracks/19/enabled = true
+tracks/19/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.0018882, -0.055663, 0 ), Vector3( -0.0037434, -0.052162, 0 ) ]
+}
+tracks/20/type = "value"
+tracks/20/path = NodePath("Gear_9/Gear_11:rotation_degrees")
+tracks/20/interp = 1
+tracks/20/loop_wrap = true
+tracks/20/imported = false
+tracks/20/enabled = true
+tracks/20/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0, 0, 3.8219e-15 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/21/type = "value"
+tracks/21/path = NodePath("Gear_9/Gear_11:translation")
+tracks/21/interp = 1
+tracks/21/loop_wrap = true
+tracks/21/imported = false
+tracks/21/enabled = true
+tracks/21/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0.0073394, -0.25336, 2.2456e-14 ), Vector3( 2.0683e-08, -0.22706, 2.2394e-14 ) ]
+}
+tracks/22/type = "value"
+tracks/22/path = NodePath("Gear_12:rotation_degrees")
+tracks/22/interp = 1
+tracks/22/loop_wrap = true
+tracks/22/imported = false
+tracks/22/enabled = true
+tracks/22/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 5.8529e-06, -5.0904e-06, -82.029 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/23/type = "value"
+tracks/23/path = NodePath("Gear_12:translation")
+tracks/23/interp = 1
+tracks/23/loop_wrap = true
+tracks/23/imported = false
+tracks/23/enabled = true
+tracks/23/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.66258, 0.57824, -0.64052 ), Vector3( -0.66258, 0.57824, -0.64052 ) ]
+}
+tracks/24/type = "value"
+tracks/24/path = NodePath("Gear_12/Gear_13:rotation_degrees")
+tracks/24/interp = 1
+tracks/24/loop_wrap = true
+tracks/24/imported = false
+tracks/24/enabled = true
+tracks/24/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -8.523e-07, 3.3563e-06, 39.641 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/25/type = "value"
+tracks/25/path = NodePath("Gear_12/Gear_13:translation")
+tracks/25/interp = 1
+tracks/25/loop_wrap = true
+tracks/25/imported = false
+tracks/25/enabled = true
+tracks/25/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.01909, -0.29495, 0.00049023 ), Vector3( -0.017385, -0.27223, 0.00049022 ) ]
+}
+tracks/26/type = "value"
+tracks/26/path = NodePath("Gear_12/Gear_14:rotation_degrees")
+tracks/26/interp = 1
+tracks/26/loop_wrap = true
+tracks/26/imported = false
+tracks/26/enabled = true
+tracks/26/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 6.4624e-06, -5.9199e-06, -39.391 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/27/type = "value"
+tracks/27/path = NodePath("Gear_12/Gear_14:translation")
+tracks/27/interp = 1
+tracks/27/loop_wrap = true
+tracks/27/imported = false
+tracks/27/enabled = true
+tracks/27/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.018404, -0.41972, 6.5841e-05 ), Vector3( -0.015252, -0.3561, 6.5745e-05 ) ]
+}
+tracks/28/type = "value"
+tracks/28/path = NodePath("Gear_12/Gear_15:rotation_degrees")
+tracks/28/interp = 1
+tracks/28/loop_wrap = true
+tracks/28/imported = false
+tracks/28/enabled = true
+tracks/28/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -5.4395e-20, -8.2554e-21, 8.188e-15 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/29/type = "value"
+tracks/29/path = NodePath("Gear_12/Gear_15:translation")
+tracks/29/interp = 1
+tracks/29/loop_wrap = true
+tracks/29/imported = false
+tracks/29/enabled = true
+tracks/29/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.00034626, -0.033649, 1.342e-07 ), Vector3( -8.7736e-08, -5.9056e-09, 1.6355e-08 ) ]
+}
+tracks/30/type = "value"
+tracks/30/path = NodePath("Gear_16:rotation_degrees")
+tracks/30/interp = 1
+tracks/30/loop_wrap = true
+tracks/30/imported = false
+tracks/30/enabled = true
+tracks/30/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -8.1653e-05, 1.8222e-05, -25.16 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/31/type = "value"
+tracks/31/path = NodePath("Gear_16:translation")
+tracks/31/interp = 1
+tracks/31/loop_wrap = true
+tracks/31/imported = false
+tracks/31/enabled = true
+tracks/31/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.40216, 0.54326, -0.64007 ), Vector3( -0.40216, 0.54326, -0.64007 ) ]
+}
+tracks/32/type = "value"
+tracks/32/path = NodePath("Gear_16/Gear_17:rotation_degrees")
+tracks/32/interp = 1
+tracks/32/loop_wrap = true
+tracks/32/imported = false
+tracks/32/enabled = true
+tracks/32/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0.00010294, 1.4208e-05, 15.934 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/33/type = "value"
+tracks/33/path = NodePath("Gear_16/Gear_17:translation")
+tracks/33/interp = 1
+tracks/33/loop_wrap = true
+tracks/33/imported = false
+tracks/33/enabled = true
+tracks/33/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.20319, -0.099327, 3.5155e-05 ), Vector3( -0.20318, -0.09161, 3.5178e-05 ) ]
+}
+tracks/34/type = "value"
+tracks/34/path = NodePath("Gear_16/Gear_18:rotation_degrees")
+tracks/34/interp = 1
+tracks/34/loop_wrap = true
+tracks/34/imported = false
+tracks/34/enabled = true
+tracks/34/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -5.0166e-19, 2.3599e-19, -2.4371e-14 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/35/type = "value"
+tracks/35/path = NodePath("Gear_16/Gear_18:translation")
+tracks/35/interp = 1
+tracks/35/loop_wrap = true
+tracks/35/imported = false
+tracks/35/enabled = true
+tracks/35/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.3264, -0.15685, 0.00010785 ), Vector3( -0.19416, -0.087364, 0.00010794 ) ]
+}
+tracks/36/type = "value"
+tracks/36/path = NodePath("Gear_19:rotation_degrees")
+tracks/36/interp = 1
+tracks/36/loop_wrap = true
+tracks/36/imported = false
+tracks/36/enabled = true
+tracks/36/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -7.2003, 65.62, -86.718 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/37/type = "value"
+tracks/37/path = NodePath("Gear_19:translation")
+tracks/37/interp = 1
+tracks/37/loop_wrap = true
+tracks/37/imported = false
+tracks/37/enabled = true
+tracks/37/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.66258, 0.57824, 0.64052 ), Vector3( -0.66258, 0.57824, 0.64052 ) ]
+}
+tracks/38/type = "value"
+tracks/38/path = NodePath("Gear_19/Gear_20:rotation_degrees")
+tracks/38/interp = 1
+tracks/38/loop_wrap = true
+tracks/38/imported = false
+tracks/38/enabled = true
+tracks/38/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 65.825, -0.06855, 39.64 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/39/type = "value"
+tracks/39/path = NodePath("Gear_19/Gear_20:translation")
+tracks/39/interp = 1
+tracks/39/loop_wrap = true
+tracks/39/imported = false
+tracks/39/enabled = true
+tracks/39/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.01877, -0.12034, -0.26931 ), Vector3( -0.017385, -0.27223, -0.0004902 ) ]
+}
+tracks/40/type = "value"
+tracks/40/path = NodePath("Gear_19/Gear_21:rotation_degrees")
+tracks/40/interp = 1
+tracks/40/loop_wrap = true
+tracks/40/imported = false
+tracks/40/enabled = true
+tracks/40/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 65.825, -0.068559, -39.391 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/41/type = "value"
+tracks/41/path = NodePath("Gear_19/Gear_21:translation")
+tracks/41/interp = 1
+tracks/41/loop_wrap = true
+tracks/41/imported = false
+tracks/41/enabled = true
+tracks/41/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.017948, -0.17183, -0.38296 ), Vector3( -0.015252, -0.3561, -6.5729e-05 ) ]
+}
+tracks/42/type = "value"
+tracks/42/path = NodePath("Gear_19/Gear_22:rotation_degrees")
+tracks/42/interp = 1
+tracks/42/loop_wrap = true
+tracks/42/imported = false
+tracks/42/enabled = true
+tracks/42/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -8.2919e-15, 2.4178e-14, 9.6553e-15 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/43/type = "value"
+tracks/43/path = NodePath("Gear_19/Gear_22:translation")
+tracks/43/interp = 1
+tracks/43/loop_wrap = true
+tracks/43/imported = false
+tracks/43/enabled = true
+tracks/43/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.00030974, -0.01378, -0.030698 ), Vector3( -8.2677e-08, -2.0822e-12, -6.0057e-08 ) ]
+}
+tracks/44/type = "value"
+tracks/44/path = NodePath("Gear_23:rotation_degrees")
+tracks/44/interp = 1
+tracks/44/loop_wrap = true
+tracks/44/imported = false
+tracks/44/enabled = true
+tracks/44/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0.0010915, -180, -154.76 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/45/type = "value"
+tracks/45/path = NodePath("Gear_23:translation")
+tracks/45/interp = 1
+tracks/45/loop_wrap = true
+tracks/45/imported = false
+tracks/45/enabled = true
+tracks/45/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.40216, 0.54326, 0.64007 ), Vector3( -0.40216, 0.54326, 0.64007 ) ]
+}
+tracks/46/type = "value"
+tracks/46/path = NodePath("Gear_23/Gear_24:rotation_degrees")
+tracks/46/interp = 1
+tracks/46/loop_wrap = true
+tracks/46/imported = false
+tracks/46/enabled = true
+tracks/46/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0.00084344, 3.2167e-05, 15.912 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/47/type = "value"
+tracks/47/path = NodePath("Gear_23/Gear_24:translation")
+tracks/47/interp = 1
+tracks/47/loop_wrap = true
+tracks/47/imported = false
+tracks/47/enabled = true
+tracks/47/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.20304, 0.099615, 3.7662e-05 ), Vector3( -0.20318, -0.09161, -3.3976e-05 ) ]
+}
+tracks/48/type = "value"
+tracks/48/path = NodePath("Gear_23/Gear_25:rotation_degrees")
+tracks/48/interp = 1
+tracks/48/loop_wrap = true
+tracks/48/imported = false
+tracks/48/enabled = true
+tracks/48/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 2.056e-18, 7.4571e-19, 2.7872e-14 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/49/type = "value"
+tracks/49/path = NodePath("Gear_23/Gear_25:translation")
+tracks/49/interp = 1
+tracks/49/loop_wrap = true
+tracks/49/imported = false
+tracks/49/enabled = true
+tracks/49/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.32618, 0.15732, 0.0001118 ), Vector3( -0.19416, -0.087364, -0.00010679 ) ]
+}
+tracks/50/type = "value"
+tracks/50/path = NodePath("Gear_26:rotation_degrees")
+tracks/50/interp = 1
+tracks/50/loop_wrap = true
+tracks/50/imported = false
+tracks/50/enabled = true
+tracks/50/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.91055, -0.04693, -6.1845e-05 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/51/type = "value"
+tracks/51/path = NodePath("Gear_26:translation")
+tracks/51/interp = 1
+tracks/51/loop_wrap = true
+tracks/51/imported = false
+tracks/51/enabled = true
+tracks/51/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0.99284, 0.36616, -0.055191 ), Vector3( 0.99284, 0.36616, -0.055191 ) ]
+}
+tracks/52/type = "value"
+tracks/52/path = NodePath("Gear_26/Gear_27:rotation_degrees")
+tracks/52/interp = 1
+tracks/52/loop_wrap = true
+tracks/52/imported = false
+tracks/52/enabled = true
+tracks/52/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 5.8301e-14, 4.7241e-15, -1.0738e-14 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/53/type = "value"
+tracks/53/path = NodePath("Gear_26/Gear_27:translation")
+tracks/53/interp = 1
+tracks/53/loop_wrap = true
+tracks/53/imported = false
+tracks/53/enabled = true
+tracks/53/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0, 0, 0 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/54/type = "value"
+tracks/54/path = NodePath("Gear_28:rotation_degrees")
+tracks/54/interp = 1
+tracks/54/loop_wrap = true
+tracks/54/imported = false
+tracks/54/enabled = true
+tracks/54/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0.91055, 0.04693, -6.1845e-05 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/55/type = "value"
+tracks/55/path = NodePath("Gear_28:translation")
+tracks/55/interp = 1
+tracks/55/loop_wrap = true
+tracks/55/imported = false
+tracks/55/enabled = true
+tracks/55/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0.99284, 0.36616, 0.055191 ), Vector3( 0.99284, 0.36616, 0.055191 ) ]
+}
+tracks/56/type = "value"
+tracks/56/path = NodePath("Gear_28/Gear_29:rotation_degrees")
+tracks/56/interp = 1
+tracks/56/loop_wrap = true
+tracks/56/imported = false
+tracks/56/enabled = true
+tracks/56/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -1.5307e-14, -1.8399e-15, 1.8307e-14 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/57/type = "value"
+tracks/57/path = NodePath("Gear_28/Gear_29:translation")
+tracks/57/interp = 1
+tracks/57/loop_wrap = true
+tracks/57/imported = false
+tracks/57/enabled = true
+tracks/57/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0, 0, 0 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/58/type = "value"
+tracks/58/path = NodePath("Gear_30:rotation_degrees")
+tracks/58/interp = 1
+tracks/58/loop_wrap = true
+tracks/58/imported = false
+tracks/58/enabled = true
+tracks/58/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.91112, 0.033307, -0.00026466 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/59/type = "value"
+tracks/59/path = NodePath("Gear_30:translation")
+tracks/59/interp = 1
+tracks/59/loop_wrap = true
+tracks/59/imported = false
+tracks/59/enabled = true
+tracks/59/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.70664, 0.39756, -0.083607 ), Vector3( -0.70664, 0.39756, -0.083607 ) ]
+}
+tracks/60/type = "value"
+tracks/60/path = NodePath("Gear_30/Gear_31:rotation_degrees")
+tracks/60/interp = 1
+tracks/60/loop_wrap = true
+tracks/60/imported = false
+tracks/60/enabled = true
+tracks/60/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 1.0778e-14, 1.6279e-15, -3.7324e-14 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/61/type = "value"
+tracks/61/path = NodePath("Gear_30/Gear_31:translation")
+tracks/61/interp = 1
+tracks/61/loop_wrap = true
+tracks/61/imported = false
+tracks/61/enabled = true
+tracks/61/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0, 0, 0 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/62/type = "value"
+tracks/62/path = NodePath("Gear_32:rotation_degrees")
+tracks/62/interp = 1
+tracks/62/loop_wrap = true
+tracks/62/imported = false
+tracks/62/enabled = true
+tracks/62/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0.91112, -0.033307, -0.00026465 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/63/type = "value"
+tracks/63/path = NodePath("Gear_32:translation")
+tracks/63/interp = 1
+tracks/63/loop_wrap = true
+tracks/63/imported = false
+tracks/63/enabled = true
+tracks/63/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.70664, 0.39756, 0.083607 ), Vector3( -0.70664, 0.39756, 0.083607 ) ]
+}
+tracks/64/type = "value"
+tracks/64/path = NodePath("Gear_32/Gear_33:rotation_degrees")
+tracks/64/interp = 1
+tracks/64/loop_wrap = true
+tracks/64/imported = false
+tracks/64/enabled = true
+tracks/64/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -5.8435e-15, -1.759e-16, -3.2309e-15 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/65/type = "value"
+tracks/65/path = NodePath("Gear_32/Gear_33:translation")
+tracks/65/interp = 1
+tracks/65/loop_wrap = true
+tracks/65/imported = false
+tracks/65/enabled = true
+tracks/65/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0, 0, 0 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/66/type = "value"
+tracks/66/path = NodePath("Gear_34:rotation_degrees")
+tracks/66/interp = 1
+tracks/66/loop_wrap = true
+tracks/66/imported = false
+tracks/66/enabled = true
+tracks/66/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.7405, -0.017602, 0.00011354 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/67/type = "value"
+tracks/67/path = NodePath("Gear_34:translation")
+tracks/67/interp = 1
+tracks/67/loop_wrap = true
+tracks/67/imported = false
+tracks/67/enabled = true
+tracks/67/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.89251, 0.51849, -0.66643 ), Vector3( -0.89251, 0.51849, -0.66643 ) ]
+}
+tracks/68/type = "value"
+tracks/68/path = NodePath("Gear_34/Gear_35:rotation_degrees")
+tracks/68/interp = 1
+tracks/68/loop_wrap = true
+tracks/68/imported = false
+tracks/68/enabled = true
+tracks/68/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 1.7952e-14, 1.1854e-15, 2.6268e-15 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/69/type = "value"
+tracks/69/path = NodePath("Gear_34/Gear_35:translation")
+tracks/69/interp = 1
+tracks/69/loop_wrap = true
+tracks/69/imported = false
+tracks/69/enabled = true
+tracks/69/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0, 0, 0 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/70/type = "value"
+tracks/70/path = NodePath("Gear_36:rotation_degrees")
+tracks/70/interp = 1
+tracks/70/loop_wrap = true
+tracks/70/imported = false
+tracks/70/enabled = true
+tracks/70/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0.7405, 0.017602, 0.00011354 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/71/type = "value"
+tracks/71/path = NodePath("Gear_36:translation")
+tracks/71/interp = 1
+tracks/71/loop_wrap = true
+tracks/71/imported = false
+tracks/71/enabled = true
+tracks/71/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.89251, 0.51849, -0.61347 ), Vector3( -0.89251, 0.51849, -0.61347 ) ]
+}
+tracks/72/type = "value"
+tracks/72/path = NodePath("Gear_36/Gear_37:rotation_degrees")
+tracks/72/interp = 1
+tracks/72/loop_wrap = true
+tracks/72/imported = false
+tracks/72/enabled = true
+tracks/72/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 3.4936e-14, 1.3907e-15, 1.7866e-15 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/73/type = "value"
+tracks/73/path = NodePath("Gear_36/Gear_37:translation")
+tracks/73/interp = 1
+tracks/73/loop_wrap = true
+tracks/73/imported = false
+tracks/73/enabled = true
+tracks/73/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0, 0, 0 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/74/type = "value"
+tracks/74/path = NodePath("Gear_38:rotation_degrees")
+tracks/74/interp = 1
+tracks/74/loop_wrap = true
+tracks/74/imported = false
+tracks/74/enabled = true
+tracks/74/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.7405, -0.017602, 0.00011354 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/75/type = "value"
+tracks/75/path = NodePath("Gear_38:translation")
+tracks/75/interp = 1
+tracks/75/loop_wrap = true
+tracks/75/imported = false
+tracks/75/enabled = true
+tracks/75/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.89251, 0.51849, 0.61347 ), Vector3( -0.89251, 0.51849, 0.61347 ) ]
+}
+tracks/76/type = "value"
+tracks/76/path = NodePath("Gear_38/Gear_39:rotation_degrees")
+tracks/76/interp = 1
+tracks/76/loop_wrap = true
+tracks/76/imported = false
+tracks/76/enabled = true
+tracks/76/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 1.7952e-14, 1.1854e-15, 2.6268e-15 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/77/type = "value"
+tracks/77/path = NodePath("Gear_38/Gear_39:translation")
+tracks/77/interp = 1
+tracks/77/loop_wrap = true
+tracks/77/imported = false
+tracks/77/enabled = true
+tracks/77/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0, 0, 0 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/78/type = "value"
+tracks/78/path = NodePath("Gear_40:rotation_degrees")
+tracks/78/interp = 1
+tracks/78/loop_wrap = true
+tracks/78/imported = false
+tracks/78/enabled = true
+tracks/78/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0.7405, 0.017602, 0.00011354 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/79/type = "value"
+tracks/79/path = NodePath("Gear_40:translation")
+tracks/79/interp = 1
+tracks/79/loop_wrap = true
+tracks/79/imported = false
+tracks/79/enabled = true
+tracks/79/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.89251, 0.51849, 0.66643 ), Vector3( -0.89251, 0.51849, 0.66643 ) ]
+}
+tracks/80/type = "value"
+tracks/80/path = NodePath("Gear_40/Gear_41:rotation_degrees")
+tracks/80/interp = 1
+tracks/80/loop_wrap = true
+tracks/80/imported = false
+tracks/80/enabled = true
+tracks/80/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 3.4936e-14, 1.3907e-15, 1.7866e-15 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/81/type = "value"
+tracks/81/path = NodePath("Gear_40/Gear_41:translation")
+tracks/81/interp = 1
+tracks/81/loop_wrap = true
+tracks/81/imported = false
+tracks/81/enabled = true
+tracks/81/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0, 0, 0 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/82/type = "value"
+tracks/82/path = NodePath("Gear_42:rotation_degrees")
+tracks/82/interp = 1
+tracks/82/loop_wrap = true
+tracks/82/imported = false
+tracks/82/enabled = true
+tracks/82/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.15025, -0.072435, -0.38873 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/83/type = "value"
+tracks/83/path = NodePath("Gear_42:translation")
+tracks/83/interp = 1
+tracks/83/loop_wrap = true
+tracks/83/imported = false
+tracks/83/enabled = true
+tracks/83/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.52339, 0.65493, -0.42338 ), Vector3( -0.52339, 0.65493, -0.42338 ) ]
+}
+tracks/84/type = "value"
+tracks/84/path = NodePath("Gear_42/Gear_43:rotation_degrees")
+tracks/84/interp = 1
+tracks/84/loop_wrap = true
+tracks/84/imported = false
+tracks/84/enabled = true
+tracks/84/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 2.4115e-14, -1.0878e-14, -4.158e-15 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/85/type = "value"
+tracks/85/path = NodePath("Gear_42/Gear_43:translation")
+tracks/85/interp = 1
+tracks/85/loop_wrap = true
+tracks/85/imported = false
+tracks/85/enabled = true
+tracks/85/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.049572, -0.012807, 0.0041783 ), Vector3( -0.049563, -0.012782, 0.0041665 ) ]
+}
+tracks/86/type = "value"
+tracks/86/path = NodePath("Gear_42/Gear_44:rotation_degrees")
+tracks/86/interp = 1
+tracks/86/loop_wrap = true
+tracks/86/imported = false
+tracks/86/enabled = true
+tracks/86/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.10282, -0.055989, -0.40557 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/87/type = "value"
+tracks/87/path = NodePath("Gear_42/Gear_44:translation")
+tracks/87/interp = 1
+tracks/87/loop_wrap = true
+tracks/87/imported = false
+tracks/87/enabled = true
+tracks/87/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.12598, -0.045695, 0.0098489 ), Vector3( -0.12595, -0.045632, 0.009827 ) ]
+}
+tracks/88/type = "value"
+tracks/88/path = NodePath("Gear_42/Gear_44/Gear_45:rotation_degrees")
+tracks/88/interp = 1
+tracks/88/loop_wrap = true
+tracks/88/imported = false
+tracks/88/enabled = true
+tracks/88/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -1.448e-14, -3.447e-15, 2.1577e-14 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/89/type = "value"
+tracks/89/path = NodePath("Gear_42/Gear_44/Gear_45:translation")
+tracks/89/interp = 1
+tracks/89/loop_wrap = true
+tracks/89/imported = false
+tracks/89/enabled = true
+tracks/89/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.059598, -0.037415, 0.0055361 ), Vector3( -0.059554, -0.037353, 0.0055325 ) ]
+}
+tracks/90/type = "value"
+tracks/90/path = NodePath("Gear_46:rotation_degrees")
+tracks/90/interp = 1
+tracks/90/loop_wrap = true
+tracks/90/imported = false
+tracks/90/enabled = true
+tracks/90/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0.15025, 0.072434, -0.38872 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/91/type = "value"
+tracks/91/path = NodePath("Gear_46:translation")
+tracks/91/interp = 1
+tracks/91/loop_wrap = true
+tracks/91/imported = false
+tracks/91/enabled = true
+tracks/91/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.52339, 0.65493, 0.42338 ), Vector3( -0.52339, 0.65493, 0.42338 ) ]
+}
+tracks/92/type = "value"
+tracks/92/path = NodePath("Gear_46/Gear_47:rotation_degrees")
+tracks/92/interp = 1
+tracks/92/loop_wrap = true
+tracks/92/imported = false
+tracks/92/enabled = true
+tracks/92/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 3.9398e-14, 1.1699e-15, 1.285e-14 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/93/type = "value"
+tracks/93/path = NodePath("Gear_46/Gear_47:translation")
+tracks/93/interp = 1
+tracks/93/loop_wrap = true
+tracks/93/imported = false
+tracks/93/enabled = true
+tracks/93/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.049572, -0.012807, -0.0041783 ), Vector3( -0.049563, -0.012782, -0.0041665 ) ]
+}
+tracks/94/type = "value"
+tracks/94/path = NodePath("Gear_46/Gear_48:rotation_degrees")
+tracks/94/interp = 1
+tracks/94/loop_wrap = true
+tracks/94/imported = false
+tracks/94/enabled = true
+tracks/94/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0.10282, 0.055991, -0.40558 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/95/type = "value"
+tracks/95/path = NodePath("Gear_46/Gear_48:translation")
+tracks/95/interp = 1
+tracks/95/loop_wrap = true
+tracks/95/imported = false
+tracks/95/enabled = true
+tracks/95/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.12598, -0.045695, -0.0098489 ), Vector3( -0.12595, -0.045632, -0.0098271 ) ]
+}
+tracks/96/type = "value"
+tracks/96/path = NodePath("Gear_46/Gear_48/Gear_49:rotation_degrees")
+tracks/96/interp = 1
+tracks/96/loop_wrap = true
+tracks/96/imported = false
+tracks/96/enabled = true
+tracks/96/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 1.8787e-14, 1.525e-14, 3.3246e-15 ), Vector3( 0, 0, 0 ) ]
+}
+tracks/97/type = "value"
+tracks/97/path = NodePath("Gear_46/Gear_48/Gear_49:translation")
+tracks/97/interp = 1
+tracks/97/loop_wrap = true
+tracks/97/imported = false
+tracks/97/enabled = true
+tracks/97/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.059599, -0.037415, -0.0055361 ), Vector3( -0.059554, -0.037353, -0.0055326 ) ]
+}
+
+[sub_resource type="Animation" id=9]
+length = 1.0
+tracks/0/type = "value"
+tracks/0/path = NodePath("Door_LF_Spatial/Door_LF_Mirror_Spatial:rotation_degrees")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0, 0, 0 ), Vector3( 0, 42.2, 0 ) ]
+}
+
+[sub_resource type="Animation" id=10]
+length = 1.0
+tracks/0/type = "value"
+tracks/0/path = NodePath("Door_RF_Spatial/Door_RF_Mirror_Spatial:rotation_degrees")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0, 0, 0 ), Vector3( 0, -42.2, 0 ) ]
+}
+
+[sub_resource type="Animation" id=11]
+length = 1.5
+tracks/0/type = "value"
+tracks/0/path = NodePath("Door_LF_Spatial/Window_LF_Spatial:rotation_degrees")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 1.5 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0, 0, 0 ), Vector3( -14, 0, 0 ) ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("Door_LF_Spatial/Window_LF_Spatial:translation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0, 1.5 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.78549, 0.85942, 0.20648 ), Vector3( -0.78549, 0.43942, 0.20648 ) ]
+}
+
+[sub_resource type="Animation" id=12]
+length = 1.5
+tracks/0/type = "value"
+tracks/0/path = NodePath("Door_LR_Spatial/Window_LR_Spatial:rotation_degrees")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 1.5 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0, 0, 0 ), Vector3( -12.8, 0, 0 ) ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("Door_LR_Spatial/Window_LR_Spatial:translation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0, 1.5 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.09666, 0.82944, 0.19273 ), Vector3( -0.09666, 0.46944, 0.19273 ) ]
+}
+
+[sub_resource type="Animation" id=13]
+length = 1.5
+tracks/0/type = "value"
+tracks/0/path = NodePath("Door_RF_Spatial/Window_RF_Spatial:rotation_degrees")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 1.5 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0, 0, 0 ), Vector3( 14, 0, 0 ) ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("Door_RF_Spatial/Window_RF_Spatial:translation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0, 1.5 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.78548, 0.85942, -0.20648 ), Vector3( -0.78548, 0.43942, -0.20648 ) ]
+}
+
+[sub_resource type="Animation" id=14]
+length = 1.5
+tracks/0/type = "value"
+tracks/0/path = NodePath("Door_RR_Spatial/Window_RR_Spatial:rotation_degrees")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 1.5 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0, 0, 0 ), Vector3( 12.8, 0, 0 ) ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("Door_RR_Spatial/Window_RR_Spatial:translation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0, 1.5 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( -0.09667, 0.82944, -0.19272 ), Vector3( -0.09667, 0.46944, -0.19272 ) ]
+}
+
+[sub_resource type="Animation" id=15]
+length = 1.0
+tracks/0/type = "value"
+tracks/0/path = NodePath("Charge_Cap_Spatial:rotation_degrees")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 1.0 ),
+"transitions": PoolRealArray( -1.8, 1 ),
+"update": 0,
+"values": [ Vector3( 0, 0, 0 ), Vector3( 0, -80, 0 ) ]
+}
+
+[node name="ROOT" type="Spatial"]
+transform = Transform( -1.62921e-07, 0, 1, 0, 1, 0, -1, 0, -1.62921e-07, 0, 0, 0 )
+script = ExtResource( 1 )
+has_perf_brakes = true
+has_us_plate = true
+wheel_type = 3
+RHD = false
+skybox_enable = true
+body_path = NodePath("Body/BodyMesh")
+ground_shadow_path = NodePath("Floor")
+spoiler_path = NodePath("Trunk_Bracket_Main_Spatial/Trunk_Spatial/Spoiler1")
+plate_us_path = NodePath("Trunk_Bracket_Main_Spatial/Trunk_Spatial/Plate_US")
+plate_eu_path = NodePath("Trunk_Bracket_Main_Spatial/Trunk_Spatial/Plate_EU")
+plate_viewport_path = NodePath("Plate_Viewport")
+fog_lights_path = NodePath("Fog_Lights_Front")
+reverse_lights_path = NodePath("Trunk_Bracket_Main_Spatial/Trunk_Spatial/Reverse_Lights_Left")
+turn_signal_r_path = NodePath("Right_Turn_Signal")
+turn_signal_l_path = NodePath("Left_Turn_Signal")
+drl_path = NodePath("DRL")
+headlights_path = NodePath("Headlights")
+headlights_trunk_path = NodePath("Trunk_Bracket_Main_Spatial/Trunk_Spatial/Headlights_Trunk")
+brake_lights_l_path = NodePath("Brake_Lights_Left")
+brake_lights_r_path = NodePath("Brake_Lights_Right")
+brake_lights_center_path = NodePath("Brake_Lights_Center")
+taillights_projection_path = NodePath("Taillights_Projection")
+headlights_projection_path = NodePath("Headlights_Projections")
+charge_port_path = NodePath("Spatials/ChargePort")
+charge_port_led_path = NodePath("Chargeport")
+lf_door_path = NodePath("Door_LF_Spatial/Door_LF/Door_LF")
+lr_door_path = NodePath("Door_LR_Spatial/Door_LR/Door_LR")
+rf_door_path = NodePath("Door_RF_Spatial/Door_RF/Door_RF")
+rr_door_path = NodePath("Door_RR_Spatial/Door_RR/Door_RR")
+trunk_path = NodePath("Trunk_Bracket_Main_Spatial/Trunk_Spatial/Trunk/Trunk")
+hood_path = NodePath("Hood_Spatial/Hood/Hood")
+lf_wheel_path = NodePath("Spatials/Wheel_LF_Spatial")
+lr_wheel_path = NodePath("Spatials/Wheel_LR_Spatial")
+rf_wheel_path = NodePath("Spatials/Wheel_RF_Spatial")
+rr_wheel_path = NodePath("Spatials/Wheel_RR_Spatial")
+front_marker_path = NodePath("FrontMarker")
+rear_marker_path = NodePath("RearMarker")
+lf_brake_path = NodePath("Spatials/Brakes_LF_Spatial")
+lr_brake_path = NodePath("Spatials/Brakes_LR_Spatial")
+rf_brake_path = NodePath("Spatials/Brakes_RF_Spatial")
+rr_brake_path = NodePath("Spatials/Brakes_RR_Spatial")
+interior_rhd_path = NodePath("Interior_RHD")
+interior_lhd_path = NodePath("Interior")
+local_dir = "Ego/3"
+terrain_dir = "Ego/v2023/Poppyseed/Terrain"
+brakes_standard_front_left = ExtResource( 16 )
+brakes_standard_rear_left = ExtResource( 17 )
+brakes_standard_front_right = ExtResource( 16 )
+brakes_standard_rear_right = ExtResource( 17 )
+brakes_perf_front_left = ExtResource( 16 )
+brakes_perf_rear_left = ExtResource( 17 )
+brakes_perf_front_right = ExtResource( 16 )
+brakes_perf_rear_right = ExtResource( 17 )
+defrost_front_path = NodePath("Spatials/Defrost_Front")
+defrost_rear_path = NodePath("Spatials/Defrost_Rear")
+marker_locators_paths = [ NodePath("Chargeport_Marker"), NodePath("Hood_Spatial/Frunk_Marker"), NodePath("Trunk_Bracket_Main_Spatial/Trunk_Spatial/Trunk_Marker"), NodePath("Lock_Marker"), NodePath("Trunk_Bracket_Main_Spatial/Trunk_Spatial/Plate_Marker") ]
+paint_color = 4
+headlamp_type = 2
+rearlight_type = 2
+headlights_object_original_path = NodePath("Lights")
+headlights_object_global_path = NodePath("Lights_GLOBAL")
+headlights_global_path = NodePath("Headlights_GLOBAL")
+headlights_rear_original_path = NodePath("Headlights_Rear")
+headlights_rear_global_path = NodePath("Headlights_Rear_GLOBAL")
+headlights_trunk_original_path = NodePath("Trunk_Bracket_Main_Spatial/Trunk_Spatial/Headlights_Trunk")
+headlights_trunk_global_path = NodePath("Trunk_Bracket_Main_Spatial/Trunk_Spatial/Headlights_Trunk_GLOBAL")
+lights_trunk_original_path = NodePath("Trunk_Bracket_Main_Spatial/Trunk_Spatial/Lights_Trunk")
+lights_trunk_global_path = NodePath("Trunk_Bracket_Main_Spatial/Trunk_Spatial/Lights_Trunk_GLOBAL")
+lights_rear_object_original_path = NodePath("Lights_Rear")
+lights_rear_object_global_path = NodePath("Lights_Rear_GLOBAL")
+brake_lights_global_path = NodePath("Brake_Lights_GLOBAL")
+brake_lights_l_eu_cn_path = NodePath("Brake_Lights_Left_ECE")
+brake_lights_r_eu_cn_path = NodePath("Brake_Lights_Right_ECE")
+fog_lights_global_path = NodePath("Fog_Lights_Front_GLOBAL")
+fog_rear_lights_left_path = NodePath("Trunk_Bracket_Main_Spatial/Trunk_Spatial/Fog_Lights_Rear_Left_GLOBAL")
+fog_rear_lights_right_path = NodePath("Trunk_Bracket_Main_Spatial/Trunk_Spatial/Fog_Lights_Rear_Right_GLOBAL")
+reverse_lights_right_path = NodePath("Trunk_Bracket_Main_Spatial/Trunk_Spatial/Reverse_Lights_Right")
+turn_signal_r_global_path = NodePath("Right_Turn_Signal_GLOBAL")
+turn_signal_l_global_path = NodePath("Left_Turn_Signal_GLOBAL")
+turn_signal_r_rear_global_path = NodePath("Right_Turn_Signal_Rear_GLOBAL")
+turn_signal_l_rear_global_path = NodePath("Left_Turn_Signal_Rear_GLOBAL")
+turn_signal_r_rear_eu_cn_path = NodePath("Right_Turn_Signal_Rear_ECE")
+turn_signal_l_rear_eu_cn_path = NodePath("Left_Turn_Signal_Rear_ECE")
+drl_global_path = NodePath("DRL_GLOBAL")
+charge_cap_original_path = NodePath("Charge_Cap_Spatial/Charge_Cap")
+charge_cap_global_path = NodePath("Charge_Cap_Spatial/Charge_Cap_GLOBAL")
+fog_lights_cover_path = NodePath("Foglights_Cover")
+vehicle_scale = 1.0
+charger_scene_origin_path = NodePath("Spatials/ChargerOrigin")
+
+[node name="Body" type="Spatial" parent="."]
+
+[node name="BodyMesh" type="MeshInstance" parent="Body"]
+mesh = ExtResource( 19 )
+
+[node name="DRL" type="MeshInstance" parent="."]
+visible = false
+mesh = ExtResource( 20 )
+
+[node name="DRL_GLOBAL" type="MeshInstance" parent="."]
+visible = false
+mesh = ExtResource( 20 )
+
+[node name="Floor" type="MeshInstance" parent="."]
+mesh = ExtResource( 21 )
+
+[node name="Fog_Lights_Front" type="MeshInstance" parent="."]
+visible = false
+mesh = ExtResource( 52 )
+
+[node name="Fog_Lights_Front_GLOBAL" type="MeshInstance" parent="."]
+visible = false
+mesh = ExtResource( 52 )
+
+[node name="Foglights_Cover" type="MeshInstance" parent="."]
+visible = false
+mesh = ExtResource( 18 )
+
+[node name="Headlights" type="MeshInstance" parent="."]
+visible = false
+mesh = ExtResource( 22 )
+
+[node name="Headlights_GLOBAL" type="MeshInstance" parent="."]
+visible = false
+mesh = ExtResource( 22 )
+
+[node name="Headlights_Projections" type="MeshInstance" parent="."]
+visible = false
+mesh = ExtResource( 12 )
+mesh = ExtResource( 12 )
+material/0 = ExtResource( 14 )
+
+[node name="Taillights_Projection" type="MeshInstance" parent="."]
+visible = false
+mesh = ExtResource( 13 )
+material/0 = ExtResource( 15 )
+
+[node name="Interior" type="MeshInstance" parent="."]
+mesh = ExtResource( 18 )
+
+[node name="SteeringWheelMarker" type="Spatial" parent="Interior"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 1.1, -0.39 )
+script = ExtResource( 4 )
+marker_name = "steeringWheel"
+
+[node name="Interior_RHD" type="MeshInstance" parent="."]
+visible = false
+mesh = ExtResource( 18 )
+
+[node name="SteeringWheelMarker" type="Spatial" parent="Interior_RHD"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 1.1, 0.39 )
+script = ExtResource( 4 )
+marker_name = "steeringWheel"
+
+[node name="Left_Turn_Signal" type="MeshInstance" parent="."]
+visible = false
+mesh = ExtResource( 23 )
+
+[node name="Left_Turn_Signal_GLOBAL" type="MeshInstance" parent="."]
+visible = false
+mesh = ExtResource( 23 )
+
+[node name="Right_Turn_Signal" type="MeshInstance" parent="."]
+visible = false
+mesh = ExtResource( 24 )
+
+[node name="Right_Turn_Signal_GLOBAL" type="MeshInstance" parent="."]
+visible = false
+mesh = ExtResource( 24 )
+
+[node name="Lights" type="MeshInstance" parent="."]
+visible = false
+mesh = ExtResource( 25 )
+
+[node name="Lights_GLOBAL" type="MeshInstance" parent="."]
+visible = false
+mesh = ExtResource( 25 )
+
+[node name="Lights_Glass" type="MeshInstance" parent="."]
+mesh = ExtResource( 18 )
+
+[node name="Windows_Top" type="MeshInstance" parent="."]
+mesh = ExtResource( 18 )
+
+[node name="Brake_Lights_Center" type="MeshInstance" parent="."]
+visible = false
+mesh = ExtResource( 26 )
+
+[node name="Brake_Lights_Left" type="MeshInstance" parent="."]
+visible = false
+mesh = ExtResource( 27 )
+
+[node name="Brake_Lights_Right" type="MeshInstance" parent="."]
+visible = false
+mesh = ExtResource( 28 )
+
+[node name="Brake_Lights_Left_ECE" type="MeshInstance" parent="."]
+visible = false
+mesh = ExtResource( 27 )
+
+[node name="Brake_Lights_Right_ECE" type="MeshInstance" parent="."]
+visible = false
+mesh = ExtResource( 28 )
+
+[node name="Brake_Lights_GLOBAL" type="MeshInstance" parent="."]
+visible = false
+mesh = ExtResource( 29 )
+
+[node name="Left_Turn_Signal_Rear_ECE" type="MeshInstance" parent="."]
+visible = false
+mesh = ExtResource( 30 )
+
+[node name="Right_Turn_Signal_Rear_ECE" type="MeshInstance" parent="."]
+visible = false
+mesh = ExtResource( 31 )
+
+[node name="Left_Turn_Signal_Rear_GLOBAL" type="MeshInstance" parent="."]
+visible = false
+mesh = ExtResource( 30 )
+
+[node name="Right_Turn_Signal_Rear_GLOBAL" type="MeshInstance" parent="."]
+visible = false
+mesh = ExtResource( 31 )
+
+[node name="Headlights_Rear" type="MeshInstance" parent="."]
+visible = false
+mesh = ExtResource( 32 )
+
+[node name="Headlights_Rear_GLOBAL" type="MeshInstance" parent="."]
+visible = false
+mesh = ExtResource( 32 )
+
+[node name="Lights_Rear" type="MeshInstance" parent="."]
+visible = false
+mesh = ExtResource( 33 )
+
+[node name="Lights_Rear_GLOBAL" type="MeshInstance" parent="."]
+visible = false
+mesh = ExtResource( 33 )
+
+[node name="Door_LF_Spatial" type="Spatial" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8446, 0.7667, -0.88554 )
+
+[node name="Door_LF_Mirror_Spatial" type="Spatial" parent="Door_LF_Spatial"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.09372, 0.43595, -0.08436 )
+
+[node name="Door_LF_Mirror" type="Spatial" parent="Door_LF_Spatial/Door_LF_Mirror_Spatial"]
+
+[node name="Door_LF_Mirror" type="MeshInstance" parent="Door_LF_Spatial/Door_LF_Mirror_Spatial/Door_LF_Mirror"]
+mesh = ExtResource( 34 )
+
+[node name="Door_LF" type="Spatial" parent="Door_LF_Spatial"]
+
+[node name="Door_LF" type="MeshInstance" parent="Door_LF_Spatial/Door_LF"]
+mesh = ExtResource( 35 )
+
+[node name="Window_LF_Spatial" type="Spatial" parent="Door_LF_Spatial"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.78549, 0.85942, 0.20648 )
+
+[node name="Window_LF" type="MeshInstance" parent="Door_LF_Spatial/Window_LF_Spatial"]
+mesh = ExtResource( 36 )
+
+[node name="Door_RF_Spatial" type="Spatial" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8446, 0.7667, 0.88554 )
+
+[node name="Door_RF_Mirror_Spatial" type="Spatial" parent="Door_RF_Spatial"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.09372, 0.43595, 0.08436 )
+
+[node name="Door_RF_Mirror" type="Spatial" parent="Door_RF_Spatial/Door_RF_Mirror_Spatial"]
+
+[node name="Door_RF_Mirror" type="MeshInstance" parent="Door_RF_Spatial/Door_RF_Mirror_Spatial/Door_RF_Mirror"]
+mesh = ExtResource( 37 )
+
+[node name="Door_RF" type="Spatial" parent="Door_RF_Spatial"]
+
+[node name="Door_RF" type="MeshInstance" parent="Door_RF_Spatial/Door_RF"]
+mesh = ExtResource( 38 )
+
+[node name="Window_RF_Spatial" type="Spatial" parent="Door_RF_Spatial"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.78548, 0.85942, -0.20648 )
+
+[node name="Window_RF" type="MeshInstance" parent="Door_RF_Spatial/Window_RF_Spatial"]
+mesh = ExtResource( 39 )
+
+[node name="Door_LR_Spatial" type="Spatial" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.18982, 0.76553, -0.89574 )
+
+[node name="Door_LR" type="Spatial" parent="Door_LR_Spatial"]
+
+[node name="Door_LR" type="MeshInstance" parent="Door_LR_Spatial/Door_LR"]
+mesh = ExtResource( 40 )
+
+[node name="Window_LR_Spatial" type="Spatial" parent="Door_LR_Spatial"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.09666, 0.82944, 0.19273 )
+
+[node name="Window_LR" type="MeshInstance" parent="Door_LR_Spatial/Window_LR_Spatial"]
+mesh = ExtResource( 41 )
+
+[node name="Door_RR_Spatial" type="Spatial" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.18981, 0.76553, 0.89573 )
+
+[node name="Door_RR" type="Spatial" parent="Door_RR_Spatial"]
+
+[node name="Door_RR" type="MeshInstance" parent="Door_RR_Spatial/Door_RR"]
+mesh = ExtResource( 42 )
+
+[node name="Window_RR_Spatial" type="Spatial" parent="Door_RR_Spatial"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.09667, 0.82944, -0.19272 )
+
+[node name="Window_RR" type="MeshInstance" parent="Door_RR_Spatial/Window_RR_Spatial"]
+mesh = ExtResource( 43 )
+
+[node name="Hood_Spatial" type="Spatial" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.80000, 0.88000, 0.00000 )
+
+[node name="Hood" type="Spatial" parent="Hood_Spatial"]
+
+[node name="Hood" type="MeshInstance" parent="Hood_Spatial/Hood"]
+mesh = ExtResource( 44 )
+
+[node name="Frunk_Marker" type="Spatial" parent="Hood_Spatial"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.45, -0.25, 0 )
+
+[node name="Frunk_Marker_Dynamic_Collision_Area" type="Area" parent="Hood_Spatial/Frunk_Marker"]
+
+[node name="Frunk_Marker_Collision" type="CollisionShape" parent="Hood_Spatial/Frunk_Marker/Frunk_Marker_Dynamic_Collision_Area"]
+shape = SubResource( 1 )
+
+[node name="Charge_Cap_Spatial" type="Spatial" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.20000, 0.62000, -0.30000 )
+
+[node name="Charge_Cap" type="MeshInstance" parent="Charge_Cap_Spatial"]
+visible = false
+mesh = ExtResource( 45 )
+
+[node name="Charge_Cap_GLOBAL" type="MeshInstance" parent="Charge_Cap_Spatial"]
+mesh = ExtResource( 45 )
+
+[node name="Trunk_Bracket_Main_Spatial" type="Spatial" parent="."]
+
+[node name="Trunk_Bracket_Main" type="MeshInstance" parent="Trunk_Bracket_Main_Spatial"]
+mesh = ExtResource( 18 )
+
+[node name="Trunk_Spatial" type="Spatial" parent="Trunk_Bracket_Main_Spatial"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.86500, 0.42000, 0.00000 )
+
+[node name="Fog_Lights_Rear_Left_GLOBAL" type="MeshInstance" parent="Trunk_Bracket_Main_Spatial/Trunk_Spatial"]
+visible = false
+mesh = ExtResource( 46 )
+
+[node name="Fog_Lights_Rear_Right_GLOBAL" type="MeshInstance" parent="Trunk_Bracket_Main_Spatial/Trunk_Spatial"]
+visible = false
+mesh = ExtResource( 47 )
+
+[node name="Reverse_Lights_Left" type="MeshInstance" parent="Trunk_Bracket_Main_Spatial/Trunk_Spatial"]
+visible = false
+mesh = ExtResource( 48 )
+
+[node name="Reverse_Lights_Right" type="MeshInstance" parent="Trunk_Bracket_Main_Spatial/Trunk_Spatial"]
+visible = false
+mesh = ExtResource( 49 )
+
+[node name="Headlights_Trunk_GLOBAL" type="MeshInstance" parent="Trunk_Bracket_Main_Spatial/Trunk_Spatial"]
+visible = false
+mesh = ExtResource( 33 )
+
+[node name="Lights_Trunk_GLOBAL" type="MeshInstance" parent="Trunk_Bracket_Main_Spatial/Trunk_Spatial"]
+visible = false
+mesh = ExtResource( 33 )
+
+[node name="Lights_Trunk" type="MeshInstance" parent="Trunk_Bracket_Main_Spatial/Trunk_Spatial"]
+visible = false
+mesh = ExtResource( 33 )
+
+[node name="Lights_Trunk_Glass" type="MeshInstance" parent="Trunk_Bracket_Main_Spatial/Trunk_Spatial"]
+mesh = ExtResource( 18 )
+
+[node name="Trunk_Card" type="MeshInstance" parent="Trunk_Bracket_Main_Spatial/Trunk_Spatial"]
+mesh = ExtResource( 18 )
+
+[node name="Trunk" type="Spatial" parent="Trunk_Bracket_Main_Spatial/Trunk_Spatial"]
+
+[node name="Trunk" type="MeshInstance" parent="Trunk_Bracket_Main_Spatial/Trunk_Spatial/Trunk"]
+mesh = ExtResource( 50 )
+
+[node name="Plate_EU" type="MeshInstance" parent="Trunk_Bracket_Main_Spatial/Trunk_Spatial"]
+visible = false
+mesh = ExtResource( 18 )
+
+[node name="Plate_US" type="MeshInstance" parent="Trunk_Bracket_Main_Spatial/Trunk_Spatial"]
+mesh = ExtResource( 18 )
+
+[node name="Spoiler1" type="MeshInstance" parent="Trunk_Bracket_Main_Spatial/Trunk_Spatial"]
+visible = false
+mesh = ExtResource( 18 )
+
+[node name="Headlights_Trunk" type="MeshInstance" parent="Trunk_Bracket_Main_Spatial/Trunk_Spatial"]
+visible = false
+mesh = ExtResource( 33 )
+
+[node name="Trunk_Marker" type="Spatial" parent="Trunk_Bracket_Main_Spatial/Trunk_Spatial"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.72, 0 )
+
+[node name="Trunk_Marker_Dynamic_Collision_Area" type="Area" parent="Trunk_Bracket_Main_Spatial/Trunk_Spatial/Trunk_Marker"]
+
+[node name="Trunk_Marker_Collision" type="CollisionShape" parent="Trunk_Bracket_Main_Spatial/Trunk_Spatial/Trunk_Marker/Trunk_Marker_Dynamic_Collision_Area"]
+shape = SubResource( 1 )
+
+[node name="Plate_Marker" type="Spatial" parent="Trunk_Bracket_Main_Spatial/Trunk_Spatial"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.05, -0.15, 0 )
+
+[node name="Plate_Marker_Dynamic_Collision_Area" type="Area" parent="Trunk_Bracket_Main_Spatial/Trunk_Spatial/Plate_Marker"]
+
+[node name="Plate_Marker_Collision" type="CollisionShape" parent="Trunk_Bracket_Main_Spatial/Trunk_Spatial/Plate_Marker/Plate_Marker_Dynamic_Collision_Area"]
+shape = SubResource( 1 )
+
+[node name="Trunk_Bracket2_Spatial" type="Spatial" parent="."]
+
+[node name="Trunk_Bracket2" type="MeshInstance" parent="Trunk_Bracket2_Spatial"]
+mesh = ExtResource( 18 )
+
+[node name="Gear_1" type="Spatial" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.75363, 0.37751, 0.00000 )
+
+[node name="Gear_1_Mesh" type="MeshInstance" parent="Gear_1"]
+mesh = ExtResource( 100 )
+
+[node name="Gear_2" type="Spatial" parent="Gear_1"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.05748, -0.20924, 0.00000 )
+
+[node name="Gear_2_Mesh" type="MeshInstance" parent="Gear_1/Gear_2"]
+mesh = ExtResource( 101 )
+
+[node name="Gear_3" type="Spatial" parent="Gear_1"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.00310, -0.05207, 0.00000 )
+
+[node name="Gear_4" type="Spatial" parent="Gear_1/Gear_3"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00017, 0.00015, 0.00000 )
+
+[node name="Gear_4_Mesh" type="MeshInstance" parent="Gear_1/Gear_3/Gear_4"]
+mesh = ExtResource( 103 )
+
+[node name="Gear_5" type="Spatial" parent="Gear_1"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.04866, -0.13444, 0.00000 )
+
+[node name="Gear_5_Mesh" type="MeshInstance" parent="Gear_1/Gear_5"]
+mesh = ExtResource( 104 )
+
+[node name="Gear_6" type="Spatial" parent="Gear_1"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00836, -0.20692, -0.00000 )
+
+[node name="Gear_6_Mesh" type="MeshInstance" parent="Gear_1/Gear_6"]
+mesh = ExtResource( 105 )
+
+[node name="Gear_7" type="Spatial" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.70321, 0.35088, 0.00000 )
+
+[node name="Gear_7_Mesh" type="MeshInstance" parent="Gear_7"]
+mesh = ExtResource( 106 )
+
+[node name="Gear_8" type="Spatial" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.43481, 0.36503, 0.00000 )
+
+[node name="Gear_8_Mesh" type="MeshInstance" parent="Gear_8"]
+mesh = ExtResource( 107 )
+
+[node name="Gear_9" type="Spatial" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.49092, 0.40457, 0.00000 )
+
+[node name="Gear_9_Mesh" type="MeshInstance" parent="Gear_9"]
+mesh = ExtResource( 108 )
+
+[node name="Gear_10" type="Spatial" parent="Gear_9"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.00374, -0.05216, 0.00000 )
+
+[node name="Gear_10_Mesh" type="MeshInstance" parent="Gear_9/Gear_10"]
+mesh = ExtResource( 109 )
+
+[node name="Gear_11" type="Spatial" parent="Gear_9"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00000, -0.22706, 0.00000 )
+
+[node name="Gear_11_Mesh" type="MeshInstance" parent="Gear_9/Gear_11"]
+mesh = ExtResource( 110 )
+
+[node name="Gear_12" type="Spatial" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.66258, 0.57824, -0.64052 )
+
+[node name="Gear_12_Mesh" type="MeshInstance" parent="Gear_12"]
+mesh = ExtResource( 111 )
+
+[node name="Gear_13" type="Spatial" parent="Gear_12"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.01739, -0.27223, 0.00049 )
+
+[node name="Gear_13_Mesh" type="MeshInstance" parent="Gear_12/Gear_13"]
+mesh = ExtResource( 112 )
+
+[node name="Gear_14" type="Spatial" parent="Gear_12"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.01525, -0.35610, 0.00007 )
+
+[node name="Gear_14_Mesh" type="MeshInstance" parent="Gear_12/Gear_14"]
+mesh = ExtResource( 113 )
+
+[node name="Gear_15" type="Spatial" parent="Gear_12"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.00000, -0.00000, 0.00000 )
+
+[node name="Gear_15_Mesh" type="MeshInstance" parent="Gear_12/Gear_15"]
+mesh = ExtResource( 114 )
+
+[node name="Gear_16" type="Spatial" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.40216, 0.54326, -0.64007 )
+
+[node name="Gear_16_Mesh" type="MeshInstance" parent="Gear_16"]
+mesh = ExtResource( 115 )
+
+[node name="Gear_17" type="Spatial" parent="Gear_16"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.20318, -0.09161, 0.00004 )
+
+[node name="Gear_17_Mesh" type="MeshInstance" parent="Gear_16/Gear_17"]
+mesh = ExtResource( 116 )
+
+[node name="Gear_18" type="Spatial" parent="Gear_16"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.19416, -0.08736, 0.00011 )
+
+[node name="Gear_18_Mesh" type="MeshInstance" parent="Gear_16/Gear_18"]
+mesh = ExtResource( 117 )
+
+[node name="Gear_19" type="Spatial" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.66258, 0.57824, 0.64052 )
+
+[node name="Gear_19_Mesh" type="MeshInstance" parent="Gear_19"]
+mesh = ExtResource( 118 )
+
+[node name="Gear_20" type="Spatial" parent="Gear_19"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.01739, -0.27223, -0.00049 )
+
+[node name="Gear_20_Mesh" type="MeshInstance" parent="Gear_19/Gear_20"]
+mesh = ExtResource( 119 )
+
+[node name="Gear_21" type="Spatial" parent="Gear_19"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.01525, -0.35610, -0.00007 )
+
+[node name="Gear_21_Mesh" type="MeshInstance" parent="Gear_19/Gear_21"]
+mesh = ExtResource( 120 )
+
+[node name="Gear_22" type="Spatial" parent="Gear_19"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.00000, -0.00000, -0.00000 )
+
+[node name="Gear_22_Mesh" type="MeshInstance" parent="Gear_19/Gear_22"]
+mesh = ExtResource( 121 )
+
+[node name="Gear_23" type="Spatial" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.40216, 0.54326, 0.64007 )
+
+[node name="Gear_23_Mesh" type="MeshInstance" parent="Gear_23"]
+mesh = ExtResource( 122 )
+
+[node name="Gear_24" type="Spatial" parent="Gear_23"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.20318, -0.09161, -0.00003 )
+
+[node name="Gear_24_Mesh" type="MeshInstance" parent="Gear_23/Gear_24"]
+mesh = ExtResource( 123 )
+
+[node name="Gear_25" type="Spatial" parent="Gear_23"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.19416, -0.08736, -0.00011 )
+
+[node name="Gear_25_Mesh" type="MeshInstance" parent="Gear_23/Gear_25"]
+mesh = ExtResource( 124 )
+
+[node name="Gear_26" type="Spatial" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.99284, 0.36616, -0.05519 )
+
+[node name="Gear_27" type="Spatial" parent="Gear_26"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00000, 0.00000, 0.00000 )
+
+[node name="Gear_27_Mesh" type="MeshInstance" parent="Gear_26/Gear_27"]
+mesh = ExtResource( 126 )
+
+[node name="Gear_28" type="Spatial" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.99284, 0.36616, 0.05519 )
+
+[node name="Gear_29" type="Spatial" parent="Gear_28"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00000, 0.00000, 0.00000 )
+
+[node name="Gear_29_Mesh" type="MeshInstance" parent="Gear_28/Gear_29"]
+mesh = ExtResource( 128 )
+
+[node name="Gear_30" type="Spatial" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.70664, 0.39756, -0.08361 )
+
+[node name="Gear_31" type="Spatial" parent="Gear_30"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00000, 0.00000, 0.00000 )
+
+[node name="Gear_31_Mesh" type="MeshInstance" parent="Gear_30/Gear_31"]
+mesh = ExtResource( 130 )
+
+[node name="Gear_32" type="Spatial" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.70664, 0.39756, 0.08361 )
+
+[node name="Gear_33" type="Spatial" parent="Gear_32"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00000, 0.00000, 0.00000 )
+
+[node name="Gear_33_Mesh" type="MeshInstance" parent="Gear_32/Gear_33"]
+mesh = ExtResource( 132 )
+
+[node name="Gear_34" type="Spatial" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.89251, 0.51849, -0.66643 )
+
+[node name="Gear_35" type="Spatial" parent="Gear_34"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00000, 0.00000, 0.00000 )
+
+[node name="Gear_35_Mesh" type="MeshInstance" parent="Gear_34/Gear_35"]
+mesh = ExtResource( 134 )
+
+[node name="Gear_36" type="Spatial" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.89251, 0.51849, -0.61347 )
+
+[node name="Gear_37" type="Spatial" parent="Gear_36"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00000, 0.00000, 0.00000 )
+
+[node name="Gear_37_Mesh" type="MeshInstance" parent="Gear_36/Gear_37"]
+mesh = ExtResource( 136 )
+
+[node name="Gear_38" type="Spatial" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.89251, 0.51849, 0.61347 )
+
+[node name="Gear_39" type="Spatial" parent="Gear_38"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00000, 0.00000, 0.00000 )
+
+[node name="Gear_39_Mesh" type="MeshInstance" parent="Gear_38/Gear_39"]
+mesh = ExtResource( 138 )
+
+[node name="Gear_40" type="Spatial" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.89251, 0.51849, 0.66643 )
+
+[node name="Gear_41" type="Spatial" parent="Gear_40"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00000, 0.00000, 0.00000 )
+
+[node name="Gear_41_Mesh" type="MeshInstance" parent="Gear_40/Gear_41"]
+mesh = ExtResource( 140 )
+
+[node name="Gear_42" type="Spatial" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.52339, 0.65493, -0.42338 )
+
+[node name="Gear_43" type="Spatial" parent="Gear_42"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.04956, -0.01278, 0.00417 )
+
+[node name="Gear_43_Mesh" type="MeshInstance" parent="Gear_42/Gear_43"]
+mesh = ExtResource( 142 )
+
+[node name="Gear_44" type="Spatial" parent="Gear_42"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.12595, -0.04563, 0.00983 )
+
+[node name="Gear_45" type="Spatial" parent="Gear_42/Gear_44"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.05955, -0.03735, 0.00553 )
+
+[node name="Gear_45_Mesh" type="MeshInstance" parent="Gear_42/Gear_44/Gear_45"]
+mesh = ExtResource( 144 )
+
+[node name="Gear_46" type="Spatial" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.52339, 0.65493, 0.42338 )
+
+[node name="Gear_47" type="Spatial" parent="Gear_46"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.04956, -0.01278, -0.00417 )
+
+[node name="Gear_47_Mesh" type="MeshInstance" parent="Gear_46/Gear_47"]
+mesh = ExtResource( 146 )
+
+[node name="Gear_48" type="Spatial" parent="Gear_46"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.12595, -0.04563, -0.00983 )
+
+[node name="Gear_49" type="Spatial" parent="Gear_46/Gear_48"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.05955, -0.03735, -0.00553 )
+
+[node name="Gear_49_Mesh" type="MeshInstance" parent="Gear_46/Gear_48/Gear_49"]
+mesh = ExtResource( 148 )
+
+[node name="HoodAnimation" type="AnimationPlayer" parent="."]
+anims/Main = SubResource( 3 )
+
+[node name="TrunkAnimation" type="AnimationPlayer" parent="."]
+anims/Main = SubResource( 4 )
+
+[node name="LFDoorAnimation" type="AnimationPlayer" parent="."]
+anims/Main = SubResource( 5 )
+
+[node name="LRDoorAnimation" type="AnimationPlayer" parent="."]
+anims/Main = SubResource( 6 )
+
+[node name="RFDoorAnimation" type="AnimationPlayer" parent="."]
+anims/Main = SubResource( 7 )
+
+[node name="RRDoorAnimation" type="AnimationPlayer" parent="."]
+anims/Main = SubResource( 8 )
+
+[node name="LFDoorMirrorAnimation" type="AnimationPlayer" parent="."]
+anims/LFDoorMirror = SubResource( 9 )
+
+[node name="RFDoorMirrorAnimation" type="AnimationPlayer" parent="."]
+anims/RFDoorMirror = SubResource( 10 )
+
+[node name="LFWindowAnimation" type="AnimationPlayer" parent="."]
+anims/Main = SubResource( 11 )
+
+[node name="LRWindowAnimation" type="AnimationPlayer" parent="."]
+anims/Main = SubResource( 12 )
+
+[node name="RFWindowAnimation" type="AnimationPlayer" parent="."]
+anims/Main = SubResource( 13 )
+
+[node name="RRWindowAnimation" type="AnimationPlayer" parent="."]
+anims/Main = SubResource( 14 )
+
+[node name="ChargeportAnimation" type="AnimationPlayer" parent="."]
+anims/Main = SubResource( 15 )
+
+[node name="FrontMarker" type="Position3D" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 2.3, 0, 0 )
+visible = false
+
+[node name="RearMarker" type="Position3D" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -3.05, 0, 0 )
+visible = false
+
+[node name="FrontLeftMarker" type="Position3D" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 2.0, 0, -0.95 )
+visible = false
+
+[node name="FrontRightMarker" type="Position3D" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 2.0, 0, 0.95 )
+visible = false
+
+[node name="RearLeftMarker" type="Position3D" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -2.85, 0, -0.9 )
+visible = false
+
+[node name="RearRightMarker" type="Position3D" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -2.85, 0, 0.9 )
+visible = false
+
+[node name="RearAxleCenter" type="Position3D" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.942, 0.407, 0 )
+visible = false
+
+[node name="LeftMarker" type="Position3D" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.98 )
+visible = false
+
+[node name="RightMarker" type="Position3D" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.98 )
+visible = false
+
+[node name="Spatials" type="Spatial" parent="."]
+
+[node name="Airflow_left" type="CSGMesh" parent="Spatials"]
+transform = Transform( 0.001, 0, 0, 0, 0.001, 0, 0, 0, 0.001, 0, 0.5, 0 )
+visible = false
+mesh = SubResource( 2 )
+material = ExtResource( 2 )
+script = ExtResource( 3 )
+
+[node name="Airflow_right" type="CSGMesh" parent="Spatials"]
+transform = Transform( 0.001, 0, 0, 0, 0.001, 0, 0, 0, 0.001, 0, 0.5, 0 )
+visible = false
+mesh = SubResource( 2 )
+material = ExtResource( 2 )
+script = ExtResource( 3 )
+
+[node name="Wheel_LF_Spatial" type="Spatial" parent="Spatials"]
+transform = Transform( -1, 0, 0, 0, 1, 0, 0, 0, -1, 1.458, 0.40656, -0.78115 )
+
+[node name="Brakes_LF_Spatial" type="Spatial" parent="Spatials"]
+transform = Transform( -1, 0, 0, 0, 1, 0, 0, 0, -1, 1.458, 0.40656, -0.78115 )
+
+[node name="Wheel_LR_Spatial" type="Spatial" parent="Spatials"]
+transform = Transform( -1, 0, 0, 0, 1, 0, 0, 0, -1, -1.942, 0.40656, -0.78115 )
+
+[node name="Brakes_LR_Spatial" type="Spatial" parent="Spatials"]
+transform = Transform( -1, 0, 0, 0, 1, 0, 0, 0, -1, -1.942, 0.40656, -0.78115 )
+
+[node name="Wheel_RF_Spatial" type="Spatial" parent="Spatials"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 1.458, 0.40656, 0.78115 )
+
+[node name="Brakes_RF_Spatial" type="Spatial" parent="Spatials"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 1.458, 0.40656, 0.78115 )
+
+[node name="Wheel_RR_Spatial" type="Spatial" parent="Spatials"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.942, 0.40656, 0.78115 )
+
+[node name="Brakes_RR_Spatial" type="Spatial" parent="Spatials"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.942, 0.40656, 0.78115 )
+
+[node name="Defrost_Front" type="MeshInstance" parent="Spatials"]
+visible = false
+script = ExtResource( 7 )
+mesh = ExtResource( 18 )
+material/0 = ExtResource( 5 )
+
+[node name="Defrost_Rear" type="MeshInstance" parent="Spatials"]
+visible = false
+script = ExtResource( 8 )
+mesh = ExtResource( 18 )
+material/0 = ExtResource( 6 )
+
+[node name="ChargePort" type="Spatial" parent="Spatials"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -2.3, 0.96, -0.9 )
+
+[node name="ChargerOrigin" type="Spatial" parent="Spatials"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -2.3, 0.96, -0.9 )
+
+[node name="Tween" type="Tween" parent="Spatials"]
+
+[node name="Dashboard" type="Spatial" parent="Spatials"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.55, 1.05, 0 )
+script = ExtResource( 4 )
+marker_name = "dashboard"
+
+[node name="SeatRow1LMarker" type="Spatial" parent="Spatials"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.35, 0.85, -0.42 )
+script = ExtResource( 4 )
+marker_name = "seatRow1L"
+
+[node name="SeatRow1RMarker" type="Spatial" parent="Spatials"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.35, 0.85, 0.42 )
+script = ExtResource( 4 )
+marker_name = "seatRow1R"
+
+[node name="SeatRow2LMarker" type="Spatial" parent="Spatials"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.55, 0.85, -0.42 )
+script = ExtResource( 4 )
+marker_name = "seatRow2L"
+
+[node name="SeatRow2RMarker" type="Spatial" parent="Spatials"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.55, 0.85, 0.42 )
+script = ExtResource( 4 )
+marker_name = "seatRow2R"
+
+[node name="SeatRow2MMarker" type="Spatial" parent="Spatials"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.55, 0.85, 0 )
+script = ExtResource( 4 )
+marker_name = "seatRow2M"
+
+[node name="FrunkMarker" type="Spatial" parent="Spatials"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 1.9, 0.95, 0 )
+script = ExtResource( 4 )
+marker_name = "frunk"
+
+[node name="TrunkMarker" type="Spatial" parent="Spatials"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -2.92, 1.45, 0 )
+script = ExtResource( 4 )
+marker_name = "trunk"
+
+[node name="ChargePortMarker" type="Spatial" parent="Spatials"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -2.3, 0.96, -0.9 )
+script = ExtResource( 4 )
+marker_name = "chargePort"
+
+[node name="Chargeport_Marker" type="Spatial" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -2.3, 1.05, -0.95 )
+
+[node name="Chargeport_Static_Collision_Area" type="Area" parent="."]
+
+[node name="CollisionShape" type="CollisionShape" parent="Chargeport_Static_Collision_Area"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -2.3, 1.05, -0.95 )
+shape = SubResource( 1 )
+
+[node name="Lock_Marker" type="Spatial" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.55, 0 )
+
+[node name="Plate_Viewport" parent="." instance=ExtResource( 9 )]
+
+[node name="Chargeport" type="MeshInstance" parent="."]
+mesh = ExtResource( 51 )
+script = ExtResource( 10 )
+mode = 0
+color = Color( 1, 1, 1, 1 )
+pulse_phase = 0.0
+material_slot = 0
+material/0 = ExtResource( 11 )

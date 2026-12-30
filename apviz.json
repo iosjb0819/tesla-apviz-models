@@ -1,0 +1,3762 @@
+{
+ "format": 1,
+ "models": [
+  {
+   "id": "cybertruck",
+   "name": "Cybertruck 金属A档",
+   "version": "1.3",
+   "author": "Ty / 钢铁侠",
+   "description": "Cybertruck 自车模型：四门、前备箱、尾门、车窗、后视镜、充电口动画，灯光随车机信号。适配 2020 Model 3 Intel MCU2 固件 2025.45.32.1，未上车验证。",
+   "changes": "首版：由 Cybertruck 金属A档包转换为 MCU2-Model-Manager 订阅格式（161 个增量文件，含预览图）。未上车验证。",
+   "requires": {
+    "cars": [
+     "MODEL_3"
+    ],
+    "base_sha256": [
+     "de19bdb307f9d75a5684745602d7da0356d2a789592e6d827d0462460f74bcce",
+     "a2581d407ed84973323ecd858d4871c890270b5e29cbd456a4a6959a6d94d6f7"
+    ]
+   },
+   "root": "models/cybertruck/resources",
+   "pictures": "models/cybertruck/preview",
+   "files": [
+    {
+     "path": ".import/shadow.png-2c92216561337a56a92a7815a3596153.stex",
+     "size": 11776,
+     "sha256": "54a1863e471970fcc2d14ea3e93827a03183b6757589c6fb3ee813d9760aa006"
+    },
+    {
+     "path": ".import/tex00.png-27d352f98c6232d1ef762595a3e3e72b.stex",
+     "size": 172452,
+     "sha256": "cc44dbb61e5a9c089ae7aa9a1c9f8e854ec1d99e3a438ae37513fea2e7b532d9"
+    },
+    {
+     "path": ".import/tex01.png-99edce89207b8d14603a29ccc4075cf1.stex",
+     "size": 98528,
+     "sha256": "d1691b36d382744b90bb19ba33b1fa419a2d40970d8e3a3f466379011aa6c12f"
+    },
+    {
+     "path": ".import/tex02.png-cb019f84595cd66689bb581c6979351f.stex",
+     "size": 346,
+     "sha256": "08af8f7c26b98481a78bf2f406e1f36774dcf2c399ffd304600e36fb50f2c1ad"
+    },
+    {
+     "path": ".import/tex03.png-5f4f393337c3d2b5834ff966aeef7e09.stex",
+     "size": 11430,
+     "sha256": "2c817f2b335dde31e3628c6e187ec97487b7eeddc34cf270407cb58928ec01a9"
+    },
+    {
+     "path": ".import/tex04.png-8d6c4d2a6714992846f7a1043c297207.stex",
+     "size": 54036,
+     "sha256": "dc2999119023ab9ae74ce4e3b1eaa5ad720b3d16f5535c9041843e797903a0da"
+    },
+    {
+     "path": ".import/tex05.png-968e11d72798a62be665d6d066e115ff.stex",
+     "size": 59430,
+     "sha256": "2f084af805042bce6cfa6799f75a2d5ad7da2e8578340a113083023f82ccd926"
+    },
+    {
+     "path": ".import/tex06.png-1e618375c30e2199cf8f1aeee02e358e.stex",
+     "size": 9266,
+     "sha256": "b7d3a0d7c97b850cafec7b5c2323dcdad5d8c9c0348548b09e339db1fe47cf0d"
+    },
+    {
+     "path": ".import/tex07.png-63055e80b937cfb39ee9f3b8df506f53.stex",
+     "size": 157506,
+     "sha256": "0c97488942fb3f3a0273a079eee197cbe4de1b0bf78e65709332eb17bce4c07f"
+    },
+    {
+     "path": ".import/tex08.png-9aa7d4cba43ad2c41499499a5a7e8e29.stex",
+     "size": 97090,
+     "sha256": "1953bff08069a4cd64b9de5d8784eb2b5cbdfb96b8a41e7fe01893f63ac553d8"
+    },
+    {
+     "path": ".import/tex09.png-f7d2642b88fac0e1944808be85e5c4c3.stex",
+     "size": 1094,
+     "sha256": "cdf076b0b692ec036913373d81edb6e3c72d02f510ff4c735dd190fa73e803dd"
+    },
+    {
+     "path": ".import/tex10.png-9cb0c1a8504840eb13e060e784ff44d4.stex",
+     "size": 3550,
+     "sha256": "0cc2defa521061451b38f4eb2cd57a5f5e23e18f54fbf3909aa50b51f56e7389"
+    },
+    {
+     "path": ".import/tex11.png-334850ed9b5d5d739c4787fe0dcd66de.stex",
+     "size": 2788,
+     "sha256": "08ac9f0ad09eb896d1ccce96c3797b7b47df8bddd62d0f294361bec84259e163"
+    },
+    {
+     "path": ".import/tex12.png-9c6fcda17eb5465b7065e68840f3c160.stex",
+     "size": 5348,
+     "sha256": "a9461ea9881fac288940814bcb0a7f783cdef87699f86ea4c11ebc6f959edf07"
+    },
+    {
+     "path": ".import/tex13.png-8b6e712133d18f4279a38f7083d54e1a.stex",
+     "size": 19240,
+     "sha256": "2569b93a9fe54ad6de12b1de2fe127a6206a41614995a0bed0648fa8f9af2059"
+    },
+    {
+     "path": ".import/tex14.png-f65b4cd1bb686f7a129233890e53da22.stex",
+     "size": 43374,
+     "sha256": "243c1979bbec0435a36c0f8a2dbf9e6aa26d61ca2ebd4e5e42b5bdebbf7d25f9"
+    },
+    {
+     "path": ".import/tex15.png-5c0b0a7c8e44d40d965bb73b6210d682.stex",
+     "size": 53272,
+     "sha256": "24394f8bd2d9cd7c7078cc82d02549f7a1e224a2567b7322cedc0f95c4fb5ed2"
+    },
+    {
+     "path": ".import/tex16.png-3f4f410958b52b2f23420bd570a04251.stex",
+     "size": 90986,
+     "sha256": "42888f89f8a8230da38f8e9032d0c7f591f54b83ce77a95c668e3c9057c859f2"
+    },
+    {
+     "path": ".import/tex17.png-9ae12e116c8d8b27212cb70fb4fa3932.stex",
+     "size": 137340,
+     "sha256": "f0bf106182c9c3cf78cd3618e031f51118bca9be37ccad297f01376e2e7f15a6"
+    },
+    {
+     "path": ".import/tex18.png-63fc4af4864fb1934a722fb6f5402307.stex",
+     "size": 184788,
+     "sha256": "a0ddce65948bb9e156596abd5f38f6c5c630d15ce72852370c74a68167b7fc23"
+    },
+    {
+     "path": ".import/tex19.png-bff36ef58954f687026ea7c910a2da46.stex",
+     "size": 120054,
+     "sha256": "1a085f6c33dce83a97c148f35b2d8f74b6d92fdd405758dc6cd61500f5889147"
+    },
+    {
+     "path": ".import/wheel_albedo.png-aef90d2e3e94c7d9475b0bfa8e182226.md5",
+     "size": 91,
+     "sha256": "eac586fc8675a425fc45b642cd867c994f3b7d6b76d837e20aca0f480fde03f1"
+    },
+    {
+     "path": ".import/wheel_albedo.png-aef90d2e3e94c7d9475b0bfa8e182226.stex",
+     "size": 21998,
+     "sha256": "6602c1e062c37af5b3871eb72c45737ae5968c54b6cd2eb0570494acf28e44c2"
+    },
+    {
+     "path": "Ego/3/Model_3.tscn",
+     "size": 39540,
+     "sha256": "bcc0c6928c98bb65d7bdf576243c64d50b1fd7e461bde03b1507f8dc249bc23e"
+    },
+    {
+     "path": "Ego/Cybertruck/Brakes_F.tscn",
+     "size": 233,
+     "sha256": "4f9a7c11bc84f0d582f822428209acbf37e090603e86f5fd63081365ee0c3989"
+    },
+    {
+     "path": "Ego/Cybertruck/Brakes_R.tscn",
+     "size": 233,
+     "sha256": "4f9a7c11bc84f0d582f822428209acbf37e090603e86f5fd63081365ee0c3989"
+    },
+    {
+     "path": "Ego/Cybertruck/Materials/Black_Glass.tres",
+     "size": 321,
+     "sha256": "e9801075321494a9e0f1c7c5553ef8de9405d7933b4bbcc6f5bd48df41a9d06d"
+    },
+    {
+     "path": "Ego/Cybertruck/Materials/Black_MIC.tres",
+     "size": 321,
+     "sha256": "28b12a51379436cdbf6f07da9eb8586bdb10b983c2e1ec3ae582591e22c96dd0"
+    },
+    {
+     "path": "Ego/Cybertruck/Materials/Black_PUR.tres",
+     "size": 321,
+     "sha256": "726db31afed509a9a3970389a4ffc9293ef2be38eeead7eed3c0d3e40fe61ad8"
+    },
+    {
+     "path": "Ego/Cybertruck/Materials/Black_Paint.tres",
+     "size": 321,
+     "sha256": "55a579d9917ae07765ad44d363f3a4058d579a71d01510ded0b5a930fe1476d1"
+    },
+    {
+     "path": "Ego/Cybertruck/Materials/Black_Plastic_Exterior.tres",
+     "size": 321,
+     "sha256": "c92d368e2f7cdd67f63260bb1b4e6d77cae3521a1eee1d19f4252f44afbeb764"
+    },
+    {
+     "path": "Ego/Cybertruck/Materials/Black_TPO.tres",
+     "size": 321,
+     "sha256": "0ff1482f8abc6afb3fd2f00d61454b4c97bba6e99c2157b60c3eb396969a6648"
+    },
+    {
+     "path": "Ego/Cybertruck/Materials/Brakes.tres",
+     "size": 651,
+     "sha256": "2b2fa3b16897bbdbde27f87bde2533ec1d4a15efeb8163c1288444808b5d0018"
+    },
+    {
+     "path": "Ego/Cybertruck/Materials/Chargeport_Color.tres",
+     "size": 305,
+     "sha256": "3ef58a69d0cfeceffc013db61f14127a5fc9e834e26e419302c9cb0cc35d4f84"
+    },
+    {
+     "path": "Ego/Cybertruck/Materials/Cybertruck_Logo.tres",
+     "size": 336,
+     "sha256": "f548a073c3cbed4e59ace5a743e22cc67cf68041c5fe73a1f49f9b7e14c0eae7"
+    },
+    {
+     "path": "Ego/Cybertruck/Materials/Cybertruck_lamps__emissive_.tres",
+     "size": 363,
+     "sha256": "adb888fe449113c8473b6c6eb3d0dba8f7d06981dd91916f994e53adc58aa03a"
+    },
+    {
+     "path": "Ego/Cybertruck/Materials/Decor_White.tres",
+     "size": 321,
+     "sha256": "766d747849fa967fe77fe920888245591600634a1385bbd14aa7d35490e9152d"
+    },
+    {
+     "path": "Ego/Cybertruck/Materials/GlassSkybox.tres",
+     "size": 219,
+     "sha256": "99cec192193ef022494554090923bb4f05264a141210519fda3571a93e897d2b"
+    },
+    {
+     "path": "Ego/Cybertruck/Materials/GlassTintedFadeSkybox.tres",
+     "size": 219,
+     "sha256": "24ab0941f1cace6b4d767746a9b6a836b6509e91ddd97cbb271e991912961d14"
+    },
+    {
+     "path": "Ego/Cybertruck/Materials/Glass_Black_Rough.tres",
+     "size": 342,
+     "sha256": "7332515bfb0419187822c4d6ccc19e102c696889678d887890727aad68d30d8b"
+    },
+    {
+     "path": "Ego/Cybertruck/Materials/Glass_Black_Rough_Fade.tres",
+     "size": 321,
+     "sha256": "8168bf877db67065fc65535c74991e5549a9291b5b2219a20d65d96b2b84f6a4"
+    },
+    {
+     "path": "Ego/Cybertruck/Materials/Glass_Interior.tres",
+     "size": 373,
+     "sha256": "a73a8d39ef16920a009032bcde342eae29f51fdc3f64c404238840b927f59c02"
+    },
+    {
+     "path": "Ego/Cybertruck/Materials/Glass_Interior_Fade.tres",
+     "size": 373,
+     "sha256": "a73a8d39ef16920a009032bcde342eae29f51fdc3f64c404238840b927f59c02"
+    },
+    {
+     "path": "Ego/Cybertruck/Materials/Glass_Interior_Tinted.tres",
+     "size": 373,
+     "sha256": "8c7a92bf7d34755380bf93901597e36681bfed63e82eb5ef9d25d3bcdfe7ef90"
+    },
+    {
+     "path": "Ego/Cybertruck/Materials/Glass_Interior_Tinted_Fade.tres",
+     "size": 373,
+     "sha256": "0f6a1dacd97fa73b6b9dd035995489d2f21bbcf8fd0f768bc4f329f90b1b990c"
+    },
+    {
+     "path": "Ego/Cybertruck/Materials/Glass_Lights.tres",
+     "size": 219,
+     "sha256": "4ca2f51f0a9e6ac6b54d9895ec162f1265b8ae24064049472a9d399f6733ce5f"
+    },
+    {
+     "path": "Ego/Cybertruck/Materials/Glass_Red.tres",
+     "size": 321,
+     "sha256": "726db31afed509a9a3970389a4ffc9293ef2be38eeead7eed3c0d3e40fe61ad8"
+    },
+    {
+     "path": "Ego/Cybertruck/Materials/Glass_Rough.tres",
+     "size": 219,
+     "sha256": "aeb3b45e6d189f5e64a010ab721790a5460db9404887128a997cbad5836a6603"
+    },
+    {
+     "path": "Ego/Cybertruck/Materials/Glass_Rough_Fade.tres",
+     "size": 219,
+     "sha256": "aeb3b45e6d189f5e64a010ab721790a5460db9404887128a997cbad5836a6603"
+    },
+    {
+     "path": "Ego/Cybertruck/Materials/Glass_Skybox_Fade.tres",
+     "size": 219,
+     "sha256": "99cec192193ef022494554090923bb4f05264a141210519fda3571a93e897d2b"
+    },
+    {
+     "path": "Ego/Cybertruck/Materials/Glass_Tinted_Rough.tres",
+     "size": 219,
+     "sha256": "5a89017e5b51edadcbe23cffd88e24b7fe813f9807f912433c63b8c3b135dcd1"
+    },
+    {
+     "path": "Ego/Cybertruck/Materials/Glass_Tinted_Skybox_Fade.tres",
+     "size": 219,
+     "sha256": "1c0ddf3021df1eaaaf02676876d16d89d6179eb118fc3d63dba3361596127ec7"
+    },
+    {
+     "path": "Ego/Cybertruck/Materials/Hidden.tres",
+     "size": 118,
+     "sha256": "b0bc12316f89a5e37933669fa31f68867888d6c222a20747884b029d33ed85f2"
+    },
+    {
+     "path": "Ego/Cybertruck/Materials/LED.tres",
+     "size": 413,
+     "sha256": "e1271d36004f401ef80b4468c78e59466b9285a8459665983d0be222329fbd94"
+    },
+    {
+     "path": "Ego/Cybertruck/Materials/Lamp_Amber.tres",
+     "size": 219,
+     "sha256": "db7f7a04db7517c08f7450c1282ff8f6a2b597aa646e65e0ce2414a53dd11e18"
+    },
+    {
+     "path": "Ego/Cybertruck/Materials/Lamp_Red.tres",
+     "size": 219,
+     "sha256": "b501bac454727fced0e7e107ecf19cc1a66d31f4755a1aebb7821f75a3eec507"
+    },
+    {
+     "path": "Ego/Cybertruck/Materials/Lamp_Reverse.tres",
+     "size": 218,
+     "sha256": "838d7e6e1819d81ed6f42b717aeaeee4ab4a801702e0c2271b53d7b8ee57c2c1"
+    },
+    {
+     "path": "Ego/Cybertruck/Materials/Lamp_White.tres",
+     "size": 213,
+     "sha256": "0a7d272537406bad8e286496c78b0fb09b0a7606c48142c5d717b55df43225dc"
+    },
+    {
+     "path": "Ego/Cybertruck/Materials/Lights1.tres",
+     "size": 651,
+     "sha256": "b45b2ef4c8f93fac3675b9f133d068b9f8bc1725f6f3a4004434854b2ee2fd93"
+    },
+    {
+     "path": "Ego/Cybertruck/Materials/MIC_Black_Frunk.tres",
+     "size": 321,
+     "sha256": "00d39537f2d4a408cba55d8de0f42b22e0b5a42d6de11b59f936b2aedbcb104f"
+    },
+    {
+     "path": "Ego/Cybertruck/Materials/MIrror.tres",
+     "size": 167,
+     "sha256": "b0ae967b52e340c6ca169102e88c52162c6158fbafb6656439be35136207a249"
+    },
+    {
+     "path": "Ego/Cybertruck/Materials/Metal_Dark_Exterior.tres",
+     "size": 321,
+     "sha256": "ad920eeb8a4054e618b17599183f5dbf67858c6c39afdff0d2aff51a1574db33"
+    },
+    {
+     "path": "Ego/Cybertruck/Materials/Metal_Exterior.tres",
+     "size": 321,
+     "sha256": "b1da634e379f1f55f8d1f73c3a6fcc9a14078387e7e6dd816142c2e6c562dc63"
+    },
+    {
+     "path": "Ego/Cybertruck/Materials/Metal_Mesh.tres",
+     "size": 321,
+     "sha256": "e5c248c69377836fbedd41581fbd593519c24a7ba2fa289510610b5b723b65dd"
+    },
+    {
+     "path": "Ego/Cybertruck/Materials/Paint_Rough.tres",
+     "size": 321,
+     "sha256": "33977a8527500c8a4a2d262eb9885946b8db4b7f4ed0754c2e0059f1cf7e6d3e"
+    },
+    {
+     "path": "Ego/Cybertruck/Materials/Plastic_Black_Exterior_Fade.tres",
+     "size": 321,
+     "sha256": "5f8bc0c2227761c37cb2a6c62a2afa0088405099ca54e17bcf9de1a4ce88c767"
+    },
+    {
+     "path": "Ego/Cybertruck/Materials/Plastic_Black_Exterior_Rough.tres",
+     "size": 342,
+     "sha256": "6a33ed2f96af372ee53454da6199a387e7ec71b3081651b32e6c81602255c8f3"
+    },
+    {
+     "path": "Ego/Cybertruck/Materials/Plastic_Chargeport.tres",
+     "size": 321,
+     "sha256": "b19aff28062209f7937e095637fff5288d27167f14e4c89bd000648bbe7f6d25"
+    },
+    {
+     "path": "Ego/Cybertruck/Materials/Plates.tres",
+     "size": 651,
+     "sha256": "c43ac52916d7109f38713c46893dc16c6a9be2801c0420998968c654d847885d"
+    },
+    {
+     "path": "Ego/Cybertruck/Materials/Premium_Tire.tres",
+     "size": 346,
+     "sha256": "a49e05f6279cb7ff6341f65e45141377545d5c6bc6c0c619a8f8cbf4e71fceb4"
+    },
+    {
+     "path": "Ego/Cybertruck/Materials/Premium_Wheel.tres",
+     "size": 496,
+     "sha256": "773f8bbd2e1cd6bbe20544d4b849b4ff80041eca395b7f7209337663a34b7454"
+    },
+    {
+     "path": "Ego/Cybertruck/Materials/Rubber_Exterior.tres",
+     "size": 321,
+     "sha256": "183b11193281a4bbd8095157caa522b9543f30fe8cfe8b36dee541926c8e91d8"
+    },
+    {
+     "path": "Ego/Cybertruck/Materials/Rubber_Exterior_Fade.tres",
+     "size": 321,
+     "sha256": "1766f76e7f389d41dcfc2920ce7c4574f7b68e2c6b24dd870e6ac94e8e008b8b"
+    },
+    {
+     "path": "Ego/Cybertruck/Materials/Shadow.tres",
+     "size": 282,
+     "sha256": "a20abfc15a4ef2cf70e2b2e1a63fb24858a271e11bfba221169668992f625f87"
+    },
+    {
+     "path": "Ego/Cybertruck/Materials/Stainless_Steel.tres",
+     "size": 374,
+     "sha256": "759c2c9acca8b106e50b3ac6546811e5ebde95377677e3dde620dfdfe2e18ccb"
+    },
+    {
+     "path": "Ego/Cybertruck/Materials/Stainless_Steel_2.tres",
+     "size": 374,
+     "sha256": "16f180c0e207996967974e0d7fd9e928f0e250807299d66e58bfd9f30b0d15ef"
+    },
+    {
+     "path": "Ego/Cybertruck/Materials/Stainless_Steel_Exterior.tres",
+     "size": 374,
+     "sha256": "082dfeb57f0d2ec6c20839353e416b46dc42eb1eb5f40c69f47f7cb9363211e6"
+    },
+    {
+     "path": "Ego/Cybertruck/Materials/Stainless_Steel_Rough.tres",
+     "size": 374,
+     "sha256": "082dfeb57f0d2ec6c20839353e416b46dc42eb1eb5f40c69f47f7cb9363211e6"
+    },
+    {
+     "path": "Ego/Cybertruck/Materials/Zero_Black.tres",
+     "size": 167,
+     "sha256": "d7d5d31de2f53843033b62754f33139f58927fcbeeeaefe0d4910e242a863907"
+    },
+    {
+     "path": "Ego/Cybertruck/Materials/decals.tres",
+     "size": 336,
+     "sha256": "3df757e1580c450f1aee552af73363bccab58880898b5696d4b48c332a4a4303"
+    },
+    {
+     "path": "Ego/Cybertruck/Meshes/Body.tres",
+     "size": 5049990,
+     "sha256": "2f42c4e93bba99d1a18664c23cc0f92f5bf16b24583f1a74e75050ae1663ca6f"
+    },
+    {
+     "path": "Ego/Cybertruck/Meshes/Brake_All.tres",
+     "size": 5457,
+     "sha256": "1aae6a73b8633a2e9babf2023e71b33cd18f9f0112c588a76b89b8a009a4b46d"
+    },
+    {
+     "path": "Ego/Cybertruck/Meshes/Brake_Center.tres",
+     "size": 5399,
+     "sha256": "21fa394c737c775a8e675da8efe5cfcbc4f8df8a1657474b7ba42d361f4aac46"
+    },
+    {
+     "path": "Ego/Cybertruck/Meshes/Brake_L.tres",
+     "size": 3045,
+     "sha256": "5e7958718f9a1a9c01d282e456aef5cdd7043fb5df03aca180851bad51b9557a"
+    },
+    {
+     "path": "Ego/Cybertruck/Meshes/Brake_R.tres",
+     "size": 2861,
+     "sha256": "11a0b6cdf8cfd3921c82e62ceaca4e5d17c33fbac4d62aee8429ab4633140cca"
+    },
+    {
+     "path": "Ego/Cybertruck/Meshes/Brakes.tres",
+     "size": 72528,
+     "sha256": "a9d53e60a3aca12f7981464369dcd7e12eb1f2eeaf1bdaf74bd4ffe4f32d5262"
+    },
+    {
+     "path": "Ego/Cybertruck/Meshes/ChargeCap.tres",
+     "size": 15827,
+     "sha256": "753a6ef8b9ca8b470391f27ecbe1bbf3ae26ed1a4674d0419b7b0f8189c484e8"
+    },
+    {
+     "path": "Ego/Cybertruck/Meshes/ChargeportLight.tres",
+     "size": 15883,
+     "sha256": "7f694e949bff99a175e2ff24cf33ed8f2f442d63fa760e2c30f15f17a6c479e2"
+    },
+    {
+     "path": "Ego/Cybertruck/Meshes/DRL.tres",
+     "size": 22074,
+     "sha256": "22788e978bb0be3a6a696217bcdd3c7d032e4b352f033f0bf6e2a4b3428fdda1"
+    },
+    {
+     "path": "Ego/Cybertruck/Meshes/Door_LF.tres",
+     "size": 342031,
+     "sha256": "61c450a7d4af6360d3d6cea8a4ae66b76416cccf030cfda7b454e1d4772cadef"
+    },
+    {
+     "path": "Ego/Cybertruck/Meshes/Door_LR.tres",
+     "size": 320362,
+     "sha256": "3c2d1fc152c3200f60c066a1ed5847dd80bc4369d4a5290bed60da95d2e642c2"
+    },
+    {
+     "path": "Ego/Cybertruck/Meshes/Door_RF.tres",
+     "size": 332580,
+     "sha256": "c85aba9b2f1cb1f732c0299902c16d2cfe2dba64a7cfe9cc8c5dcf04e63cfede"
+    },
+    {
+     "path": "Ego/Cybertruck/Meshes/Door_RR.tres",
+     "size": 322027,
+     "sha256": "bcc822ca6c3013d5f0b0bf408d6602d70e97f00d8e132982a234575c6b4489ed"
+    },
+    {
+     "path": "Ego/Cybertruck/Meshes/Empty.tres",
+     "size": 767,
+     "sha256": "3a234e0052ba3c29abe4a3825fbf4c335ae2640e5109942e26ec55c61ce9da48"
+    },
+    {
+     "path": "Ego/Cybertruck/Meshes/Floor.tres",
+     "size": 962,
+     "sha256": "4fd5c7b276f794616aa45574ddbab75fe7ab27a9f5b0581b2055dc8aa0f9a0be"
+    },
+    {
+     "path": "Ego/Cybertruck/Meshes/FogRear_L.tres",
+     "size": 5944,
+     "sha256": "757883cc65a7fa5ed42a08120ca694f009c6e23a7a132ad2a390839b5b91876d"
+    },
+    {
+     "path": "Ego/Cybertruck/Meshes/FogRear_R.tres",
+     "size": 6015,
+     "sha256": "94d24209e07a282907e814e426629e0808fcd73e08dcf2eb9caa275ac7e08316"
+    },
+    {
+     "path": "Ego/Cybertruck/Meshes/Headlights.tres",
+     "size": 26700,
+     "sha256": "46aa91fbd27de73e78af6fdedd65effc5f62c107c3301070fc83676689945d14"
+    },
+    {
+     "path": "Ego/Cybertruck/Meshes/HeadlightsRear.tres",
+     "size": 3050,
+     "sha256": "9658125a93af349184c3292b0cde14bd21f0466422852ce6d4ce4427a2d52903"
+    },
+    {
+     "path": "Ego/Cybertruck/Meshes/Hood.tres",
+     "size": 343807,
+     "sha256": "83d86c0afcfa539924408574733b7d60ae808ec70a06d38e26ba266963f4e530"
+    },
+    {
+     "path": "Ego/Cybertruck/Meshes/LightsTrunk.tres",
+     "size": 5274,
+     "sha256": "a949431b9fe7f99ce41494487c252054f637bce62aaa6180b611619333c91d38"
+    },
+    {
+     "path": "Ego/Cybertruck/Meshes/Mirror_L.tres",
+     "size": 44752,
+     "sha256": "febbf45e1b90d7675fdbec28cd2a6aa73e4c31f6afcbaf88d14317d36da3be21"
+    },
+    {
+     "path": "Ego/Cybertruck/Meshes/Mirror_R.tres",
+     "size": 45665,
+     "sha256": "3411b62b734122aab6d10546a881ea401249df3fec0c600155ab6cc2046a9cd6"
+    },
+    {
+     "path": "Ego/Cybertruck/Meshes/ParkLights.tres",
+     "size": 8365,
+     "sha256": "fca8695f5bb6242062859255658cdf80582b62ac2e26a6237ce7377173ac8825"
+    },
+    {
+     "path": "Ego/Cybertruck/Meshes/Reverse_L.tres",
+     "size": 3886,
+     "sha256": "3ae9ac09fcca099d9b7117704ff06bc6b8ad3bf7ee7529000ae80cc5b8273f49"
+    },
+    {
+     "path": "Ego/Cybertruck/Meshes/Reverse_R.tres",
+     "size": 3847,
+     "sha256": "72f720b2e1576b0a24cc5c99d8e97bd535fa58518eb941c1b4ff6c1c104bd981"
+    },
+    {
+     "path": "Ego/Cybertruck/Meshes/TailBar_L.tres",
+     "size": 2838,
+     "sha256": "de04e6f266d60c19edacd1ed723b74aaf274612cb0885e056e29488ff572418e"
+    },
+    {
+     "path": "Ego/Cybertruck/Meshes/TailBar_R.tres",
+     "size": 2833,
+     "sha256": "1c4283e436f487a36ca75358dd05cb5ecda12c85772ef374758d722e2b883953"
+    },
+    {
+     "path": "Ego/Cybertruck/Meshes/Trunk.tres",
+     "size": 375484,
+     "sha256": "7503e1d1223bfca153467bfd36d01ca0a0f0a6cc17d97de67c4f9bda2dbfae6b"
+    },
+    {
+     "path": "Ego/Cybertruck/Meshes/Turn_FL.tres",
+     "size": 14060,
+     "sha256": "e84b72b090a32d6692c8a971e66172786a9cc3e3ce0824f263d6908c7c20b5bc"
+    },
+    {
+     "path": "Ego/Cybertruck/Meshes/Turn_FR.tres",
+     "size": 13963,
+     "sha256": "7d20638cea313d122a44221f80c5f2f71b1e498464cce39cb42bccb13fd1bd57"
+    },
+    {
+     "path": "Ego/Cybertruck/Meshes/Wheel.tres",
+     "size": 2050874,
+     "sha256": "d53598e4686cc42cc87911303013ffa89f6742949b769ccd49adddd1795f9b4a"
+    },
+    {
+     "path": "Ego/Cybertruck/Meshes/Window_LF.tres",
+     "size": 24930,
+     "sha256": "cc916aa2c320d7aa2f94ca8da416b93b1aef1749dfdd2e181a7c6f33b28c2d17"
+    },
+    {
+     "path": "Ego/Cybertruck/Meshes/Window_LR.tres",
+     "size": 22859,
+     "sha256": "4e216b03ea37a5f23faac941eb55cc589395b3f6bfa7ac15f411a2e5952d8314"
+    },
+    {
+     "path": "Ego/Cybertruck/Meshes/Window_RF.tres",
+     "size": 24813,
+     "sha256": "c9664e59628c0c5eee6e61a3db02f89b6f5a3adacfebad9e3d88c38baed4c2ee"
+    },
+    {
+     "path": "Ego/Cybertruck/Meshes/Window_RR.tres",
+     "size": 22676,
+     "sha256": "435becfc56ab27388010eb332dfd0ca067244422d5addd65a7b7286c2a7ba029"
+    },
+    {
+     "path": "Ego/Cybertruck/Textures/shadow.png",
+     "size": 12019,
+     "sha256": "27d24c0642ef31afe7996ddde8e4beca8ed0d13565f58f823f46bc68a8dc1663"
+    },
+    {
+     "path": "Ego/Cybertruck/Textures/shadow.png.import",
+     "size": 707,
+     "sha256": "fb61e70a5ee9b28826e6f99899e007e21999af6d75e9f3ad4cdc86161285034c"
+    },
+    {
+     "path": "Ego/Cybertruck/Textures/tex00.png",
+     "size": 349018,
+     "sha256": "18d010ad4c0a73adb4af377d54bb70dde356a52c816a9dc859e9584c140b606c"
+    },
+    {
+     "path": "Ego/Cybertruck/Textures/tex00.png.import",
+     "size": 704,
+     "sha256": "77e9e3f463904dc6c7129e5994d0bd2dc3ed3ab74fcae282c0d0813bc5d733f2"
+    },
+    {
+     "path": "Ego/Cybertruck/Textures/tex01.png",
+     "size": 147779,
+     "sha256": "909a6562ad1423d2b92351b18d56d9b726dd266cad4acdc4b5a778b031ea72c5"
+    },
+    {
+     "path": "Ego/Cybertruck/Textures/tex01.png.import",
+     "size": 704,
+     "sha256": "47146a0c609cb3fd826d1820c6c53c06a0344e8f629ecd9db0d7190ef6824fbc"
+    },
+    {
+     "path": "Ego/Cybertruck/Textures/tex02.png",
+     "size": 201,
+     "sha256": "f8cd75a7f6193cf9b71d98ba3aab0840058a8bdbc93b5b752fd59b97c0400a56"
+    },
+    {
+     "path": "Ego/Cybertruck/Textures/tex02.png.import",
+     "size": 704,
+     "sha256": "3209d538838727143720f2dc70af245ed54dbc51c30c00e22e20f4c4886b918f"
+    },
+    {
+     "path": "Ego/Cybertruck/Textures/tex03.png",
+     "size": 17596,
+     "sha256": "a9cad271afe4e66b8bc95f60761300699be6c7d4e268486b09d27af4966c8ee1"
+    },
+    {
+     "path": "Ego/Cybertruck/Textures/tex03.png.import",
+     "size": 704,
+     "sha256": "970956e28f7c698c5144e8532c707fef9b92f6db368fe19f87a76289702c6644"
+    },
+    {
+     "path": "Ego/Cybertruck/Textures/tex04.png",
+     "size": 33251,
+     "sha256": "4091e0825c9666f6f95547e8d866d5b1544510cd799615e1c5ac6cc144335654"
+    },
+    {
+     "path": "Ego/Cybertruck/Textures/tex04.png.import",
+     "size": 704,
+     "sha256": "bdf58d8f575b1b84efd15dfff3fed253f653ea68d709b3591fd4399eb507b933"
+    },
+    {
+     "path": "Ego/Cybertruck/Textures/tex05.png",
+     "size": 46876,
+     "sha256": "aeeb4e7b8bf47768cbf95920ab33b6d740b04e410c481742616d177322d2923c"
+    },
+    {
+     "path": "Ego/Cybertruck/Textures/tex05.png.import",
+     "size": 704,
+     "sha256": "93f1cfee600703bc7d279592e7254e6bf4baffef9ff845d39a9a3895d8bf5db4"
+    },
+    {
+     "path": "Ego/Cybertruck/Textures/tex06.png",
+     "size": 7496,
+     "sha256": "4fe84ad83f4d813d733665c6a56c0194132a526571a0fc156617d2d62014acdc"
+    },
+    {
+     "path": "Ego/Cybertruck/Textures/tex06.png.import",
+     "size": 704,
+     "sha256": "926c2db72f22d9180c3818cd889023411b4a2f75ba7b10ae7bdfef604867eab6"
+    },
+    {
+     "path": "Ego/Cybertruck/Textures/tex07.png",
+     "size": 301604,
+     "sha256": "471bb786bf6db5f6d1d4f72f657f018f0785a5f3d4396f741d67482ca6b3cd1d"
+    },
+    {
+     "path": "Ego/Cybertruck/Textures/tex07.png.import",
+     "size": 704,
+     "sha256": "6c755c025f34bc84eb2550b6a799c704b6c0466443d0e9293c7e688b0ebafdb2"
+    },
+    {
+     "path": "Ego/Cybertruck/Textures/tex08.png",
+     "size": 123150,
+     "sha256": "d1ebfc75d26ad33a0883636701d6e403086670cd964721377afe083edc4ca734"
+    },
+    {
+     "path": "Ego/Cybertruck/Textures/tex08.png.import",
+     "size": 704,
+     "sha256": "f02680991f12a0c9e2a89667a500e07325522c51fe16ef02a55b93c54a5b5f54"
+    },
+    {
+     "path": "Ego/Cybertruck/Textures/tex09.png",
+     "size": 2224,
+     "sha256": "6d3e58fded041c8acc90c083a869872576cd735d4450f4bc08b5fde5a8e2332f"
+    },
+    {
+     "path": "Ego/Cybertruck/Textures/tex09.png.import",
+     "size": 704,
+     "sha256": "b4d1b3aa00576a82f69c0dbd29433c140d08571a28d80c8ceeee58f9bc13dc74"
+    },
+    {
+     "path": "Ego/Cybertruck/Textures/tex10.png",
+     "size": 3266,
+     "sha256": "e79ed84db20625fe405369fe70888c76fda7788300a5bf30a17a115c4cb86159"
+    },
+    {
+     "path": "Ego/Cybertruck/Textures/tex10.png.import",
+     "size": 704,
+     "sha256": "a18f6fa10f224f6b10eae2784ccc6582dd91d0913bf4f863ab7d9cecbe2e96f1"
+    },
+    {
+     "path": "Ego/Cybertruck/Textures/tex11.png",
+     "size": 2798,
+     "sha256": "8a8289363665c1d36256394c61ff5195db1ec75a07ef593e938b720c30169236"
+    },
+    {
+     "path": "Ego/Cybertruck/Textures/tex11.png.import",
+     "size": 704,
+     "sha256": "627f4d33fb3ca7d5461109090c02f1afbaccc6abb5e53722e7fb1aaafc930600"
+    },
+    {
+     "path": "Ego/Cybertruck/Textures/tex12.png",
+     "size": 7945,
+     "sha256": "a19a0ef34b829871d36839b8713a24e67c6630deca0274e56c516bdec918f155"
+    },
+    {
+     "path": "Ego/Cybertruck/Textures/tex12.png.import",
+     "size": 704,
+     "sha256": "a0a5d45b00b024e30d4cea793d06f72bd1fbd2a236cec0e45b2950fa1c21b9aa"
+    },
+    {
+     "path": "Ego/Cybertruck/Textures/tex13.png",
+     "size": 18856,
+     "sha256": "f58c77dab71e9a7a4ee79d2f753bd126cbc0f520a84803b40e82b3eb577869b1"
+    },
+    {
+     "path": "Ego/Cybertruck/Textures/tex13.png.import",
+     "size": 704,
+     "sha256": "67b76592e6c1ecef650dc0efac7a020992f9f39200d593b59a8a5238a31ea87a"
+    },
+    {
+     "path": "Ego/Cybertruck/Textures/tex14.png",
+     "size": 71231,
+     "sha256": "2aee1d1daf9a1d5fbf925a277bb08e0b6fc588570afb137454f6609b6da1c6cc"
+    },
+    {
+     "path": "Ego/Cybertruck/Textures/tex14.png.import",
+     "size": 704,
+     "sha256": "21953bfb63b48bc994fa2373049b6b6ca7c1d0de4cf4dc5b7ba740ec1c064347"
+    },
+    {
+     "path": "Ego/Cybertruck/Textures/tex15.png",
+     "size": 77201,
+     "sha256": "51e63ddc95bd78023f3503ea9523279691ac1fa7c4f9348346935acfd3db4367"
+    },
+    {
+     "path": "Ego/Cybertruck/Textures/tex15.png.import",
+     "size": 704,
+     "sha256": "f61784d0b174f4ee2313caf3b1128034342d331fe25c1ee48c14502fe98b240b"
+    },
+    {
+     "path": "Ego/Cybertruck/Textures/tex16.png",
+     "size": 136313,
+     "sha256": "702bd0562d8f54e0a62371cbd9b26da8f73dfa82270b02a2721ef501ebe079b4"
+    },
+    {
+     "path": "Ego/Cybertruck/Textures/tex16.png.import",
+     "size": 704,
+     "sha256": "b78b7232fc98863493a3402eb76e56c56bbcfd1871d054c581e3ac7d37a36cd2"
+    },
+    {
+     "path": "Ego/Cybertruck/Textures/tex17.png",
+     "size": 155526,
+     "sha256": "7a1616a0f713e876dedd88545039c792843e860890fac0d39cdcfbc879203689"
+    },
+    {
+     "path": "Ego/Cybertruck/Textures/tex17.png.import",
+     "size": 704,
+     "sha256": "d472519bf8413f9c54731c23d38804b45df3d09cb4b5db036f04a832e749a4b1"
+    },
+    {
+     "path": "Ego/Cybertruck/Textures/tex18.png",
+     "size": 116940,
+     "sha256": "140e167def5b0480373fc53e87b7211316eff98e3406647120368679760e6125"
+    },
+    {
+     "path": "Ego/Cybertruck/Textures/tex18.png.import",
+     "size": 704,
+     "sha256": "41ccf26614f4dba6ada419f28c7152f66e1d0844e5182f1aed0e9a3ee494888a"
+    },
+    {
+     "path": "Ego/Cybertruck/Textures/tex19.png",
+     "size": 99874,
+     "sha256": "40622d59729f5a95631c7d1da1feb19ed147743c9aadfb2723356b51a3c96f3b"
+    },
+    {
+     "path": "Ego/Cybertruck/Textures/tex19.png.import",
+     "size": 704,
+     "sha256": "e77924a26267096d5c2365c1bdd849dafe9f64fbf26854230a6d39664419f6b0"
+    },
+    {
+     "path": "Ego/Cybertruck/Textures/wheel_albedo.png",
+     "size": 25927,
+     "sha256": "41491f342ccc306c828adfd1a3b0cf74f9a66522aaed43952ca99fbf181744b7"
+    },
+    {
+     "path": "Ego/Cybertruck/Textures/wheel_albedo.png.import",
+     "size": 725,
+     "sha256": "31dd12c06901d3bf99766acb86814a695b8fbcdf9010daad313a103ce31aef79"
+    },
+    {
+     "path": "Ego/Wheels/Wheel_Pinwheel.tscn",
+     "size": 512,
+     "sha256": "0446d3af4c64c0b800f3c20fd9f8f2ca7bd826f0820fcedd92d2471e43bdd538"
+    }
+   ],
+   "needs": [
+    "Ego/3/Chargeport.material",
+    "Ego/3/Headlights_Projection.material",
+    "Ego/3/Objects/Headlights_Projections.obj",
+    "Ego/3/Objects/Stoplights_Projections.obj",
+    "Ego/3/Stoplights_Projection.material",
+    "misc_geom/Plate_Viewport.tscn",
+    "mobile/materials/airflow.material",
+    "mobile/materials/defrost_front.material",
+    "mobile/materials/defrost_rear_3.material",
+    "mobile/scripts/Airflow.gd",
+    "mobile/scripts/DefrostFront.gd",
+    "mobile/scripts/DefrostRear.gd",
+    "mobile/scripts/Marker.gd",
+    "mobile/scripts/Vehicles/Model_3.gd",
+    "scripts/ChargePortLED.gd"
+   ],
+   "preview": {
+    "spin": [
+     {
+      "path": "models/cybertruck/preview/spin_00.jpg",
+      "size": 80631,
+      "sha256": "5d9c8e51b49790ca47c3f232f2ef81676c66287e2504f95fbb1ba039520214e4"
+     },
+     {
+      "path": "models/cybertruck/preview/spin_01.jpg",
+      "size": 80631,
+      "sha256": "5d9c8e51b49790ca47c3f232f2ef81676c66287e2504f95fbb1ba039520214e4"
+     },
+     {
+      "path": "models/cybertruck/preview/spin_02.jpg",
+      "size": 80631,
+      "sha256": "5d9c8e51b49790ca47c3f232f2ef81676c66287e2504f95fbb1ba039520214e4"
+     },
+     {
+      "path": "models/cybertruck/preview/spin_03.jpg",
+      "size": 80631,
+      "sha256": "5d9c8e51b49790ca47c3f232f2ef81676c66287e2504f95fbb1ba039520214e4"
+     },
+     {
+      "path": "models/cybertruck/preview/spin_04.jpg",
+      "size": 80631,
+      "sha256": "5d9c8e51b49790ca47c3f232f2ef81676c66287e2504f95fbb1ba039520214e4"
+     },
+     {
+      "path": "models/cybertruck/preview/spin_05.jpg",
+      "size": 80631,
+      "sha256": "5d9c8e51b49790ca47c3f232f2ef81676c66287e2504f95fbb1ba039520214e4"
+     },
+     {
+      "path": "models/cybertruck/preview/spin_06.jpg",
+      "size": 80631,
+      "sha256": "5d9c8e51b49790ca47c3f232f2ef81676c66287e2504f95fbb1ba039520214e4"
+     },
+     {
+      "path": "models/cybertruck/preview/spin_07.jpg",
+      "size": 80631,
+      "sha256": "5d9c8e51b49790ca47c3f232f2ef81676c66287e2504f95fbb1ba039520214e4"
+     },
+     {
+      "path": "models/cybertruck/preview/spin_08.jpg",
+      "size": 80631,
+      "sha256": "5d9c8e51b49790ca47c3f232f2ef81676c66287e2504f95fbb1ba039520214e4"
+     },
+     {
+      "path": "models/cybertruck/preview/spin_09.jpg",
+      "size": 80631,
+      "sha256": "5d9c8e51b49790ca47c3f232f2ef81676c66287e2504f95fbb1ba039520214e4"
+     },
+     {
+      "path": "models/cybertruck/preview/spin_10.jpg",
+      "size": 80631,
+      "sha256": "5d9c8e51b49790ca47c3f232f2ef81676c66287e2504f95fbb1ba039520214e4"
+     },
+     {
+      "path": "models/cybertruck/preview/spin_11.jpg",
+      "size": 80631,
+      "sha256": "5d9c8e51b49790ca47c3f232f2ef81676c66287e2504f95fbb1ba039520214e4"
+     },
+     {
+      "path": "models/cybertruck/preview/spin_12.jpg",
+      "size": 80631,
+      "sha256": "5d9c8e51b49790ca47c3f232f2ef81676c66287e2504f95fbb1ba039520214e4"
+     },
+     {
+      "path": "models/cybertruck/preview/spin_13.jpg",
+      "size": 80631,
+      "sha256": "5d9c8e51b49790ca47c3f232f2ef81676c66287e2504f95fbb1ba039520214e4"
+     },
+     {
+      "path": "models/cybertruck/preview/spin_14.jpg",
+      "size": 80631,
+      "sha256": "5d9c8e51b49790ca47c3f232f2ef81676c66287e2504f95fbb1ba039520214e4"
+     },
+     {
+      "path": "models/cybertruck/preview/spin_15.jpg",
+      "size": 80631,
+      "sha256": "5d9c8e51b49790ca47c3f232f2ef81676c66287e2504f95fbb1ba039520214e4"
+     },
+     {
+      "path": "models/cybertruck/preview/spin_16.jpg",
+      "size": 80631,
+      "sha256": "5d9c8e51b49790ca47c3f232f2ef81676c66287e2504f95fbb1ba039520214e4"
+     },
+     {
+      "path": "models/cybertruck/preview/spin_17.jpg",
+      "size": 80631,
+      "sha256": "5d9c8e51b49790ca47c3f232f2ef81676c66287e2504f95fbb1ba039520214e4"
+     },
+     {
+      "path": "models/cybertruck/preview/spin_18.jpg",
+      "size": 80631,
+      "sha256": "5d9c8e51b49790ca47c3f232f2ef81676c66287e2504f95fbb1ba039520214e4"
+     },
+     {
+      "path": "models/cybertruck/preview/spin_19.jpg",
+      "size": 80631,
+      "sha256": "5d9c8e51b49790ca47c3f232f2ef81676c66287e2504f95fbb1ba039520214e4"
+     },
+     {
+      "path": "models/cybertruck/preview/spin_20.jpg",
+      "size": 80631,
+      "sha256": "5d9c8e51b49790ca47c3f232f2ef81676c66287e2504f95fbb1ba039520214e4"
+     },
+     {
+      "path": "models/cybertruck/preview/spin_21.jpg",
+      "size": 80631,
+      "sha256": "5d9c8e51b49790ca47c3f232f2ef81676c66287e2504f95fbb1ba039520214e4"
+     },
+     {
+      "path": "models/cybertruck/preview/spin_22.jpg",
+      "size": 80631,
+      "sha256": "5d9c8e51b49790ca47c3f232f2ef81676c66287e2504f95fbb1ba039520214e4"
+     },
+     {
+      "path": "models/cybertruck/preview/spin_23.jpg",
+      "size": 80631,
+      "sha256": "5d9c8e51b49790ca47c3f232f2ef81676c66287e2504f95fbb1ba039520214e4"
+     },
+     {
+      "path": "models/cybertruck/preview/spin_24.jpg",
+      "size": 80631,
+      "sha256": "5d9c8e51b49790ca47c3f232f2ef81676c66287e2504f95fbb1ba039520214e4"
+     },
+     {
+      "path": "models/cybertruck/preview/spin_25.jpg",
+      "size": 80631,
+      "sha256": "5d9c8e51b49790ca47c3f232f2ef81676c66287e2504f95fbb1ba039520214e4"
+     },
+     {
+      "path": "models/cybertruck/preview/spin_26.jpg",
+      "size": 80631,
+      "sha256": "5d9c8e51b49790ca47c3f232f2ef81676c66287e2504f95fbb1ba039520214e4"
+     },
+     {
+      "path": "models/cybertruck/preview/spin_27.jpg",
+      "size": 80631,
+      "sha256": "5d9c8e51b49790ca47c3f232f2ef81676c66287e2504f95fbb1ba039520214e4"
+     },
+     {
+      "path": "models/cybertruck/preview/spin_28.jpg",
+      "size": 80631,
+      "sha256": "5d9c8e51b49790ca47c3f232f2ef81676c66287e2504f95fbb1ba039520214e4"
+     },
+     {
+      "path": "models/cybertruck/preview/spin_29.jpg",
+      "size": 80631,
+      "sha256": "5d9c8e51b49790ca47c3f232f2ef81676c66287e2504f95fbb1ba039520214e4"
+     },
+     {
+      "path": "models/cybertruck/preview/spin_30.jpg",
+      "size": 80631,
+      "sha256": "5d9c8e51b49790ca47c3f232f2ef81676c66287e2504f95fbb1ba039520214e4"
+     },
+     {
+      "path": "models/cybertruck/preview/spin_31.jpg",
+      "size": 80631,
+      "sha256": "5d9c8e51b49790ca47c3f232f2ef81676c66287e2504f95fbb1ba039520214e4"
+     },
+     {
+      "path": "models/cybertruck/preview/spin_32.jpg",
+      "size": 80631,
+      "sha256": "5d9c8e51b49790ca47c3f232f2ef81676c66287e2504f95fbb1ba039520214e4"
+     },
+     {
+      "path": "models/cybertruck/preview/spin_33.jpg",
+      "size": 80631,
+      "sha256": "5d9c8e51b49790ca47c3f232f2ef81676c66287e2504f95fbb1ba039520214e4"
+     },
+     {
+      "path": "models/cybertruck/preview/spin_34.jpg",
+      "size": 80631,
+      "sha256": "5d9c8e51b49790ca47c3f232f2ef81676c66287e2504f95fbb1ba039520214e4"
+     },
+     {
+      "path": "models/cybertruck/preview/spin_35.jpg",
+      "size": 80631,
+      "sha256": "5d9c8e51b49790ca47c3f232f2ef81676c66287e2504f95fbb1ba039520214e4"
+     },
+     {
+      "path": "models/cybertruck/preview/spin_36.jpg",
+      "size": 80414,
+      "sha256": "dc20473a16b01e7f2b97bd78eb868a5c4b78a1998003d0e6c4bcb3280d35ae4b"
+     },
+     {
+      "path": "models/cybertruck/preview/spin_37.jpg",
+      "size": 80414,
+      "sha256": "dc20473a16b01e7f2b97bd78eb868a5c4b78a1998003d0e6c4bcb3280d35ae4b"
+     },
+     {
+      "path": "models/cybertruck/preview/spin_38.jpg",
+      "size": 80414,
+      "sha256": "dc20473a16b01e7f2b97bd78eb868a5c4b78a1998003d0e6c4bcb3280d35ae4b"
+     },
+     {
+      "path": "models/cybertruck/preview/spin_39.jpg",
+      "size": 80414,
+      "sha256": "dc20473a16b01e7f2b97bd78eb868a5c4b78a1998003d0e6c4bcb3280d35ae4b"
+     },
+     {
+      "path": "models/cybertruck/preview/spin_40.jpg",
+      "size": 80414,
+      "sha256": "dc20473a16b01e7f2b97bd78eb868a5c4b78a1998003d0e6c4bcb3280d35ae4b"
+     },
+     {
+      "path": "models/cybertruck/preview/spin_41.jpg",
+      "size": 80414,
+      "sha256": "dc20473a16b01e7f2b97bd78eb868a5c4b78a1998003d0e6c4bcb3280d35ae4b"
+     },
+     {
+      "path": "models/cybertruck/preview/spin_42.jpg",
+      "size": 80414,
+      "sha256": "dc20473a16b01e7f2b97bd78eb868a5c4b78a1998003d0e6c4bcb3280d35ae4b"
+     },
+     {
+      "path": "models/cybertruck/preview/spin_43.jpg",
+      "size": 80414,
+      "sha256": "dc20473a16b01e7f2b97bd78eb868a5c4b78a1998003d0e6c4bcb3280d35ae4b"
+     },
+     {
+      "path": "models/cybertruck/preview/spin_44.jpg",
+      "size": 80414,
+      "sha256": "dc20473a16b01e7f2b97bd78eb868a5c4b78a1998003d0e6c4bcb3280d35ae4b"
+     },
+     {
+      "path": "models/cybertruck/preview/spin_45.jpg",
+      "size": 80414,
+      "sha256": "dc20473a16b01e7f2b97bd78eb868a5c4b78a1998003d0e6c4bcb3280d35ae4b"
+     },
+     {
+      "path": "models/cybertruck/preview/spin_46.jpg",
+      "size": 80414,
+      "sha256": "dc20473a16b01e7f2b97bd78eb868a5c4b78a1998003d0e6c4bcb3280d35ae4b"
+     },
+     {
+      "path": "models/cybertruck/preview/spin_47.jpg",
+      "size": 80414,
+      "sha256": "dc20473a16b01e7f2b97bd78eb868a5c4b78a1998003d0e6c4bcb3280d35ae4b"
+     },
+     {
+      "path": "models/cybertruck/preview/spin_48.jpg",
+      "size": 80414,
+      "sha256": "dc20473a16b01e7f2b97bd78eb868a5c4b78a1998003d0e6c4bcb3280d35ae4b"
+     },
+     {
+      "path": "models/cybertruck/preview/spin_49.jpg",
+      "size": 80414,
+      "sha256": "dc20473a16b01e7f2b97bd78eb868a5c4b78a1998003d0e6c4bcb3280d35ae4b"
+     },
+     {
+      "path": "models/cybertruck/preview/spin_50.jpg",
+      "size": 80414,
+      "sha256": "dc20473a16b01e7f2b97bd78eb868a5c4b78a1998003d0e6c4bcb3280d35ae4b"
+     },
+     {
+      "path": "models/cybertruck/preview/spin_51.jpg",
+      "size": 80414,
+      "sha256": "dc20473a16b01e7f2b97bd78eb868a5c4b78a1998003d0e6c4bcb3280d35ae4b"
+     },
+     {
+      "path": "models/cybertruck/preview/spin_52.jpg",
+      "size": 80414,
+      "sha256": "dc20473a16b01e7f2b97bd78eb868a5c4b78a1998003d0e6c4bcb3280d35ae4b"
+     },
+     {
+      "path": "models/cybertruck/preview/spin_53.jpg",
+      "size": 80414,
+      "sha256": "dc20473a16b01e7f2b97bd78eb868a5c4b78a1998003d0e6c4bcb3280d35ae4b"
+     },
+     {
+      "path": "models/cybertruck/preview/spin_54.jpg",
+      "size": 80414,
+      "sha256": "dc20473a16b01e7f2b97bd78eb868a5c4b78a1998003d0e6c4bcb3280d35ae4b"
+     },
+     {
+      "path": "models/cybertruck/preview/spin_55.jpg",
+      "size": 80414,
+      "sha256": "dc20473a16b01e7f2b97bd78eb868a5c4b78a1998003d0e6c4bcb3280d35ae4b"
+     },
+     {
+      "path": "models/cybertruck/preview/spin_56.jpg",
+      "size": 80414,
+      "sha256": "dc20473a16b01e7f2b97bd78eb868a5c4b78a1998003d0e6c4bcb3280d35ae4b"
+     },
+     {
+      "path": "models/cybertruck/preview/spin_57.jpg",
+      "size": 80414,
+      "sha256": "dc20473a16b01e7f2b97bd78eb868a5c4b78a1998003d0e6c4bcb3280d35ae4b"
+     },
+     {
+      "path": "models/cybertruck/preview/spin_58.jpg",
+      "size": 80414,
+      "sha256": "dc20473a16b01e7f2b97bd78eb868a5c4b78a1998003d0e6c4bcb3280d35ae4b"
+     },
+     {
+      "path": "models/cybertruck/preview/spin_59.jpg",
+      "size": 80414,
+      "sha256": "dc20473a16b01e7f2b97bd78eb868a5c4b78a1998003d0e6c4bcb3280d35ae4b"
+     },
+     {
+      "path": "models/cybertruck/preview/spin_60.jpg",
+      "size": 80414,
+      "sha256": "dc20473a16b01e7f2b97bd78eb868a5c4b78a1998003d0e6c4bcb3280d35ae4b"
+     },
+     {
+      "path": "models/cybertruck/preview/spin_61.jpg",
+      "size": 80414,
+      "sha256": "dc20473a16b01e7f2b97bd78eb868a5c4b78a1998003d0e6c4bcb3280d35ae4b"
+     },
+     {
+      "path": "models/cybertruck/preview/spin_62.jpg",
+      "size": 80414,
+      "sha256": "dc20473a16b01e7f2b97bd78eb868a5c4b78a1998003d0e6c4bcb3280d35ae4b"
+     },
+     {
+      "path": "models/cybertruck/preview/spin_63.jpg",
+      "size": 80414,
+      "sha256": "dc20473a16b01e7f2b97bd78eb868a5c4b78a1998003d0e6c4bcb3280d35ae4b"
+     },
+     {
+      "path": "models/cybertruck/preview/spin_64.jpg",
+      "size": 80414,
+      "sha256": "dc20473a16b01e7f2b97bd78eb868a5c4b78a1998003d0e6c4bcb3280d35ae4b"
+     },
+     {
+      "path": "models/cybertruck/preview/spin_65.jpg",
+      "size": 80414,
+      "sha256": "dc20473a16b01e7f2b97bd78eb868a5c4b78a1998003d0e6c4bcb3280d35ae4b"
+     },
+     {
+      "path": "models/cybertruck/preview/spin_66.jpg",
+      "size": 80414,
+      "sha256": "dc20473a16b01e7f2b97bd78eb868a5c4b78a1998003d0e6c4bcb3280d35ae4b"
+     },
+     {
+      "path": "models/cybertruck/preview/spin_67.jpg",
+      "size": 80414,
+      "sha256": "dc20473a16b01e7f2b97bd78eb868a5c4b78a1998003d0e6c4bcb3280d35ae4b"
+     },
+     {
+      "path": "models/cybertruck/preview/spin_68.jpg",
+      "size": 80414,
+      "sha256": "dc20473a16b01e7f2b97bd78eb868a5c4b78a1998003d0e6c4bcb3280d35ae4b"
+     },
+     {
+      "path": "models/cybertruck/preview/spin_69.jpg",
+      "size": 80414,
+      "sha256": "dc20473a16b01e7f2b97bd78eb868a5c4b78a1998003d0e6c4bcb3280d35ae4b"
+     },
+     {
+      "path": "models/cybertruck/preview/spin_70.jpg",
+      "size": 80414,
+      "sha256": "dc20473a16b01e7f2b97bd78eb868a5c4b78a1998003d0e6c4bcb3280d35ae4b"
+     },
+     {
+      "path": "models/cybertruck/preview/spin_71.jpg",
+      "size": 80414,
+      "sha256": "dc20473a16b01e7f2b97bd78eb868a5c4b78a1998003d0e6c4bcb3280d35ae4b"
+     }
+    ],
+    "shots": [
+     {
+      "title": "关闭状态",
+      "path": "models/cybertruck/preview/shot_closed.jpg",
+      "size": 80631,
+      "sha256": "5d9c8e51b49790ca47c3f232f2ef81676c66287e2504f95fbb1ba039520214e4"
+     },
+     {
+      "title": "开门",
+      "path": "models/cybertruck/preview/shot_open.jpg",
+      "size": 85562,
+      "sha256": "e32bc81356a557d7686ce13143f27586c5cc99c578d80ba9e66c737348e8fd60"
+     },
+     {
+      "title": "车轮",
+      "path": "models/cybertruck/preview/shot_wheel.jpg",
+      "size": 75053,
+      "sha256": "5e2684726d85ca75cbb91a5328320c845b9fb5408b7763adf633781544e94486"
+     }
+    ]
+   },
+   "download_size": 9207499
+  },
+  {
+   "id": "ae86",
+   "name": "Toyota AE86 Trueno (Initial D)",
+   "version": "1.5",
+   "author": "Flamestroke (CC-BY-4.0) / Ty 转换",
+   "description": "AE86 自车模型：左右车门（后门信号联动同侧前门）、机盖、尾门、充电口动画，翻灯随大灯信号翻起发光，转向/刹车/雾灯/倒车灯随信号。约 9.0 万三角面。源模型 CC-BY-4.0 by Flamestroke。未上车验证。",
+   "changes": "修复贴图导入缓存与 Godot 3.2.2 兼容性（重新导入 7 张贴图）",
+   "requires": {
+    "cars": [
+     "MODEL_3"
+    ],
+    "base_sha256": [
+     "de19bdb307f9d75a5684745602d7da0356d2a789592e6d827d0462460f74bcce",
+     "a2581d407ed84973323ecd858d4871c890270b5e29cbd456a4a6959a6d94d6f7"
+    ]
+   },
+   "root": "models/ae86/resources",
+   "pictures": "models/ae86/preview",
+   "files": [
+    {
+     "path": ".import/aiCarPaint3.png-725192d2704ec1a85cbbb7e4a5a1c7a8.stex",
+     "size": 736629,
+     "sha256": "675eb4a8c6f50063abdab3a333d82d3e16ae740e56ab25efffe6924d2ee3484a"
+    },
+    {
+     "path": ".import/blinker.png-8a2f868783480a6a1655cbf8e638e59d.stex",
+     "size": 170821,
+     "sha256": "292c2aff294a495b443ba99f5bb96145c7d725aa893fd7900b0a976ac6bd06f8"
+    },
+    {
+     "path": ".import/main.png-a0d1d75ac498e24780f8953c53a75b36.stex",
+     "size": 81239,
+     "sha256": "d480775a4ce570795d492d0048c08ef99df4288438088737e8c78921088bfb9b"
+    },
+    {
+     "path": ".import/nameplate.png-8bc81e6ee4c23c62fa44fba827937a20.stex",
+     "size": 376468,
+     "sha256": "80b765169743378cfc96324e3fec17cc697c089381ddfe9b07aef5333efe0bbf"
+    },
+    {
+     "path": ".import/shadow.png-ade4c55360ef08db172554dc4922e50d.stex",
+     "size": 19693,
+     "sha256": "87e416a07ac20f3af823f1ab3177fb9f3132c94ec0bd40a12b0131d7aafeb715"
+    },
+    {
+     "path": ".import/taillight.png-2bfce34a1bcc96164d8e253a918776ba.stex",
+     "size": 350419,
+     "sha256": "3480580d73122b26fdcb9c6c3357012af395a73fe87c2e22b4e9b06ceabd4797"
+    },
+    {
+     "path": ".import/turnlight.png-076cacd66eb250dfe364a5436ff3b3b1.stex",
+     "size": 162572,
+     "sha256": "7f330d51247d9fdc5b6eda8745f8a2be7f449f08c882d408c5462967f60faa97"
+    },
+    {
+     "path": "Ego/3/Model_3.tscn",
+     "size": 35451,
+     "sha256": "96d9c1932dc60e68529c26fc2f0f88c73e26eef2565087f51b5753b189d48bf9"
+    },
+    {
+     "path": "Ego/AE86/Brakes_F.tscn",
+     "size": 227,
+     "sha256": "560fa40fe6472204c88e8eb3519b19f6c37864a219700af037c96943f8bb6653"
+    },
+    {
+     "path": "Ego/AE86/Brakes_R.tscn",
+     "size": 227,
+     "sha256": "560fa40fe6472204c88e8eb3519b19f6c37864a219700af037c96943f8bb6653"
+    },
+    {
+     "path": "Ego/AE86/Materials/Hidden.tres",
+     "size": 196,
+     "sha256": "ba9c5643cf0972908cb3598d0f693fd8e1a387a8b5958237fcb2259b4ce1137d"
+    },
+    {
+     "path": "Ego/AE86/Materials/Lamp_Amber.tres",
+     "size": 426,
+     "sha256": "de90ea59fa178be2006b686000fb6520b1a6ec6078bab3962e99c15352699357"
+    },
+    {
+     "path": "Ego/AE86/Materials/Lamp_DRL.tres",
+     "size": 428,
+     "sha256": "024e1d8fe2bffbfd0ac07292c9d85d51e3b672991c5ab023d910a19dd10d96f9"
+    },
+    {
+     "path": "Ego/AE86/Materials/Lamp_Fog.tres",
+     "size": 264,
+     "sha256": "03c5dd761a6c5cb8b5483e2caa6632f836b6a44060bce5eb4486f02ef1314ff9"
+    },
+    {
+     "path": "Ego/AE86/Materials/Lamp_Red.tres",
+     "size": 264,
+     "sha256": "f1cc7bc761875dff86e127b052cb8542d73918ea32442372644bb345e5e64b50"
+    },
+    {
+     "path": "Ego/AE86/Materials/Lamp_Reverse.tres",
+     "size": 264,
+     "sha256": "d962e93ea8d89d4faf868345b97f4e29b100e4351c350156333167a783435ecb"
+    },
+    {
+     "path": "Ego/AE86/Materials/Lamp_Tail.tres",
+     "size": 428,
+     "sha256": "3eceeb2f448d4585aa3c9783f33155943d7f90ac17a40377cc2ce58d55151564"
+    },
+    {
+     "path": "Ego/AE86/Materials/Lamp_White.tres",
+     "size": 264,
+     "sha256": "d9a8a28a15c51da403a4e9e2e49a1449109e063cd4ae295e9d4d341b7528c970"
+    },
+    {
+     "path": "Ego/AE86/Materials/Shadow.tres",
+     "size": 321,
+     "sha256": "05c9573fb1b54ea59cba6755336cb389745eaefa32c3271bd2f3ecb2da7f85fd"
+    },
+    {
+     "path": "Ego/AE86/Materials/aiCarPaint3.tres",
+     "size": 328,
+     "sha256": "c9b2f2cac000f1535ba41d0755ad0c6ac8ba7137ca97b2105a11ad065d132f1b"
+    },
+    {
+     "path": "Ego/AE86/Materials/black.tres",
+     "size": 198,
+     "sha256": "bcaf3d09630fd0d1916e902edc8c4e590b55533b4d3fb64b3c8e9a3192afd149"
+    },
+    {
+     "path": "Ego/AE86/Materials/blinker.tres",
+     "size": 324,
+     "sha256": "72f5ea18deef379831f9cb3c2e8b64711e05c6e9a8f9ef06af3c39e817eeee8b"
+    },
+    {
+     "path": "Ego/AE86/Materials/breka2.tres",
+     "size": 198,
+     "sha256": "3b58631c0cd3122aca9b23f63cb6fe528790fa187d9b8968f411261d70297753"
+    },
+    {
+     "path": "Ego/AE86/Materials/bulb.tres",
+     "size": 264,
+     "sha256": "07a720d524a6e775d6e4550f0adc5466c22387d5a644b00b6b62a0520ba69127"
+    },
+    {
+     "path": "Ego/AE86/Materials/foglights.tres",
+     "size": 264,
+     "sha256": "6e861de23eea6dcdfbec3ab099e6ec5f284343ee658befb5b3f53d43d419c046"
+    },
+    {
+     "path": "Ego/AE86/Materials/glass.tres",
+     "size": 223,
+     "sha256": "ead492d929337950d56a8d62efe97a79b1984dc55a3327e013b98ffd7380d02f"
+    },
+    {
+     "path": "Ego/AE86/Materials/gray.tres",
+     "size": 198,
+     "sha256": "e2961aab1ee369dc17b30e1722ab63c56d636ff6a2fa450b347d43ba7cc46e1a"
+    },
+    {
+     "path": "Ego/AE86/Materials/main.tres",
+     "size": 321,
+     "sha256": "1526e7b72e587465bd071ae4fe4b537f46b6501ca50ecfa5ea0d398323d779d4"
+    },
+    {
+     "path": "Ego/AE86/Materials/mirror.tres",
+     "size": 198,
+     "sha256": "8fd6ca1c99df1cd2548b796ac41e267ffc661b2497591af3d10f8cedad66a7b4"
+    },
+    {
+     "path": "Ego/AE86/Materials/nameplate.tres",
+     "size": 326,
+     "sha256": "b66e8d94e1e007a570b6ac971c0814f09eefc6ae5652519e49fbfabea869b4d5"
+    },
+    {
+     "path": "Ego/AE86/Materials/rubber.tres",
+     "size": 198,
+     "sha256": "d16ddb664fa238cb06eaf05dec9e5b2bcfc8fa39ef56eea4ec1092c4a2002506"
+    },
+    {
+     "path": "Ego/AE86/Materials/secondary.tres",
+     "size": 198,
+     "sha256": "e87602186167a1fc43449646c0cb0724cd6379703acba1eec54850a58c499ec5"
+    },
+    {
+     "path": "Ego/AE86/Materials/taillight.tres",
+     "size": 326,
+     "sha256": "31132f03840c09a8cc89bc674647c376ed9e25e7df017da40fda6a6c41aee17c"
+    },
+    {
+     "path": "Ego/AE86/Materials/turnlight.tres",
+     "size": 326,
+     "sha256": "e3c550be1a4acd8f69f5bf933dc0e142c699cdb6dbb382e13a16a1bd42955114"
+    },
+    {
+     "path": "Ego/AE86/Materials/tyre.tres",
+     "size": 198,
+     "sha256": "923011d581744acb7d6f6051dacea99ade19d17bf3804928707b09189e150d73"
+    },
+    {
+     "path": "Ego/AE86/Materials/wind.tres",
+     "size": 198,
+     "sha256": "adc263dc425a7391356d6945b7f752110eebb33ac352f6b3ee3049ee0ffd0cbc"
+    },
+    {
+     "path": "Ego/AE86/Meshes/Body.tres",
+     "size": 4381660,
+     "sha256": "530160e75f6a0e87e77b4f78f801c82b682b8daca308e88ae8b11325a2054698"
+    },
+    {
+     "path": "Ego/AE86/Meshes/Brake_All.tres",
+     "size": 32179,
+     "sha256": "de5dbd836809ec27e30f3124db9e3f9f74badbdeb391e19b20c13a75a7c00095"
+    },
+    {
+     "path": "Ego/AE86/Meshes/Brake_Center.tres",
+     "size": 773,
+     "sha256": "b464fe426e391d927c1a66100fdc802ce920f6a4a7065c575eb5e34e94dc5256"
+    },
+    {
+     "path": "Ego/AE86/Meshes/Brake_L.tres",
+     "size": 16248,
+     "sha256": "afa9d9bb8b8ae78e6dba8dad1b99a6f08fbe877887ecc151ba6d38a41b646489"
+    },
+    {
+     "path": "Ego/AE86/Meshes/Brake_R.tres",
+     "size": 16093,
+     "sha256": "5e149d3fd8b24523c74c922f088d17d5d48f6a4dedb19d86d4839ff68e830463"
+    },
+    {
+     "path": "Ego/AE86/Meshes/Brakes.tres",
+     "size": 108754,
+     "sha256": "267c190d39209cd8ca84f4cb9619b6714e78d531ae79c7d09815752b694a12b2"
+    },
+    {
+     "path": "Ego/AE86/Meshes/ChargeCap.tres",
+     "size": 2736,
+     "sha256": "8750110d42fa3c592ed2998aecc1f641259158c375f53c5c0ce8fa1a7ee7b153"
+    },
+    {
+     "path": "Ego/AE86/Meshes/ChargeportLight.tres",
+     "size": 2766,
+     "sha256": "a67cd42b27a271922011a07e214cd53ab1cb41b14dc524e8e1e129b8d2302424"
+    },
+    {
+     "path": "Ego/AE86/Meshes/DRL.tres",
+     "size": 7816,
+     "sha256": "51d37b52753f236a25cd65e5f6c39f924572f7704d6e329bbca24643f660005e"
+    },
+    {
+     "path": "Ego/AE86/Meshes/Door_LF.tres",
+     "size": 376521,
+     "sha256": "f43fa01d885d316f1cc47036341b708d83f8fa46736b21d5a91e14aa267a873f"
+    },
+    {
+     "path": "Ego/AE86/Meshes/Door_LR.tres",
+     "size": 773,
+     "sha256": "b464fe426e391d927c1a66100fdc802ce920f6a4a7065c575eb5e34e94dc5256"
+    },
+    {
+     "path": "Ego/AE86/Meshes/Door_RF.tres",
+     "size": 376582,
+     "sha256": "ad3f96cea17568421ca6abdb2108200de5ab688f90d726a5a0afc551096a351a"
+    },
+    {
+     "path": "Ego/AE86/Meshes/Door_RR.tres",
+     "size": 773,
+     "sha256": "b464fe426e391d927c1a66100fdc802ce920f6a4a7065c575eb5e34e94dc5256"
+    },
+    {
+     "path": "Ego/AE86/Meshes/Empty.tres",
+     "size": 773,
+     "sha256": "b464fe426e391d927c1a66100fdc802ce920f6a4a7065c575eb5e34e94dc5256"
+    },
+    {
+     "path": "Ego/AE86/Meshes/Floor.tres",
+     "size": 956,
+     "sha256": "55be0763323b98e567ae207906d46cb43ace103e8a88b25f1254372441863742"
+    },
+    {
+     "path": "Ego/AE86/Meshes/FogFront.tres",
+     "size": 109509,
+     "sha256": "1c1b7ef4ccf8724d58f53d5bf256831e32dfc42bd51f7a30c1f470156ab9435c"
+    },
+    {
+     "path": "Ego/AE86/Meshes/FogRear_L.tres",
+     "size": 974,
+     "sha256": "bd425b761112aa87242d904dcbc99854e1067c59f30be4b4e56b8abffbf163dc"
+    },
+    {
+     "path": "Ego/AE86/Meshes/FogRear_R.tres",
+     "size": 969,
+     "sha256": "5832973bbe3abc6157c5457f71c27a422ffa9a7941a4ba83154cee55de57354d"
+    },
+    {
+     "path": "Ego/AE86/Meshes/Headlights.tres",
+     "size": 569691,
+     "sha256": "753f794fd0dac43c17139907a8c15adb4505c7d07a4b8af5784b2a8425f11b45"
+    },
+    {
+     "path": "Ego/AE86/Meshes/HeadlightsRear.tres",
+     "size": 32179,
+     "sha256": "de5dbd836809ec27e30f3124db9e3f9f74badbdeb391e19b20c13a75a7c00095"
+    },
+    {
+     "path": "Ego/AE86/Meshes/Hood.tres",
+     "size": 99820,
+     "sha256": "7a3cfe0bc6b413012cdce138136926c7f2e992bf932f0ea851ab00d9d8e51da0"
+    },
+    {
+     "path": "Ego/AE86/Meshes/LightsTrunk.tres",
+     "size": 32179,
+     "sha256": "de5dbd836809ec27e30f3124db9e3f9f74badbdeb391e19b20c13a75a7c00095"
+    },
+    {
+     "path": "Ego/AE86/Meshes/Mirror_L.tres",
+     "size": 773,
+     "sha256": "b464fe426e391d927c1a66100fdc802ce920f6a4a7065c575eb5e34e94dc5256"
+    },
+    {
+     "path": "Ego/AE86/Meshes/Mirror_R.tres",
+     "size": 773,
+     "sha256": "b464fe426e391d927c1a66100fdc802ce920f6a4a7065c575eb5e34e94dc5256"
+    },
+    {
+     "path": "Ego/AE86/Meshes/ParkLights.tres",
+     "size": 7816,
+     "sha256": "51d37b52753f236a25cd65e5f6c39f924572f7704d6e329bbca24643f660005e"
+    },
+    {
+     "path": "Ego/AE86/Meshes/Reverse_L.tres",
+     "size": 974,
+     "sha256": "2bf4ca36de6ecf0dea9d4ebff2ae9a84ea0acd9470f0f5fa514ba4c073da6a94"
+    },
+    {
+     "path": "Ego/AE86/Meshes/Reverse_R.tres",
+     "size": 969,
+     "sha256": "051d9fca297731efeaf6f6abbea30d36e798bfaf63b317dab85c9c4e4d0ace3e"
+    },
+    {
+     "path": "Ego/AE86/Meshes/TailBar_L.tres",
+     "size": 16248,
+     "sha256": "afa9d9bb8b8ae78e6dba8dad1b99a6f08fbe877887ecc151ba6d38a41b646489"
+    },
+    {
+     "path": "Ego/AE86/Meshes/TailBar_R.tres",
+     "size": 16093,
+     "sha256": "5e149d3fd8b24523c74c922f088d17d5d48f6a4dedb19d86d4839ff68e830463"
+    },
+    {
+     "path": "Ego/AE86/Meshes/Trunk.tres",
+     "size": 714204,
+     "sha256": "16f66d10ac7f6531759fd94112bab03f4c6860665c488ae1fe9f6cb9859ee3ae"
+    },
+    {
+     "path": "Ego/AE86/Meshes/Turn_FL.tres",
+     "size": 7374,
+     "sha256": "0439e95e6440ad7ab1aa53d6bf3411eada571c71397f9425ef2ea99446b499e7"
+    },
+    {
+     "path": "Ego/AE86/Meshes/Turn_FR.tres",
+     "size": 7278,
+     "sha256": "e2b842ca38bac3e538a295dd688c5f6c9e4eb9ae12c96e33378db80ecc6aa263"
+    },
+    {
+     "path": "Ego/AE86/Meshes/Wheel.tres",
+     "size": 770336,
+     "sha256": "8680cb14a2a5d6c5e895355bc9dfd097e63852e11eae9776f63c45a4c18baf56"
+    },
+    {
+     "path": "Ego/AE86/Meshes/Window_LF.tres",
+     "size": 773,
+     "sha256": "b464fe426e391d927c1a66100fdc802ce920f6a4a7065c575eb5e34e94dc5256"
+    },
+    {
+     "path": "Ego/AE86/Meshes/Window_LR.tres",
+     "size": 773,
+     "sha256": "b464fe426e391d927c1a66100fdc802ce920f6a4a7065c575eb5e34e94dc5256"
+    },
+    {
+     "path": "Ego/AE86/Meshes/Window_RF.tres",
+     "size": 773,
+     "sha256": "b464fe426e391d927c1a66100fdc802ce920f6a4a7065c575eb5e34e94dc5256"
+    },
+    {
+     "path": "Ego/AE86/Meshes/Window_RR.tres",
+     "size": 773,
+     "sha256": "b464fe426e391d927c1a66100fdc802ce920f6a4a7065c575eb5e34e94dc5256"
+    },
+    {
+     "path": "Ego/AE86/Textures/aiCarPaint3.png",
+     "size": 502027,
+     "sha256": "defea1d4949e366aadff052a7568b7a872bc400834f560e802e5cebf623bb0f1"
+    },
+    {
+     "path": "Ego/AE86/Textures/aiCarPaint3.png.import",
+     "size": 682,
+     "sha256": "2076b11cad9427a31e749d4480592a5e2676733a6b9bb79a3c09306195a480c1"
+    },
+    {
+     "path": "Ego/AE86/Textures/blinker.png",
+     "size": 118082,
+     "sha256": "9e32b6f3da0437a9b8f3d9a511ad3d0d1aed8c8c53beba4b54ef3110b7458b51"
+    },
+    {
+     "path": "Ego/AE86/Textures/blinker.png.import",
+     "size": 670,
+     "sha256": "bfcf518ddcc86dc3e2dccadf3cb45228d388497e941ee5337a0dcfc846fbd779"
+    },
+    {
+     "path": "Ego/AE86/Textures/main.png",
+     "size": 51654,
+     "sha256": "6354986398c0bc33f4b5d7b316dbdbbbc5fb251bd37ce0b2c2241b0c7de4b5eb"
+    },
+    {
+     "path": "Ego/AE86/Textures/main.png.import",
+     "size": 661,
+     "sha256": "9095ef58f1ba9902942aaa198a247d223c6e9378377fbe3c75ca789e4d821170"
+    },
+    {
+     "path": "Ego/AE86/Textures/nameplate.png",
+     "size": 254980,
+     "sha256": "12cb8de7b479fb10588d1b2f7f438be5ae2e38920c20ffbe56c18ec9a986c6c8"
+    },
+    {
+     "path": "Ego/AE86/Textures/nameplate.png.import",
+     "size": 676,
+     "sha256": "941a67e0cc7897a13e5e91655f26893e558da3e366af0dadc59f8993048a943e"
+    },
+    {
+     "path": "Ego/AE86/Textures/shadow.png",
+     "size": 12019,
+     "sha256": "27d24c0642ef31afe7996ddde8e4beca8ed0d13565f58f823f46bc68a8dc1663"
+    },
+    {
+     "path": "Ego/AE86/Textures/shadow.png.import",
+     "size": 667,
+     "sha256": "f6ccb9234ff159ab628340723a1a79632a9a5bf5d0ffb501901c6e2fd9edb3ee"
+    },
+    {
+     "path": "Ego/AE86/Textures/taillight.png",
+     "size": 269160,
+     "sha256": "5a476e33ad0b544e2770a102be5b4ead67b2dbc48b38aa950c5dbec882589120"
+    },
+    {
+     "path": "Ego/AE86/Textures/taillight.png.import",
+     "size": 676,
+     "sha256": "a754cd71eb795633e6a3cb354f668db3e774a1ba335b3fa5bb6332915420d98c"
+    },
+    {
+     "path": "Ego/AE86/Textures/turnlight.png",
+     "size": 114457,
+     "sha256": "1036e530f8b1a59e534c5ed0d4e16e7d26b91f93be8889f97ca502ac9a640fc6"
+    },
+    {
+     "path": "Ego/AE86/Textures/turnlight.png.import",
+     "size": 676,
+     "sha256": "bcb6e355bffe30076a60e8cac6933fc658bc89d8c333e173b6325273893632b1"
+    },
+    {
+     "path": "Ego/Wheels/Wheel_Pinwheel.tscn",
+     "size": 500,
+     "sha256": "14f09b53147136ed5749ca5a8a4d58c6d2a601bb7f40ad8b2cf613735c48cc12"
+    }
+   ],
+   "needs": [
+    "Ego/3/Chargeport.material",
+    "Ego/3/Headlights_Projection.material",
+    "Ego/3/Objects/Headlights_Projections.obj",
+    "Ego/3/Objects/Stoplights_Projections.obj",
+    "Ego/3/Stoplights_Projection.material",
+    "misc_geom/Plate_Viewport.tscn",
+    "mobile/materials/airflow.material",
+    "mobile/materials/defrost_front.material",
+    "mobile/materials/defrost_rear_3.material",
+    "mobile/scripts/Airflow.gd",
+    "mobile/scripts/DefrostFront.gd",
+    "mobile/scripts/DefrostRear.gd",
+    "mobile/scripts/Marker.gd",
+    "mobile/scripts/Vehicles/Model_3.gd",
+    "scripts/ChargePortLED.gd"
+   ],
+   "preview": {
+    "spin": [
+     {
+      "path": "models/ae86/preview/spin_00.jpg",
+      "size": 116802,
+      "sha256": "8dc5b582b0437c3667364f7aaa531aa0406f8ee4812996391c0c8da321d0a76d"
+     },
+     {
+      "path": "models/ae86/preview/spin_01.jpg",
+      "size": 116802,
+      "sha256": "8dc5b582b0437c3667364f7aaa531aa0406f8ee4812996391c0c8da321d0a76d"
+     },
+     {
+      "path": "models/ae86/preview/spin_02.jpg",
+      "size": 116802,
+      "sha256": "8dc5b582b0437c3667364f7aaa531aa0406f8ee4812996391c0c8da321d0a76d"
+     },
+     {
+      "path": "models/ae86/preview/spin_03.jpg",
+      "size": 116802,
+      "sha256": "8dc5b582b0437c3667364f7aaa531aa0406f8ee4812996391c0c8da321d0a76d"
+     },
+     {
+      "path": "models/ae86/preview/spin_04.jpg",
+      "size": 116802,
+      "sha256": "8dc5b582b0437c3667364f7aaa531aa0406f8ee4812996391c0c8da321d0a76d"
+     },
+     {
+      "path": "models/ae86/preview/spin_05.jpg",
+      "size": 116802,
+      "sha256": "8dc5b582b0437c3667364f7aaa531aa0406f8ee4812996391c0c8da321d0a76d"
+     },
+     {
+      "path": "models/ae86/preview/spin_06.jpg",
+      "size": 116802,
+      "sha256": "8dc5b582b0437c3667364f7aaa531aa0406f8ee4812996391c0c8da321d0a76d"
+     },
+     {
+      "path": "models/ae86/preview/spin_07.jpg",
+      "size": 116802,
+      "sha256": "8dc5b582b0437c3667364f7aaa531aa0406f8ee4812996391c0c8da321d0a76d"
+     },
+     {
+      "path": "models/ae86/preview/spin_08.jpg",
+      "size": 116802,
+      "sha256": "8dc5b582b0437c3667364f7aaa531aa0406f8ee4812996391c0c8da321d0a76d"
+     },
+     {
+      "path": "models/ae86/preview/spin_09.jpg",
+      "size": 116802,
+      "sha256": "8dc5b582b0437c3667364f7aaa531aa0406f8ee4812996391c0c8da321d0a76d"
+     },
+     {
+      "path": "models/ae86/preview/spin_10.jpg",
+      "size": 116802,
+      "sha256": "8dc5b582b0437c3667364f7aaa531aa0406f8ee4812996391c0c8da321d0a76d"
+     },
+     {
+      "path": "models/ae86/preview/spin_11.jpg",
+      "size": 116802,
+      "sha256": "8dc5b582b0437c3667364f7aaa531aa0406f8ee4812996391c0c8da321d0a76d"
+     },
+     {
+      "path": "models/ae86/preview/spin_12.jpg",
+      "size": 116802,
+      "sha256": "8dc5b582b0437c3667364f7aaa531aa0406f8ee4812996391c0c8da321d0a76d"
+     },
+     {
+      "path": "models/ae86/preview/spin_13.jpg",
+      "size": 116802,
+      "sha256": "8dc5b582b0437c3667364f7aaa531aa0406f8ee4812996391c0c8da321d0a76d"
+     },
+     {
+      "path": "models/ae86/preview/spin_14.jpg",
+      "size": 116802,
+      "sha256": "8dc5b582b0437c3667364f7aaa531aa0406f8ee4812996391c0c8da321d0a76d"
+     },
+     {
+      "path": "models/ae86/preview/spin_15.jpg",
+      "size": 116802,
+      "sha256": "8dc5b582b0437c3667364f7aaa531aa0406f8ee4812996391c0c8da321d0a76d"
+     },
+     {
+      "path": "models/ae86/preview/spin_16.jpg",
+      "size": 116802,
+      "sha256": "8dc5b582b0437c3667364f7aaa531aa0406f8ee4812996391c0c8da321d0a76d"
+     },
+     {
+      "path": "models/ae86/preview/spin_17.jpg",
+      "size": 116802,
+      "sha256": "8dc5b582b0437c3667364f7aaa531aa0406f8ee4812996391c0c8da321d0a76d"
+     },
+     {
+      "path": "models/ae86/preview/spin_18.jpg",
+      "size": 116802,
+      "sha256": "8dc5b582b0437c3667364f7aaa531aa0406f8ee4812996391c0c8da321d0a76d"
+     },
+     {
+      "path": "models/ae86/preview/spin_19.jpg",
+      "size": 116802,
+      "sha256": "8dc5b582b0437c3667364f7aaa531aa0406f8ee4812996391c0c8da321d0a76d"
+     },
+     {
+      "path": "models/ae86/preview/spin_20.jpg",
+      "size": 116802,
+      "sha256": "8dc5b582b0437c3667364f7aaa531aa0406f8ee4812996391c0c8da321d0a76d"
+     },
+     {
+      "path": "models/ae86/preview/spin_21.jpg",
+      "size": 116802,
+      "sha256": "8dc5b582b0437c3667364f7aaa531aa0406f8ee4812996391c0c8da321d0a76d"
+     },
+     {
+      "path": "models/ae86/preview/spin_22.jpg",
+      "size": 116802,
+      "sha256": "8dc5b582b0437c3667364f7aaa531aa0406f8ee4812996391c0c8da321d0a76d"
+     },
+     {
+      "path": "models/ae86/preview/spin_23.jpg",
+      "size": 116802,
+      "sha256": "8dc5b582b0437c3667364f7aaa531aa0406f8ee4812996391c0c8da321d0a76d"
+     },
+     {
+      "path": "models/ae86/preview/spin_24.jpg",
+      "size": 116802,
+      "sha256": "8dc5b582b0437c3667364f7aaa531aa0406f8ee4812996391c0c8da321d0a76d"
+     },
+     {
+      "path": "models/ae86/preview/spin_25.jpg",
+      "size": 116802,
+      "sha256": "8dc5b582b0437c3667364f7aaa531aa0406f8ee4812996391c0c8da321d0a76d"
+     },
+     {
+      "path": "models/ae86/preview/spin_26.jpg",
+      "size": 116802,
+      "sha256": "8dc5b582b0437c3667364f7aaa531aa0406f8ee4812996391c0c8da321d0a76d"
+     },
+     {
+      "path": "models/ae86/preview/spin_27.jpg",
+      "size": 116802,
+      "sha256": "8dc5b582b0437c3667364f7aaa531aa0406f8ee4812996391c0c8da321d0a76d"
+     },
+     {
+      "path": "models/ae86/preview/spin_28.jpg",
+      "size": 116802,
+      "sha256": "8dc5b582b0437c3667364f7aaa531aa0406f8ee4812996391c0c8da321d0a76d"
+     },
+     {
+      "path": "models/ae86/preview/spin_29.jpg",
+      "size": 116802,
+      "sha256": "8dc5b582b0437c3667364f7aaa531aa0406f8ee4812996391c0c8da321d0a76d"
+     },
+     {
+      "path": "models/ae86/preview/spin_30.jpg",
+      "size": 116802,
+      "sha256": "8dc5b582b0437c3667364f7aaa531aa0406f8ee4812996391c0c8da321d0a76d"
+     },
+     {
+      "path": "models/ae86/preview/spin_31.jpg",
+      "size": 116802,
+      "sha256": "8dc5b582b0437c3667364f7aaa531aa0406f8ee4812996391c0c8da321d0a76d"
+     },
+     {
+      "path": "models/ae86/preview/spin_32.jpg",
+      "size": 116802,
+      "sha256": "8dc5b582b0437c3667364f7aaa531aa0406f8ee4812996391c0c8da321d0a76d"
+     },
+     {
+      "path": "models/ae86/preview/spin_33.jpg",
+      "size": 116802,
+      "sha256": "8dc5b582b0437c3667364f7aaa531aa0406f8ee4812996391c0c8da321d0a76d"
+     },
+     {
+      "path": "models/ae86/preview/spin_34.jpg",
+      "size": 116802,
+      "sha256": "8dc5b582b0437c3667364f7aaa531aa0406f8ee4812996391c0c8da321d0a76d"
+     },
+     {
+      "path": "models/ae86/preview/spin_35.jpg",
+      "size": 116802,
+      "sha256": "8dc5b582b0437c3667364f7aaa531aa0406f8ee4812996391c0c8da321d0a76d"
+     },
+     {
+      "path": "models/ae86/preview/spin_36.jpg",
+      "size": 116366,
+      "sha256": "2d4ed669d57f24abfcd4a11a18d1a6c84ef2be63b8f8dc5128049d1ad0ee7f41"
+     },
+     {
+      "path": "models/ae86/preview/spin_37.jpg",
+      "size": 116366,
+      "sha256": "2d4ed669d57f24abfcd4a11a18d1a6c84ef2be63b8f8dc5128049d1ad0ee7f41"
+     },
+     {
+      "path": "models/ae86/preview/spin_38.jpg",
+      "size": 116366,
+      "sha256": "2d4ed669d57f24abfcd4a11a18d1a6c84ef2be63b8f8dc5128049d1ad0ee7f41"
+     },
+     {
+      "path": "models/ae86/preview/spin_39.jpg",
+      "size": 116366,
+      "sha256": "2d4ed669d57f24abfcd4a11a18d1a6c84ef2be63b8f8dc5128049d1ad0ee7f41"
+     },
+     {
+      "path": "models/ae86/preview/spin_40.jpg",
+      "size": 116366,
+      "sha256": "2d4ed669d57f24abfcd4a11a18d1a6c84ef2be63b8f8dc5128049d1ad0ee7f41"
+     },
+     {
+      "path": "models/ae86/preview/spin_41.jpg",
+      "size": 116366,
+      "sha256": "2d4ed669d57f24abfcd4a11a18d1a6c84ef2be63b8f8dc5128049d1ad0ee7f41"
+     },
+     {
+      "path": "models/ae86/preview/spin_42.jpg",
+      "size": 116366,
+      "sha256": "2d4ed669d57f24abfcd4a11a18d1a6c84ef2be63b8f8dc5128049d1ad0ee7f41"
+     },
+     {
+      "path": "models/ae86/preview/spin_43.jpg",
+      "size": 116366,
+      "sha256": "2d4ed669d57f24abfcd4a11a18d1a6c84ef2be63b8f8dc5128049d1ad0ee7f41"
+     },
+     {
+      "path": "models/ae86/preview/spin_44.jpg",
+      "size": 116366,
+      "sha256": "2d4ed669d57f24abfcd4a11a18d1a6c84ef2be63b8f8dc5128049d1ad0ee7f41"
+     },
+     {
+      "path": "models/ae86/preview/spin_45.jpg",
+      "size": 116366,
+      "sha256": "2d4ed669d57f24abfcd4a11a18d1a6c84ef2be63b8f8dc5128049d1ad0ee7f41"
+     },
+     {
+      "path": "models/ae86/preview/spin_46.jpg",
+      "size": 116366,
+      "sha256": "2d4ed669d57f24abfcd4a11a18d1a6c84ef2be63b8f8dc5128049d1ad0ee7f41"
+     },
+     {
+      "path": "models/ae86/preview/spin_47.jpg",
+      "size": 116366,
+      "sha256": "2d4ed669d57f24abfcd4a11a18d1a6c84ef2be63b8f8dc5128049d1ad0ee7f41"
+     },
+     {
+      "path": "models/ae86/preview/spin_48.jpg",
+      "size": 116366,
+      "sha256": "2d4ed669d57f24abfcd4a11a18d1a6c84ef2be63b8f8dc5128049d1ad0ee7f41"
+     },
+     {
+      "path": "models/ae86/preview/spin_49.jpg",
+      "size": 116366,
+      "sha256": "2d4ed669d57f24abfcd4a11a18d1a6c84ef2be63b8f8dc5128049d1ad0ee7f41"
+     },
+     {
+      "path": "models/ae86/preview/spin_50.jpg",
+      "size": 116366,
+      "sha256": "2d4ed669d57f24abfcd4a11a18d1a6c84ef2be63b8f8dc5128049d1ad0ee7f41"
+     },
+     {
+      "path": "models/ae86/preview/spin_51.jpg",
+      "size": 116366,
+      "sha256": "2d4ed669d57f24abfcd4a11a18d1a6c84ef2be63b8f8dc5128049d1ad0ee7f41"
+     },
+     {
+      "path": "models/ae86/preview/spin_52.jpg",
+      "size": 116366,
+      "sha256": "2d4ed669d57f24abfcd4a11a18d1a6c84ef2be63b8f8dc5128049d1ad0ee7f41"
+     },
+     {
+      "path": "models/ae86/preview/spin_53.jpg",
+      "size": 116366,
+      "sha256": "2d4ed669d57f24abfcd4a11a18d1a6c84ef2be63b8f8dc5128049d1ad0ee7f41"
+     },
+     {
+      "path": "models/ae86/preview/spin_54.jpg",
+      "size": 116366,
+      "sha256": "2d4ed669d57f24abfcd4a11a18d1a6c84ef2be63b8f8dc5128049d1ad0ee7f41"
+     },
+     {
+      "path": "models/ae86/preview/spin_55.jpg",
+      "size": 116366,
+      "sha256": "2d4ed669d57f24abfcd4a11a18d1a6c84ef2be63b8f8dc5128049d1ad0ee7f41"
+     },
+     {
+      "path": "models/ae86/preview/spin_56.jpg",
+      "size": 116366,
+      "sha256": "2d4ed669d57f24abfcd4a11a18d1a6c84ef2be63b8f8dc5128049d1ad0ee7f41"
+     },
+     {
+      "path": "models/ae86/preview/spin_57.jpg",
+      "size": 116366,
+      "sha256": "2d4ed669d57f24abfcd4a11a18d1a6c84ef2be63b8f8dc5128049d1ad0ee7f41"
+     },
+     {
+      "path": "models/ae86/preview/spin_58.jpg",
+      "size": 116366,
+      "sha256": "2d4ed669d57f24abfcd4a11a18d1a6c84ef2be63b8f8dc5128049d1ad0ee7f41"
+     },
+     {
+      "path": "models/ae86/preview/spin_59.jpg",
+      "size": 116366,
+      "sha256": "2d4ed669d57f24abfcd4a11a18d1a6c84ef2be63b8f8dc5128049d1ad0ee7f41"
+     },
+     {
+      "path": "models/ae86/preview/spin_60.jpg",
+      "size": 116366,
+      "sha256": "2d4ed669d57f24abfcd4a11a18d1a6c84ef2be63b8f8dc5128049d1ad0ee7f41"
+     },
+     {
+      "path": "models/ae86/preview/spin_61.jpg",
+      "size": 116366,
+      "sha256": "2d4ed669d57f24abfcd4a11a18d1a6c84ef2be63b8f8dc5128049d1ad0ee7f41"
+     },
+     {
+      "path": "models/ae86/preview/spin_62.jpg",
+      "size": 116366,
+      "sha256": "2d4ed669d57f24abfcd4a11a18d1a6c84ef2be63b8f8dc5128049d1ad0ee7f41"
+     },
+     {
+      "path": "models/ae86/preview/spin_63.jpg",
+      "size": 116366,
+      "sha256": "2d4ed669d57f24abfcd4a11a18d1a6c84ef2be63b8f8dc5128049d1ad0ee7f41"
+     },
+     {
+      "path": "models/ae86/preview/spin_64.jpg",
+      "size": 116366,
+      "sha256": "2d4ed669d57f24abfcd4a11a18d1a6c84ef2be63b8f8dc5128049d1ad0ee7f41"
+     },
+     {
+      "path": "models/ae86/preview/spin_65.jpg",
+      "size": 116366,
+      "sha256": "2d4ed669d57f24abfcd4a11a18d1a6c84ef2be63b8f8dc5128049d1ad0ee7f41"
+     },
+     {
+      "path": "models/ae86/preview/spin_66.jpg",
+      "size": 116366,
+      "sha256": "2d4ed669d57f24abfcd4a11a18d1a6c84ef2be63b8f8dc5128049d1ad0ee7f41"
+     },
+     {
+      "path": "models/ae86/preview/spin_67.jpg",
+      "size": 116366,
+      "sha256": "2d4ed669d57f24abfcd4a11a18d1a6c84ef2be63b8f8dc5128049d1ad0ee7f41"
+     },
+     {
+      "path": "models/ae86/preview/spin_68.jpg",
+      "size": 116366,
+      "sha256": "2d4ed669d57f24abfcd4a11a18d1a6c84ef2be63b8f8dc5128049d1ad0ee7f41"
+     },
+     {
+      "path": "models/ae86/preview/spin_69.jpg",
+      "size": 116366,
+      "sha256": "2d4ed669d57f24abfcd4a11a18d1a6c84ef2be63b8f8dc5128049d1ad0ee7f41"
+     },
+     {
+      "path": "models/ae86/preview/spin_70.jpg",
+      "size": 116366,
+      "sha256": "2d4ed669d57f24abfcd4a11a18d1a6c84ef2be63b8f8dc5128049d1ad0ee7f41"
+     },
+     {
+      "path": "models/ae86/preview/spin_71.jpg",
+      "size": 116366,
+      "sha256": "2d4ed669d57f24abfcd4a11a18d1a6c84ef2be63b8f8dc5128049d1ad0ee7f41"
+     }
+    ],
+    "shots": [
+     {
+      "title": "关闭状态",
+      "path": "models/ae86/preview/shot_closed.jpg",
+      "size": 116802,
+      "sha256": "8dc5b582b0437c3667364f7aaa531aa0406f8ee4812996391c0c8da321d0a76d"
+     },
+     {
+      "title": "开门",
+      "path": "models/ae86/preview/shot_open.jpg",
+      "size": 49945,
+      "sha256": "262fe16855bfc225a9d707c2d72e3aa6c1780e913b7fd860ad3c824b9b7d1a36"
+     },
+     {
+      "title": "侧面",
+      "path": "models/ae86/preview/shot_side.jpg",
+      "size": 29652,
+      "sha256": "d6a903de0a012e7a2b820d27eb1934ca07822072004790cc830963283667776d"
+     }
+    ]
+   },
+   "download_size": 12344924
+  },
+  {
+   "id": "harrier-gr7",
+   "name": "Harrier GR7 鹞式战斗机",
+   "version": "1.7",
+   "author": "UraTera (CC BY) / Ty 转换",
+   "description": "鹞式 GR7 自车模型：开门=起落架放下（关门收起）、前备箱=座舱盖开启、后备箱=减速板，转向=翼尖导航灯（左红右绿）、刹车=尾部红灯、倒车=尾部白灯、雾灯=编队灯。约 8.9 万三角面，机长 4.90m/翼展 2.30m 非等比缩放。源模型 CC BY by UraTera。未上车验证。",
+   "changes": "去掉原厂车轮显示：覆盖全部 15 个车轮场景为空占位（飞机不再带特斯拉轮毂）",
+   "requires": {
+    "cars": [
+     "MODEL_3"
+    ],
+    "base_sha256": [
+     "de19bdb307f9d75a5684745602d7da0356d2a789592e6d827d0462460f74bcce",
+     "a2581d407ed84973323ecd858d4871c890270b5e29cbd456a4a6959a6d94d6f7"
+    ]
+   },
+   "root": "models/harrier-gr7/resources",
+   "pictures": "models/harrier-gr7/preview",
+   "files": [
+    {
+     "path": ".import/Mat_Arms.png-de6397ec4476751c2fce40f7fd0a2dce.stex",
+     "size": 228556,
+     "sha256": "7d31045425d9bfa07657bbe2b253b941b945b97ca1e97d1f5d8d059aae27dccd"
+    },
+    {
+     "path": ".import/Mat_Details.png-b532175600b3de6962a08674b29d9643.stex",
+     "size": 770701,
+     "sha256": "df718ffd00ef4d7a4090ff7ca24c7dc36481b3b15d9d9cb3014bc9bb84d0904f"
+    },
+    {
+     "path": ".import/Mat_Pilot.png-7837f2fc3571ec193176a04b9aef7e72.stex",
+     "size": 1675090,
+     "sha256": "ed41c23af5d1840bba4a8c0741549101e578c0d86aeed6c60f149289caa8e40f"
+    },
+    {
+     "path": ".import/Mat_Plane.png-3d2e3c441c1c30b492f8ec78983700f8.stex",
+     "size": 1824431,
+     "sha256": "997933ab68f5f9cec532845def3abfab6ec0a018d5396acd4ebb9412295fdd64"
+    },
+    {
+     "path": ".import/shadow.png-1bee27df4fbfbe704a42f366d8c636ab.stex",
+     "size": 19693,
+     "sha256": "87e416a07ac20f3af823f1ab3177fb9f3132c94ec0bd40a12b0131d7aafeb715"
+    },
+    {
+     "path": "Ego/3/Model_3.tscn",
+     "size": 192874,
+     "sha256": "bb980385d43208c35e60fb8a50c5ab941aeef4bf99ff69a9008c386c66268d90"
+    },
+    {
+     "path": "Ego/HarrierGR7/Brakes_F.tscn",
+     "size": 232,
+     "sha256": "c6e05841b1894b89f9bb4967ee0759fa9e93f69ed7203f3e033a1dd945b32ab8"
+    },
+    {
+     "path": "Ego/HarrierGR7/Brakes_R.tscn",
+     "size": 232,
+     "sha256": "c6e05841b1894b89f9bb4967ee0759fa9e93f69ed7203f3e033a1dd945b32ab8"
+    },
+    {
+     "path": "Ego/HarrierGR7/Materials/Glass_Fonar.tres",
+     "size": 223,
+     "sha256": "258a00f52f68331fef923a71d0c201356ace203284ccac3278f256d4c0dba616"
+    },
+    {
+     "path": "Ego/HarrierGR7/Materials/Glass_Ogon.tres",
+     "size": 223,
+     "sha256": "a83a60d3dfc91a914b431023673aa11265fdcf1de0598bced60b1635f4e8ce1d"
+    },
+    {
+     "path": "Ego/HarrierGR7/Materials/Glass_Sight.tres",
+     "size": 223,
+     "sha256": "fd3b5c9159b1dc05f90f1e2296f03de7455b4b46395242e7340458e854f942c4"
+    },
+    {
+     "path": "Ego/HarrierGR7/Materials/Hidden.tres",
+     "size": 196,
+     "sha256": "ba9c5643cf0972908cb3598d0f693fd8e1a387a8b5958237fcb2259b4ce1137d"
+    },
+    {
+     "path": "Ego/HarrierGR7/Materials/Lamp_Formation.tres",
+     "size": 264,
+     "sha256": "5a8a511335d9d47cb1b84b0b47e3b4a40c44d67df56118d2270e43b31514fa0b"
+    },
+    {
+     "path": "Ego/HarrierGR7/Materials/Lamp_Green.tres",
+     "size": 264,
+     "sha256": "a9ec89606f2432ae579e70a6c94e1897c725b2c803799e6ab54cafff99558b74"
+    },
+    {
+     "path": "Ego/HarrierGR7/Materials/Lamp_Red.tres",
+     "size": 264,
+     "sha256": "f1cc7bc761875dff86e127b052cb8542d73918ea32442372644bb345e5e64b50"
+    },
+    {
+     "path": "Ego/HarrierGR7/Materials/Lamp_Reverse.tres",
+     "size": 264,
+     "sha256": "d962e93ea8d89d4faf868345b97f4e29b100e4351c350156333167a783435ecb"
+    },
+    {
+     "path": "Ego/HarrierGR7/Materials/Lamp_White.tres",
+     "size": 264,
+     "sha256": "d9a8a28a15c51da403a4e9e2e49a1449109e063cd4ae295e9d4d341b7528c970"
+    },
+    {
+     "path": "Ego/HarrierGR7/Materials/Mat_Arms.tres",
+     "size": 331,
+     "sha256": "afb6da9b9fccdfac62babca75bf4c6030a63ae2d53458c0ce6bdde90b3985e49"
+    },
+    {
+     "path": "Ego/HarrierGR7/Materials/Mat_Details.tres",
+     "size": 334,
+     "sha256": "7e5821241796e54752846aa2cefe2af8270b38dde349e4d41e56871ffe8e2a9e"
+    },
+    {
+     "path": "Ego/HarrierGR7/Materials/Mat_Pilot.tres",
+     "size": 332,
+     "sha256": "b2fad09173acdd329eed5edf0ceae6c9e0f33d3389e9b9fcbd384b9004d9c633"
+    },
+    {
+     "path": "Ego/HarrierGR7/Materials/Mat_Plane.tres",
+     "size": 332,
+     "sha256": "974229557ef407198b88b3493bdac6c9844f03c7ff094f847987925ab3680453"
+    },
+    {
+     "path": "Ego/HarrierGR7/Materials/Shadow.tres",
+     "size": 327,
+     "sha256": "a6acaa76e58347ba3234455f6a987eecfd275f8c067fd8b412a9c19509bb7913"
+    },
+    {
+     "path": "Ego/HarrierGR7/Meshes/Body.tres",
+     "size": 4677267,
+     "sha256": "d9ab2a23346829a42ad4a18fe6bc4a0278200bcb34db9da0a0f978a5c61daafc"
+    },
+    {
+     "path": "Ego/HarrierGR7/Meshes/Brake_All.tres",
+     "size": 980,
+     "sha256": "0ef59815759c890ce044c0c26290dc039403d0ddc46167f6597978441157a32c"
+    },
+    {
+     "path": "Ego/HarrierGR7/Meshes/Brake_Center.tres",
+     "size": 980,
+     "sha256": "0ef59815759c890ce044c0c26290dc039403d0ddc46167f6597978441157a32c"
+    },
+    {
+     "path": "Ego/HarrierGR7/Meshes/Brake_L.tres",
+     "size": 976,
+     "sha256": "3f5b6a462265d90ded74e96d6db319ce1f74dcc669b2c61bcfb1a3295296afa2"
+    },
+    {
+     "path": "Ego/HarrierGR7/Meshes/Brake_R.tres",
+     "size": 971,
+     "sha256": "2211745497cc80625341f77364e2104c70495e693cc2f4d5059002f40c79fd7a"
+    },
+    {
+     "path": "Ego/HarrierGR7/Meshes/Brakes.tres",
+     "size": 779,
+     "sha256": "ea784376cb0122ed39c03792fca21ae2af12089526df2ccc8f6be92bc5741da3"
+    },
+    {
+     "path": "Ego/HarrierGR7/Meshes/ChargeCap.tres",
+     "size": 2768,
+     "sha256": "b66447a6cad416d8711ab9abb5f0626245caedacd1f176a43e0a0af4c52c5b42"
+    },
+    {
+     "path": "Ego/HarrierGR7/Meshes/ChargeportLight.tres",
+     "size": 2780,
+     "sha256": "7185f91fe2cfde8d95b534482ba69b04372577b5983a3cb27a543e2b146afb47"
+    },
+    {
+     "path": "Ego/HarrierGR7/Meshes/DRL.tres",
+     "size": 218716,
+     "sha256": "2310fd2454c927fc8a359be0ffdf9a1e09d7321cad1e43a075ce22399cf2dd55"
+    },
+    {
+     "path": "Ego/HarrierGR7/Meshes/Door_LF.tres",
+     "size": 779,
+     "sha256": "ea784376cb0122ed39c03792fca21ae2af12089526df2ccc8f6be92bc5741da3"
+    },
+    {
+     "path": "Ego/HarrierGR7/Meshes/Door_LR.tres",
+     "size": 779,
+     "sha256": "ea784376cb0122ed39c03792fca21ae2af12089526df2ccc8f6be92bc5741da3"
+    },
+    {
+     "path": "Ego/HarrierGR7/Meshes/Door_RF.tres",
+     "size": 779,
+     "sha256": "ea784376cb0122ed39c03792fca21ae2af12089526df2ccc8f6be92bc5741da3"
+    },
+    {
+     "path": "Ego/HarrierGR7/Meshes/Door_RR.tres",
+     "size": 779,
+     "sha256": "ea784376cb0122ed39c03792fca21ae2af12089526df2ccc8f6be92bc5741da3"
+    },
+    {
+     "path": "Ego/HarrierGR7/Meshes/Empty.tres",
+     "size": 779,
+     "sha256": "ea784376cb0122ed39c03792fca21ae2af12089526df2ccc8f6be92bc5741da3"
+    },
+    {
+     "path": "Ego/HarrierGR7/Meshes/Floor.tres",
+     "size": 962,
+     "sha256": "ccb3fa8233680f04fc0c89cb8950689d548875ada6f31f17a3e5a579be1c043a"
+    },
+    {
+     "path": "Ego/HarrierGR7/Meshes/FogFront.tres",
+     "size": 218716,
+     "sha256": "2310fd2454c927fc8a359be0ffdf9a1e09d7321cad1e43a075ce22399cf2dd55"
+    },
+    {
+     "path": "Ego/HarrierGR7/Meshes/FogRear_L.tres",
+     "size": 980,
+     "sha256": "0ef59815759c890ce044c0c26290dc039403d0ddc46167f6597978441157a32c"
+    },
+    {
+     "path": "Ego/HarrierGR7/Meshes/FogRear_R.tres",
+     "size": 980,
+     "sha256": "0ef59815759c890ce044c0c26290dc039403d0ddc46167f6597978441157a32c"
+    },
+    {
+     "path": "Ego/HarrierGR7/Meshes/Gear_1.tres",
+     "size": 397366,
+     "sha256": "d46321bc6090887839c264e3dc7b07731fba97ecfab77283fd56b6fa5f6db0e7"
+    },
+    {
+     "path": "Ego/HarrierGR7/Meshes/Gear_10.tres",
+     "size": 15806,
+     "sha256": "08b6f64b527494ff5fdda547d6ab3081ee3884cadfe6015e6e50cb9f08030243"
+    },
+    {
+     "path": "Ego/HarrierGR7/Meshes/Gear_11.tres",
+     "size": 426722,
+     "sha256": "4e597c72e3fb957dffc9e2e46063dc85ea9c27bd54dcbb86878f8c07c74454b0"
+    },
+    {
+     "path": "Ego/HarrierGR7/Meshes/Gear_12.tres",
+     "size": 164802,
+     "sha256": "3141cfcb0b3999c73b4d83b43d29e6ad746a7790ee13c57e576668ebbf6913c0"
+    },
+    {
+     "path": "Ego/HarrierGR7/Meshes/Gear_13.tres",
+     "size": 28568,
+     "sha256": "b10275d6d431530711d450eabfe3906dbc2a53fcf7609c63aae25873745bfecb"
+    },
+    {
+     "path": "Ego/HarrierGR7/Meshes/Gear_14.tres",
+     "size": 43115,
+     "sha256": "0de9877e1928dcbc4ad38ee429b815e0d32b26f11360a8a58e89025a635cfb54"
+    },
+    {
+     "path": "Ego/HarrierGR7/Meshes/Gear_15.tres",
+     "size": 494024,
+     "sha256": "01b3a1e09d019d89c3586d2848329af82fce1936dd25472525bb0e51080f645a"
+    },
+    {
+     "path": "Ego/HarrierGR7/Meshes/Gear_16.tres",
+     "size": 78609,
+     "sha256": "e4b9dcb425b4920d9a63d62cc3e2b628f6c8cf65205dba1be46250bfadeb2248"
+    },
+    {
+     "path": "Ego/HarrierGR7/Meshes/Gear_17.tres",
+     "size": 15489,
+     "sha256": "d9347b833224529790b80bdca53bfe6c429b38e54d1355d8392f4593d75987d2"
+    },
+    {
+     "path": "Ego/HarrierGR7/Meshes/Gear_18.tres",
+     "size": 38068,
+     "sha256": "48fe09146228b576591c0dc971dc9ae85d56ded64813aa3f5c1cdf401df03215"
+    },
+    {
+     "path": "Ego/HarrierGR7/Meshes/Gear_19.tres",
+     "size": 164887,
+     "sha256": "9394472406b9b8123f084982193634b26c98cbba8636a6f11aff2cc87eae05aa"
+    },
+    {
+     "path": "Ego/HarrierGR7/Meshes/Gear_2.tres",
+     "size": 425992,
+     "sha256": "2a570d5003c3584a49b6c2616d8d7da5c7f487a78002a6f75759dc1ae9dd2153"
+    },
+    {
+     "path": "Ego/HarrierGR7/Meshes/Gear_20.tres",
+     "size": 28567,
+     "sha256": "cfdd5462e095495ffc877d4cb3f3f16c1fdedbeafc71dc2930f75e9fdb229e80"
+    },
+    {
+     "path": "Ego/HarrierGR7/Meshes/Gear_21.tres",
+     "size": 43126,
+     "sha256": "7672a4813e08c6af0c3b99f18cbbf8b623a266e52dda34aac2a468c1d72f0e39"
+    },
+    {
+     "path": "Ego/HarrierGR7/Meshes/Gear_22.tres",
+     "size": 493978,
+     "sha256": "673fc188b83c5e5b068e3d70a331408a8979b796f507c89daeed7e05276446b8"
+    },
+    {
+     "path": "Ego/HarrierGR7/Meshes/Gear_23.tres",
+     "size": 78669,
+     "sha256": "f97feed1c0524840b2dfa0c87a077e23bd5483da1457b7eb05307122e44db1e0"
+    },
+    {
+     "path": "Ego/HarrierGR7/Meshes/Gear_24.tres",
+     "size": 15499,
+     "sha256": "43ea25f9c36a1ead6442d1aabf4c300506f875aa0f36381e31d0c070ebd19b28"
+    },
+    {
+     "path": "Ego/HarrierGR7/Meshes/Gear_25.tres",
+     "size": 38057,
+     "sha256": "a08f9024be30398525e916211a5e1c1079988aad8aa8ce6d1aa28fd6e506983c"
+    },
+    {
+     "path": "Ego/HarrierGR7/Meshes/Gear_27.tres",
+     "size": 8999,
+     "sha256": "b8af14ce21770baf0ecba648069a0d3096befdc9baffd5d63c3c7376f200e81c"
+    },
+    {
+     "path": "Ego/HarrierGR7/Meshes/Gear_29.tres",
+     "size": 9043,
+     "sha256": "a716501bfc02b7454c47c99eecee3aa3bbd7ed1344563b4ce50af6c7fbbbfb10"
+    },
+    {
+     "path": "Ego/HarrierGR7/Meshes/Gear_31.tres",
+     "size": 7104,
+     "sha256": "53b9112db037cbb0d5ef68d7b88e4d58f08a5eb97ee8973bbc31f9a0dff8b347"
+    },
+    {
+     "path": "Ego/HarrierGR7/Meshes/Gear_33.tres",
+     "size": 7117,
+     "sha256": "3c60a5f541cecbc057f4bab6cc89ef9a5c1d02245b77b87c248ac3fdac5dad31"
+    },
+    {
+     "path": "Ego/HarrierGR7/Meshes/Gear_35.tres",
+     "size": 17610,
+     "sha256": "c9ff31da916205cd9e633e9fcf80acdd88d317532d8066f61dd3ec208c5e3ca9"
+    },
+    {
+     "path": "Ego/HarrierGR7/Meshes/Gear_37.tres",
+     "size": 17712,
+     "sha256": "c04730ad25512f1567031d72e4a36db31ded58b31d7a41ab78d0281564baf399"
+    },
+    {
+     "path": "Ego/HarrierGR7/Meshes/Gear_39.tres",
+     "size": 17610,
+     "sha256": "c9ff31da916205cd9e633e9fcf80acdd88d317532d8066f61dd3ec208c5e3ca9"
+    },
+    {
+     "path": "Ego/HarrierGR7/Meshes/Gear_4.tres",
+     "size": 15814,
+     "sha256": "b33706e17b8eeb8d432dde0ce2847e9dc53e5b5a0ac88c6334b17e1ce837b75b"
+    },
+    {
+     "path": "Ego/HarrierGR7/Meshes/Gear_41.tres",
+     "size": 17712,
+     "sha256": "390426130e4bfb98e1db426cd541c637cfc7c674574f329f8524577087e1be53"
+    },
+    {
+     "path": "Ego/HarrierGR7/Meshes/Gear_43.tres",
+     "size": 10252,
+     "sha256": "79c7521c65ab31f5c1b677236cd28aea2b1204537e94baecef8098cc4f6c426c"
+    },
+    {
+     "path": "Ego/HarrierGR7/Meshes/Gear_45.tres",
+     "size": 11881,
+     "sha256": "114edaf4a6b83afe7b01f4a364ddcdb6fd4d963e355d2d649792f889c674f8c0"
+    },
+    {
+     "path": "Ego/HarrierGR7/Meshes/Gear_47.tres",
+     "size": 10259,
+     "sha256": "7625eb496070c68bd6f8beba91b44a6d43ef513935b5a5509a3f8f7dbebeb26b"
+    },
+    {
+     "path": "Ego/HarrierGR7/Meshes/Gear_49.tres",
+     "size": 11888,
+     "sha256": "703124cdc764149fb70f3103ba6cf6dc262ec73c561c998c804f418a4a9721d5"
+    },
+    {
+     "path": "Ego/HarrierGR7/Meshes/Gear_5.tres",
+     "size": 129268,
+     "sha256": "ef3ce5d2aa882bd79287236587e5f35c0bca44b7bc5dedc074f657ebc9117296"
+    },
+    {
+     "path": "Ego/HarrierGR7/Meshes/Gear_6.tres",
+     "size": 10861,
+     "sha256": "25bdde1f9ab6c436bd8c6ec118846b9cdc1afcce6c5789e5c36d6eb7c0ee021d"
+    },
+    {
+     "path": "Ego/HarrierGR7/Meshes/Gear_7.tres",
+     "size": 15649,
+     "sha256": "5468accaa9d93de069a69ebcf0cdfa46da0f21c97aa5e9b4eb8d56e875bedaca"
+    },
+    {
+     "path": "Ego/HarrierGR7/Meshes/Gear_8.tres",
+     "size": 14436,
+     "sha256": "7c0169e932f032966a5ca4969e90b80a3a9b3aa6fefbbfa0d1c808879fe5f325"
+    },
+    {
+     "path": "Ego/HarrierGR7/Meshes/Gear_9.tres",
+     "size": 20576,
+     "sha256": "00ff48e6fb1ab14a82539da06d721a86a3d1e218a5a7092835d5ff65b1bb1240"
+    },
+    {
+     "path": "Ego/HarrierGR7/Meshes/Headlights.tres",
+     "size": 975,
+     "sha256": "1cbc5f31af0ec1a6dbca1a9630980169476e6e1cc42ab0bdb54b3ddfcc60fa09"
+    },
+    {
+     "path": "Ego/HarrierGR7/Meshes/HeadlightsRear.tres",
+     "size": 980,
+     "sha256": "0ef59815759c890ce044c0c26290dc039403d0ddc46167f6597978441157a32c"
+    },
+    {
+     "path": "Ego/HarrierGR7/Meshes/Hood.tres",
+     "size": 249742,
+     "sha256": "d4e43556fdc62a00fed35383d8b0abb5b7ab9050e32364d371b32f23a3042e4a"
+    },
+    {
+     "path": "Ego/HarrierGR7/Meshes/LightsTrunk.tres",
+     "size": 980,
+     "sha256": "0ef59815759c890ce044c0c26290dc039403d0ddc46167f6597978441157a32c"
+    },
+    {
+     "path": "Ego/HarrierGR7/Meshes/Mirror_L.tres",
+     "size": 779,
+     "sha256": "ea784376cb0122ed39c03792fca21ae2af12089526df2ccc8f6be92bc5741da3"
+    },
+    {
+     "path": "Ego/HarrierGR7/Meshes/Mirror_R.tres",
+     "size": 779,
+     "sha256": "ea784376cb0122ed39c03792fca21ae2af12089526df2ccc8f6be92bc5741da3"
+    },
+    {
+     "path": "Ego/HarrierGR7/Meshes/ParkLights.tres",
+     "size": 218716,
+     "sha256": "2310fd2454c927fc8a359be0ffdf9a1e09d7321cad1e43a075ce22399cf2dd55"
+    },
+    {
+     "path": "Ego/HarrierGR7/Meshes/Reverse_L.tres",
+     "size": 974,
+     "sha256": "3c3a07fde735e2d91b7cd1369664e37d1d5d90e8198025e291b400b34b642375"
+    },
+    {
+     "path": "Ego/HarrierGR7/Meshes/Reverse_R.tres",
+     "size": 969,
+     "sha256": "fcf386890ee345ea436799a9721b2e295e57b5960b587b33fa46f94bb57354a8"
+    },
+    {
+     "path": "Ego/HarrierGR7/Meshes/TailBar_L.tres",
+     "size": 978,
+     "sha256": "0fcc1caa67a27e2d3ac8219a3905f554dcf55d5a681b7fd155a14c85c2a65858"
+    },
+    {
+     "path": "Ego/HarrierGR7/Meshes/TailBar_R.tres",
+     "size": 975,
+     "sha256": "739054c2a37d39701d6f6718d6cb472c6eff6eab45078cd3f615a1207a15c475"
+    },
+    {
+     "path": "Ego/HarrierGR7/Meshes/Trunk.tres",
+     "size": 34085,
+     "sha256": "fa7340f485ad68751472960117b297d2e48280c87fe456e4455aa57911b9066d"
+    },
+    {
+     "path": "Ego/HarrierGR7/Meshes/Turn_FL.tres",
+     "size": 978,
+     "sha256": "0fcc1caa67a27e2d3ac8219a3905f554dcf55d5a681b7fd155a14c85c2a65858"
+    },
+    {
+     "path": "Ego/HarrierGR7/Meshes/Turn_FR.tres",
+     "size": 975,
+     "sha256": "739054c2a37d39701d6f6718d6cb472c6eff6eab45078cd3f615a1207a15c475"
+    },
+    {
+     "path": "Ego/HarrierGR7/Meshes/Wheel.tres",
+     "size": 779,
+     "sha256": "ea784376cb0122ed39c03792fca21ae2af12089526df2ccc8f6be92bc5741da3"
+    },
+    {
+     "path": "Ego/HarrierGR7/Meshes/Window_LF.tres",
+     "size": 779,
+     "sha256": "ea784376cb0122ed39c03792fca21ae2af12089526df2ccc8f6be92bc5741da3"
+    },
+    {
+     "path": "Ego/HarrierGR7/Meshes/Window_LR.tres",
+     "size": 779,
+     "sha256": "ea784376cb0122ed39c03792fca21ae2af12089526df2ccc8f6be92bc5741da3"
+    },
+    {
+     "path": "Ego/HarrierGR7/Meshes/Window_RF.tres",
+     "size": 779,
+     "sha256": "ea784376cb0122ed39c03792fca21ae2af12089526df2ccc8f6be92bc5741da3"
+    },
+    {
+     "path": "Ego/HarrierGR7/Meshes/Window_RR.tres",
+     "size": 779,
+     "sha256": "ea784376cb0122ed39c03792fca21ae2af12089526df2ccc8f6be92bc5741da3"
+    },
+    {
+     "path": "Ego/HarrierGR7/Textures/Mat_Arms.png",
+     "size": 134931,
+     "sha256": "d50e9a2c84d9a80e10053b9b0d420d97ad9b49ffdafc35986edaf3a0ae0ce171"
+    },
+    {
+     "path": "Ego/HarrierGR7/Textures/Mat_Arms.png.import",
+     "size": 679,
+     "sha256": "b2e5758f19732d52d58a3494b8e7200935760bf750d854f23b5b6a053de5f695"
+    },
+    {
+     "path": "Ego/HarrierGR7/Textures/Mat_Details.png",
+     "size": 560552,
+     "sha256": "b5ef2a57536ef107e4bbfaa381931feb3bba250043f88d4691b6058729475aee"
+    },
+    {
+     "path": "Ego/HarrierGR7/Textures/Mat_Details.png.import",
+     "size": 688,
+     "sha256": "93abb9938fa7db0363d6d8c2c1b4796ccec8f9aaeb9e1505205bfc07df9aca2e"
+    },
+    {
+     "path": "Ego/HarrierGR7/Textures/Mat_Pilot.png",
+     "size": 1218282,
+     "sha256": "404f520e000a92f43981f0093c07921d256965eb369a885648b515cfe7d97427"
+    },
+    {
+     "path": "Ego/HarrierGR7/Textures/Mat_Pilot.png.import",
+     "size": 682,
+     "sha256": "08238c6a6616bf705ee48462138f110ed305c375d598bf539d722f55db61e112"
+    },
+    {
+     "path": "Ego/HarrierGR7/Textures/Mat_Plane.png",
+     "size": 1471863,
+     "sha256": "be2ad18146be5c405f3096cbd0c8287f4e3ca99b9e4d52f3c61dcaccc4d12b11"
+    },
+    {
+     "path": "Ego/HarrierGR7/Textures/Mat_Plane.png.import",
+     "size": 682,
+     "sha256": "f76f04e08cd89dc7f6b1027d0a2b4fbf90a5f035f153614543e436c64d2dde03"
+    },
+    {
+     "path": "Ego/HarrierGR7/Textures/shadow.png",
+     "size": 12019,
+     "sha256": "27d24c0642ef31afe7996ddde8e4beca8ed0d13565f58f823f46bc68a8dc1663"
+    },
+    {
+     "path": "Ego/HarrierGR7/Textures/shadow.png.import",
+     "size": 673,
+     "sha256": "5a47284aa2fb44d358551bc5df5c1c824eab821c38ce3bbd8884bc0b8b6fd143"
+    },
+    {
+     "path": "Ego/Wheels/Wheel_Apollo.tscn",
+     "size": 445,
+     "sha256": "6c8c9bc23dc02a5d12974de0f5746de1dec30c918f292059690ab3b00a9aed82"
+    },
+    {
+     "path": "Ego/Wheels/Wheel_Apollo_19_Metallic_Shadow.tscn",
+     "size": 445,
+     "sha256": "6c8c9bc23dc02a5d12974de0f5746de1dec30c918f292059690ab3b00a9aed82"
+    },
+    {
+     "path": "Ego/Wheels/Wheel_D50.tscn",
+     "size": 445,
+     "sha256": "6c8c9bc23dc02a5d12974de0f5746de1dec30c918f292059690ab3b00a9aed82"
+    },
+    {
+     "path": "Ego/Wheels/Wheel_E41.tscn",
+     "size": 445,
+     "sha256": "6c8c9bc23dc02a5d12974de0f5746de1dec30c918f292059690ab3b00a9aed82"
+    },
+    {
+     "path": "Ego/Wheels/Wheel_Gemini.tscn",
+     "size": 445,
+     "sha256": "6c8c9bc23dc02a5d12974de0f5746de1dec30c918f292059690ab3b00a9aed82"
+    },
+    {
+     "path": "Ego/Wheels/Wheel_Induction.tscn",
+     "size": 445,
+     "sha256": "6c8c9bc23dc02a5d12974de0f5746de1dec30c918f292059690ab3b00a9aed82"
+    },
+    {
+     "path": "Ego/Wheels/Wheel_Pinwheel.tscn",
+     "size": 445,
+     "sha256": "6c8c9bc23dc02a5d12974de0f5746de1dec30c918f292059690ab3b00a9aed82"
+    },
+    {
+     "path": "Ego/Wheels/Wheel_Pinwheel_No_Cap.tscn",
+     "size": 445,
+     "sha256": "6c8c9bc23dc02a5d12974de0f5746de1dec30c918f292059690ab3b00a9aed82"
+    },
+    {
+     "path": "Ego/Wheels/Wheel_Pinwheel_Refresh.tscn",
+     "size": 445,
+     "sha256": "6c8c9bc23dc02a5d12974de0f5746de1dec30c918f292059690ab3b00a9aed82"
+    },
+    {
+     "path": "Ego/Wheels/Wheel_Stiletto_Armor_Black.tscn",
+     "size": 445,
+     "sha256": "6c8c9bc23dc02a5d12974de0f5746de1dec30c918f292059690ab3b00a9aed82"
+    },
+    {
+     "path": "Ego/Wheels/Wheel_Stiletto_Dark.tscn",
+     "size": 445,
+     "sha256": "6c8c9bc23dc02a5d12974de0f5746de1dec30c918f292059690ab3b00a9aed82"
+    },
+    {
+     "path": "Ego/Wheels/Wheel_Stiletto_Refresh.tscn",
+     "size": 445,
+     "sha256": "6c8c9bc23dc02a5d12974de0f5746de1dec30c918f292059690ab3b00a9aed82"
+    },
+    {
+     "path": "Ego/Wheels/Wheel_Stiletto_Silver.tscn",
+     "size": 445,
+     "sha256": "6c8c9bc23dc02a5d12974de0f5746de1dec30c918f292059690ab3b00a9aed82"
+    },
+    {
+     "path": "Ego/Wheels/Wheel_Uberturbine.tscn",
+     "size": 445,
+     "sha256": "6c8c9bc23dc02a5d12974de0f5746de1dec30c918f292059690ab3b00a9aed82"
+    },
+    {
+     "path": "Ego/Wheels/Wheel_ZeroG.tscn",
+     "size": 445,
+     "sha256": "6c8c9bc23dc02a5d12974de0f5746de1dec30c918f292059690ab3b00a9aed82"
+    }
+   ],
+   "needs": [
+    "Ego/3/Chargeport.material",
+    "Ego/3/Headlights_Projection.material",
+    "Ego/3/Objects/Headlights_Projections.obj",
+    "Ego/3/Objects/Stoplights_Projections.obj",
+    "Ego/3/Stoplights_Projection.material",
+    "misc_geom/Plate_Viewport.tscn",
+    "mobile/materials/airflow.material",
+    "mobile/materials/defrost_front.material",
+    "mobile/materials/defrost_rear_3.material",
+    "mobile/scripts/Airflow.gd",
+    "mobile/scripts/DefrostFront.gd",
+    "mobile/scripts/DefrostRear.gd",
+    "mobile/scripts/Marker.gd",
+    "mobile/scripts/Vehicles/Model_3.gd",
+    "scripts/ChargePortLED.gd"
+   ],
+   "preview": {
+    "spin": [
+     {
+      "path": "models/harrier-gr7/preview/spin_00.jpg",
+      "size": 71141,
+      "sha256": "f5d06b496eb5bf7949abd9dc85d8641fa043f5cac24193e8aea17a871cac6f52"
+     },
+     {
+      "path": "models/harrier-gr7/preview/spin_01.jpg",
+      "size": 71141,
+      "sha256": "f5d06b496eb5bf7949abd9dc85d8641fa043f5cac24193e8aea17a871cac6f52"
+     },
+     {
+      "path": "models/harrier-gr7/preview/spin_02.jpg",
+      "size": 71141,
+      "sha256": "f5d06b496eb5bf7949abd9dc85d8641fa043f5cac24193e8aea17a871cac6f52"
+     },
+     {
+      "path": "models/harrier-gr7/preview/spin_03.jpg",
+      "size": 71141,
+      "sha256": "f5d06b496eb5bf7949abd9dc85d8641fa043f5cac24193e8aea17a871cac6f52"
+     },
+     {
+      "path": "models/harrier-gr7/preview/spin_04.jpg",
+      "size": 71141,
+      "sha256": "f5d06b496eb5bf7949abd9dc85d8641fa043f5cac24193e8aea17a871cac6f52"
+     },
+     {
+      "path": "models/harrier-gr7/preview/spin_05.jpg",
+      "size": 71141,
+      "sha256": "f5d06b496eb5bf7949abd9dc85d8641fa043f5cac24193e8aea17a871cac6f52"
+     },
+     {
+      "path": "models/harrier-gr7/preview/spin_06.jpg",
+      "size": 71141,
+      "sha256": "f5d06b496eb5bf7949abd9dc85d8641fa043f5cac24193e8aea17a871cac6f52"
+     },
+     {
+      "path": "models/harrier-gr7/preview/spin_07.jpg",
+      "size": 71141,
+      "sha256": "f5d06b496eb5bf7949abd9dc85d8641fa043f5cac24193e8aea17a871cac6f52"
+     },
+     {
+      "path": "models/harrier-gr7/preview/spin_08.jpg",
+      "size": 71141,
+      "sha256": "f5d06b496eb5bf7949abd9dc85d8641fa043f5cac24193e8aea17a871cac6f52"
+     },
+     {
+      "path": "models/harrier-gr7/preview/spin_09.jpg",
+      "size": 71141,
+      "sha256": "f5d06b496eb5bf7949abd9dc85d8641fa043f5cac24193e8aea17a871cac6f52"
+     },
+     {
+      "path": "models/harrier-gr7/preview/spin_10.jpg",
+      "size": 71141,
+      "sha256": "f5d06b496eb5bf7949abd9dc85d8641fa043f5cac24193e8aea17a871cac6f52"
+     },
+     {
+      "path": "models/harrier-gr7/preview/spin_11.jpg",
+      "size": 71141,
+      "sha256": "f5d06b496eb5bf7949abd9dc85d8641fa043f5cac24193e8aea17a871cac6f52"
+     },
+     {
+      "path": "models/harrier-gr7/preview/spin_12.jpg",
+      "size": 71141,
+      "sha256": "f5d06b496eb5bf7949abd9dc85d8641fa043f5cac24193e8aea17a871cac6f52"
+     },
+     {
+      "path": "models/harrier-gr7/preview/spin_13.jpg",
+      "size": 71141,
+      "sha256": "f5d06b496eb5bf7949abd9dc85d8641fa043f5cac24193e8aea17a871cac6f52"
+     },
+     {
+      "path": "models/harrier-gr7/preview/spin_14.jpg",
+      "size": 71141,
+      "sha256": "f5d06b496eb5bf7949abd9dc85d8641fa043f5cac24193e8aea17a871cac6f52"
+     },
+     {
+      "path": "models/harrier-gr7/preview/spin_15.jpg",
+      "size": 71141,
+      "sha256": "f5d06b496eb5bf7949abd9dc85d8641fa043f5cac24193e8aea17a871cac6f52"
+     },
+     {
+      "path": "models/harrier-gr7/preview/spin_16.jpg",
+      "size": 71141,
+      "sha256": "f5d06b496eb5bf7949abd9dc85d8641fa043f5cac24193e8aea17a871cac6f52"
+     },
+     {
+      "path": "models/harrier-gr7/preview/spin_17.jpg",
+      "size": 71141,
+      "sha256": "f5d06b496eb5bf7949abd9dc85d8641fa043f5cac24193e8aea17a871cac6f52"
+     },
+     {
+      "path": "models/harrier-gr7/preview/spin_18.jpg",
+      "size": 71141,
+      "sha256": "f5d06b496eb5bf7949abd9dc85d8641fa043f5cac24193e8aea17a871cac6f52"
+     },
+     {
+      "path": "models/harrier-gr7/preview/spin_19.jpg",
+      "size": 71141,
+      "sha256": "f5d06b496eb5bf7949abd9dc85d8641fa043f5cac24193e8aea17a871cac6f52"
+     },
+     {
+      "path": "models/harrier-gr7/preview/spin_20.jpg",
+      "size": 71141,
+      "sha256": "f5d06b496eb5bf7949abd9dc85d8641fa043f5cac24193e8aea17a871cac6f52"
+     },
+     {
+      "path": "models/harrier-gr7/preview/spin_21.jpg",
+      "size": 71141,
+      "sha256": "f5d06b496eb5bf7949abd9dc85d8641fa043f5cac24193e8aea17a871cac6f52"
+     },
+     {
+      "path": "models/harrier-gr7/preview/spin_22.jpg",
+      "size": 71141,
+      "sha256": "f5d06b496eb5bf7949abd9dc85d8641fa043f5cac24193e8aea17a871cac6f52"
+     },
+     {
+      "path": "models/harrier-gr7/preview/spin_23.jpg",
+      "size": 71141,
+      "sha256": "f5d06b496eb5bf7949abd9dc85d8641fa043f5cac24193e8aea17a871cac6f52"
+     },
+     {
+      "path": "models/harrier-gr7/preview/spin_24.jpg",
+      "size": 71141,
+      "sha256": "f5d06b496eb5bf7949abd9dc85d8641fa043f5cac24193e8aea17a871cac6f52"
+     },
+     {
+      "path": "models/harrier-gr7/preview/spin_25.jpg",
+      "size": 71141,
+      "sha256": "f5d06b496eb5bf7949abd9dc85d8641fa043f5cac24193e8aea17a871cac6f52"
+     },
+     {
+      "path": "models/harrier-gr7/preview/spin_26.jpg",
+      "size": 71141,
+      "sha256": "f5d06b496eb5bf7949abd9dc85d8641fa043f5cac24193e8aea17a871cac6f52"
+     },
+     {
+      "path": "models/harrier-gr7/preview/spin_27.jpg",
+      "size": 71141,
+      "sha256": "f5d06b496eb5bf7949abd9dc85d8641fa043f5cac24193e8aea17a871cac6f52"
+     },
+     {
+      "path": "models/harrier-gr7/preview/spin_28.jpg",
+      "size": 71141,
+      "sha256": "f5d06b496eb5bf7949abd9dc85d8641fa043f5cac24193e8aea17a871cac6f52"
+     },
+     {
+      "path": "models/harrier-gr7/preview/spin_29.jpg",
+      "size": 71141,
+      "sha256": "f5d06b496eb5bf7949abd9dc85d8641fa043f5cac24193e8aea17a871cac6f52"
+     },
+     {
+      "path": "models/harrier-gr7/preview/spin_30.jpg",
+      "size": 71141,
+      "sha256": "f5d06b496eb5bf7949abd9dc85d8641fa043f5cac24193e8aea17a871cac6f52"
+     },
+     {
+      "path": "models/harrier-gr7/preview/spin_31.jpg",
+      "size": 71141,
+      "sha256": "f5d06b496eb5bf7949abd9dc85d8641fa043f5cac24193e8aea17a871cac6f52"
+     },
+     {
+      "path": "models/harrier-gr7/preview/spin_32.jpg",
+      "size": 71141,
+      "sha256": "f5d06b496eb5bf7949abd9dc85d8641fa043f5cac24193e8aea17a871cac6f52"
+     },
+     {
+      "path": "models/harrier-gr7/preview/spin_33.jpg",
+      "size": 71141,
+      "sha256": "f5d06b496eb5bf7949abd9dc85d8641fa043f5cac24193e8aea17a871cac6f52"
+     },
+     {
+      "path": "models/harrier-gr7/preview/spin_34.jpg",
+      "size": 71141,
+      "sha256": "f5d06b496eb5bf7949abd9dc85d8641fa043f5cac24193e8aea17a871cac6f52"
+     },
+     {
+      "path": "models/harrier-gr7/preview/spin_35.jpg",
+      "size": 71141,
+      "sha256": "f5d06b496eb5bf7949abd9dc85d8641fa043f5cac24193e8aea17a871cac6f52"
+     },
+     {
+      "path": "models/harrier-gr7/preview/spin_36.jpg",
+      "size": 71387,
+      "sha256": "32222d11d6ea0ea91da3e0fe66f52039abc12467df550c57c2711efbfab0eca7"
+     },
+     {
+      "path": "models/harrier-gr7/preview/spin_37.jpg",
+      "size": 71387,
+      "sha256": "32222d11d6ea0ea91da3e0fe66f52039abc12467df550c57c2711efbfab0eca7"
+     },
+     {
+      "path": "models/harrier-gr7/preview/spin_38.jpg",
+      "size": 71387,
+      "sha256": "32222d11d6ea0ea91da3e0fe66f52039abc12467df550c57c2711efbfab0eca7"
+     },
+     {
+      "path": "models/harrier-gr7/preview/spin_39.jpg",
+      "size": 71387,
+      "sha256": "32222d11d6ea0ea91da3e0fe66f52039abc12467df550c57c2711efbfab0eca7"
+     },
+     {
+      "path": "models/harrier-gr7/preview/spin_40.jpg",
+      "size": 71387,
+      "sha256": "32222d11d6ea0ea91da3e0fe66f52039abc12467df550c57c2711efbfab0eca7"
+     },
+     {
+      "path": "models/harrier-gr7/preview/spin_41.jpg",
+      "size": 71387,
+      "sha256": "32222d11d6ea0ea91da3e0fe66f52039abc12467df550c57c2711efbfab0eca7"
+     },
+     {
+      "path": "models/harrier-gr7/preview/spin_42.jpg",
+      "size": 71387,
+      "sha256": "32222d11d6ea0ea91da3e0fe66f52039abc12467df550c57c2711efbfab0eca7"
+     },
+     {
+      "path": "models/harrier-gr7/preview/spin_43.jpg",
+      "size": 71387,
+      "sha256": "32222d11d6ea0ea91da3e0fe66f52039abc12467df550c57c2711efbfab0eca7"
+     },
+     {
+      "path": "models/harrier-gr7/preview/spin_44.jpg",
+      "size": 71387,
+      "sha256": "32222d11d6ea0ea91da3e0fe66f52039abc12467df550c57c2711efbfab0eca7"
+     },
+     {
+      "path": "models/harrier-gr7/preview/spin_45.jpg",
+      "size": 71387,
+      "sha256": "32222d11d6ea0ea91da3e0fe66f52039abc12467df550c57c2711efbfab0eca7"
+     },
+     {
+      "path": "models/harrier-gr7/preview/spin_46.jpg",
+      "size": 71387,
+      "sha256": "32222d11d6ea0ea91da3e0fe66f52039abc12467df550c57c2711efbfab0eca7"
+     },
+     {
+      "path": "models/harrier-gr7/preview/spin_47.jpg",
+      "size": 71387,
+      "sha256": "32222d11d6ea0ea91da3e0fe66f52039abc12467df550c57c2711efbfab0eca7"
+     },
+     {
+      "path": "models/harrier-gr7/preview/spin_48.jpg",
+      "size": 71387,
+      "sha256": "32222d11d6ea0ea91da3e0fe66f52039abc12467df550c57c2711efbfab0eca7"
+     },
+     {
+      "path": "models/harrier-gr7/preview/spin_49.jpg",
+      "size": 71387,
+      "sha256": "32222d11d6ea0ea91da3e0fe66f52039abc12467df550c57c2711efbfab0eca7"
+     },
+     {
+      "path": "models/harrier-gr7/preview/spin_50.jpg",
+      "size": 71387,
+      "sha256": "32222d11d6ea0ea91da3e0fe66f52039abc12467df550c57c2711efbfab0eca7"
+     },
+     {
+      "path": "models/harrier-gr7/preview/spin_51.jpg",
+      "size": 71387,
+      "sha256": "32222d11d6ea0ea91da3e0fe66f52039abc12467df550c57c2711efbfab0eca7"
+     },
+     {
+      "path": "models/harrier-gr7/preview/spin_52.jpg",
+      "size": 71387,
+      "sha256": "32222d11d6ea0ea91da3e0fe66f52039abc12467df550c57c2711efbfab0eca7"
+     },
+     {
+      "path": "models/harrier-gr7/preview/spin_53.jpg",
+      "size": 71387,
+      "sha256": "32222d11d6ea0ea91da3e0fe66f52039abc12467df550c57c2711efbfab0eca7"
+     },
+     {
+      "path": "models/harrier-gr7/preview/spin_54.jpg",
+      "size": 71387,
+      "sha256": "32222d11d6ea0ea91da3e0fe66f52039abc12467df550c57c2711efbfab0eca7"
+     },
+     {
+      "path": "models/harrier-gr7/preview/spin_55.jpg",
+      "size": 71387,
+      "sha256": "32222d11d6ea0ea91da3e0fe66f52039abc12467df550c57c2711efbfab0eca7"
+     },
+     {
+      "path": "models/harrier-gr7/preview/spin_56.jpg",
+      "size": 71387,
+      "sha256": "32222d11d6ea0ea91da3e0fe66f52039abc12467df550c57c2711efbfab0eca7"
+     },
+     {
+      "path": "models/harrier-gr7/preview/spin_57.jpg",
+      "size": 71387,
+      "sha256": "32222d11d6ea0ea91da3e0fe66f52039abc12467df550c57c2711efbfab0eca7"
+     },
+     {
+      "path": "models/harrier-gr7/preview/spin_58.jpg",
+      "size": 71387,
+      "sha256": "32222d11d6ea0ea91da3e0fe66f52039abc12467df550c57c2711efbfab0eca7"
+     },
+     {
+      "path": "models/harrier-gr7/preview/spin_59.jpg",
+      "size": 71387,
+      "sha256": "32222d11d6ea0ea91da3e0fe66f52039abc12467df550c57c2711efbfab0eca7"
+     },
+     {
+      "path": "models/harrier-gr7/preview/spin_60.jpg",
+      "size": 71387,
+      "sha256": "32222d11d6ea0ea91da3e0fe66f52039abc12467df550c57c2711efbfab0eca7"
+     },
+     {
+      "path": "models/harrier-gr7/preview/spin_61.jpg",
+      "size": 71387,
+      "sha256": "32222d11d6ea0ea91da3e0fe66f52039abc12467df550c57c2711efbfab0eca7"
+     },
+     {
+      "path": "models/harrier-gr7/preview/spin_62.jpg",
+      "size": 71387,
+      "sha256": "32222d11d6ea0ea91da3e0fe66f52039abc12467df550c57c2711efbfab0eca7"
+     },
+     {
+      "path": "models/harrier-gr7/preview/spin_63.jpg",
+      "size": 71387,
+      "sha256": "32222d11d6ea0ea91da3e0fe66f52039abc12467df550c57c2711efbfab0eca7"
+     },
+     {
+      "path": "models/harrier-gr7/preview/spin_64.jpg",
+      "size": 71387,
+      "sha256": "32222d11d6ea0ea91da3e0fe66f52039abc12467df550c57c2711efbfab0eca7"
+     },
+     {
+      "path": "models/harrier-gr7/preview/spin_65.jpg",
+      "size": 71387,
+      "sha256": "32222d11d6ea0ea91da3e0fe66f52039abc12467df550c57c2711efbfab0eca7"
+     },
+     {
+      "path": "models/harrier-gr7/preview/spin_66.jpg",
+      "size": 71387,
+      "sha256": "32222d11d6ea0ea91da3e0fe66f52039abc12467df550c57c2711efbfab0eca7"
+     },
+     {
+      "path": "models/harrier-gr7/preview/spin_67.jpg",
+      "size": 71387,
+      "sha256": "32222d11d6ea0ea91da3e0fe66f52039abc12467df550c57c2711efbfab0eca7"
+     },
+     {
+      "path": "models/harrier-gr7/preview/spin_68.jpg",
+      "size": 71387,
+      "sha256": "32222d11d6ea0ea91da3e0fe66f52039abc12467df550c57c2711efbfab0eca7"
+     },
+     {
+      "path": "models/harrier-gr7/preview/spin_69.jpg",
+      "size": 71387,
+      "sha256": "32222d11d6ea0ea91da3e0fe66f52039abc12467df550c57c2711efbfab0eca7"
+     },
+     {
+      "path": "models/harrier-gr7/preview/spin_70.jpg",
+      "size": 71387,
+      "sha256": "32222d11d6ea0ea91da3e0fe66f52039abc12467df550c57c2711efbfab0eca7"
+     },
+     {
+      "path": "models/harrier-gr7/preview/spin_71.jpg",
+      "size": 71387,
+      "sha256": "32222d11d6ea0ea91da3e0fe66f52039abc12467df550c57c2711efbfab0eca7"
+     }
+    ],
+    "shots": [
+     {
+      "title": "关闭状态",
+      "path": "models/harrier-gr7/preview/shot_closed.jpg",
+      "size": 71141,
+      "sha256": "f5d06b496eb5bf7949abd9dc85d8641fa043f5cac24193e8aea17a871cac6f52"
+     },
+     {
+      "title": "开门",
+      "path": "models/harrier-gr7/preview/shot_open.jpg",
+      "size": 31101,
+      "sha256": "0a1bcc6c67124890086d0b24fac156e6cdcf28197bb6f2e5ac6d6dc4a838fa8e"
+     },
+     {
+      "title": "俯视",
+      "path": "models/harrier-gr7/preview/shot_top.jpg",
+      "size": 22691,
+      "sha256": "a12740210a8e3cce6896150f6f00d11ed2fbeded53587f89096ab1295f74c356"
+     }
+    ]
+   },
+   "download_size": 13855017
+  },
+  {
+   "id": "roadster2",
+   "name": "Roadster 2 白色",
+   "version": "1.0",
+   "author": "asiphy007 (CC BY 4.0) / 3D 转换",
+   "description": "按抖音视频中的白色 Tesla Roadster 2 制作的 Model 3 (MCU2) 自车模型：白色车身、黑顶、五辐轮毂、前日行灯/大灯/转向灯与后刹车/倒车灯随车机信号点亮；车身为一体静态模型，无车门/前后备箱开合动画。未上车验证。",
+   "changes": "首版：由 CC BY 4.0 的 Roadster 2 3D 模型减面转制为 Godot 3.2.2 增量资源，按 ae86 场景节点结构接入车机信号，含 72 帧旋转预览与 8 张灯光/细节图。未上车验证。",
+   "requires": {
+    "cars": [
+     "MODEL_3"
+    ],
+    "base_sha256": [
+     "de19bdb307f9d75a5684745602d7da0356d2a789592e6d827d0462460f74bcce",
+     "a2581d407ed84973323ecd858d4871c890270b5e29cbd456a4a6959a6d94d6f7"
+    ]
+   },
+   "root": "models/roadster2/resources",
+   "pictures": "models/roadster2/preview",
+   "files": [
+    {
+     "path": ".import/Roadster2_BC.png-7a4e465de98e82266266b8d6f4cf0fdf.md5",
+     "size": 91,
+     "sha256": "1d38ca0066af3447e150d00db6a3dfab5cee82d98b3485f0e6c1a0d1b179f528"
+    },
+    {
+     "path": ".import/Roadster2_BC.png-7a4e465de98e82266266b8d6f4cf0fdf.stex",
+     "size": 2072997,
+     "sha256": "dfb3037dae0e844dff4da4d79699048f05295da99de15989c8b93245e791b4b7"
+    },
+    {
+     "path": ".import/shadow.png-d940922d47061679e10f3458bd79d78f.md5",
+     "size": 91,
+     "sha256": "e4617efaf3f75f141409e900aaed3f04e5a476336b0a7c8ed92d445c3cacb363"
+    },
+    {
+     "path": ".import/shadow.png-d940922d47061679e10f3458bd79d78f.stex",
+     "size": 5403,
+     "sha256": "55e09cc62844c97674e90a48635b7ba56d1b8e801f215d92b550f6f208784776"
+    },
+    {
+     "path": "Ego/3/Model_3.tscn",
+     "size": 36005,
+     "sha256": "9ba67991e31790a110f550e4122232ec22f3c78c308f5c1cd2f99eb5ceb57ead"
+    },
+    {
+     "path": "Ego/Roadster2/Brakes_F.tscn",
+     "size": 59,
+     "sha256": "dee19efc3507841d92d47e69bedbbcf2f8c9f576d9c0c3ef969cd586a8410978"
+    },
+    {
+     "path": "Ego/Roadster2/Brakes_R.tscn",
+     "size": 59,
+     "sha256": "7e49c6a5021cfc5f91a19fa2af84b92fe2c7eb9f516f0751c4cd7218c9239899"
+    },
+    {
+     "path": "Ego/Roadster2/Materials/RD_Body.tres",
+     "size": 272,
+     "sha256": "35d5b403f9763a1351c922460d9910a663bc49a7f8477b039a9094ceb3f97a6e"
+    },
+    {
+     "path": "Ego/Roadster2/Materials/RD_Ground.tres",
+     "size": 291,
+     "sha256": "685daebb12d4fdde439d93ea78cee9b50b23c4d2e39ad238883ffe73719e2a51"
+    },
+    {
+     "path": "Ego/Roadster2/Materials/RD_Hidden.tres",
+     "size": 139,
+     "sha256": "d9eae7b014aa62ab7a2c9c1d3afae5461a0466beee208533ad177794a321ad5b"
+    },
+    {
+     "path": "Ego/Roadster2/Materials/RD_Lamp_Amber.tres",
+     "size": 141,
+     "sha256": "373df6b98f8d0971b3a41ef6a463f60e3de5e4aebf57253fa80bdbac10b40ea6"
+    },
+    {
+     "path": "Ego/Roadster2/Materials/RD_Lamp_Blue.tres",
+     "size": 142,
+     "sha256": "caf61fd9989296967ef551c9e99f09ce31878ca620cbda38b1dba5bb47c7ec7b"
+    },
+    {
+     "path": "Ego/Roadster2/Materials/RD_Lamp_Red.tres",
+     "size": 145,
+     "sha256": "4789c85cff0169dd189a9183145b3b3272f857a00177b0894eaf329eae624d87"
+    },
+    {
+     "path": "Ego/Roadster2/Materials/RD_Lamp_White.tres",
+     "size": 141,
+     "sha256": "28551a2e8cc0499534423653128b1c7863222a49d82c2e71cf4be92cd77bd29b"
+    },
+    {
+     "path": "Ego/Roadster2/Materials/RD_Wheel.tres",
+     "size": 272,
+     "sha256": "35d5b403f9763a1351c922460d9910a663bc49a7f8477b039a9094ceb3f97a6e"
+    },
+    {
+     "path": "Ego/Roadster2/Materials/RD_Wheelwell.tres",
+     "size": 155,
+     "sha256": "9a6e0ccb15e897b7a89a1bb18fc781962b0447f3004c11f66bd4c571dacd71a1"
+    },
+    {
+     "path": "Ego/Roadster2/Meshes/RD_Body.tres",
+     "size": 4673412,
+     "sha256": "9d58e010b3d8a9eeccd88ac912ee04d366f20747c6964813bf5cb749e8e167cd"
+    },
+    {
+     "path": "Ego/Roadster2/Meshes/RD_BrakeAll.tres",
+     "size": 22385,
+     "sha256": "046ffcbead58e0211e57cd6c5080acb751203bb1d92dd2c24f1446637a6e7717"
+    },
+    {
+     "path": "Ego/Roadster2/Meshes/RD_BrakeC.tres",
+     "size": 7140,
+     "sha256": "7e20dca4e587b5e5fb7206c0a89957ef0485f2a444ac86fc98420a75f8684829"
+    },
+    {
+     "path": "Ego/Roadster2/Meshes/RD_BrakeL.tres",
+     "size": 6645,
+     "sha256": "6f5ff6e92c43cf6433beb5a4081cef60b7e4da1caf98caa35743b31a3cae4aa2"
+    },
+    {
+     "path": "Ego/Roadster2/Meshes/RD_BrakeR.tres",
+     "size": 7290,
+     "sha256": "06576887a66078d609e1bf0f33fbd4f8fffe49dfe79f7ff7d77d3657aa7a13a0"
+    },
+    {
+     "path": "Ego/Roadster2/Meshes/RD_DRL.tres",
+     "size": 5575,
+     "sha256": "ab421921a23ec5f43ef07632da4bed2a4a7a40b729e379a9c69d757094a7d6a0"
+    },
+    {
+     "path": "Ego/Roadster2/Meshes/RD_Empty.tres",
+     "size": 637,
+     "sha256": "839dc0693616776006155daca7d4d62a9b4aa7d245bd486bd70db5d784d40243"
+    },
+    {
+     "path": "Ego/Roadster2/Meshes/RD_Floor.tres",
+     "size": 814,
+     "sha256": "f3835e26fd8be0108c2625ac73945ad2ef39083b451430c497457406478d8655"
+    },
+    {
+     "path": "Ego/Roadster2/Meshes/RD_Headlights.tres",
+     "size": 3209,
+     "sha256": "0a47b531160cf843bf27ba425034fbb122e99a6c8179b229b2381e05a974de38"
+    },
+    {
+     "path": "Ego/Roadster2/Meshes/RD_ReverseL.tres",
+     "size": 2025,
+     "sha256": "1704439ac6ea2707dd7b05d944a46e687543356b15ea5727af2c99e8ff6f95e9"
+    },
+    {
+     "path": "Ego/Roadster2/Meshes/RD_ReverseR.tres",
+     "size": 2003,
+     "sha256": "367a236a406aa4b0b028ae211773d327e97f1667d57eea26ce343dce1ae3dd7e"
+    },
+    {
+     "path": "Ego/Roadster2/Meshes/RD_TurnFL.tres",
+     "size": 1420,
+     "sha256": "14645edc333ea4ae5e916a4c8a375b4df4eecebfc3823fcce8da4f6d1b0a6b72"
+    },
+    {
+     "path": "Ego/Roadster2/Meshes/RD_TurnFR.tres",
+     "size": 1383,
+     "sha256": "000033927acf56a41cdcd51f69fb7b34213cf48b6ded45eee2d37a786c6a47cb"
+    },
+    {
+     "path": "Ego/Roadster2/Meshes/RD_TurnRL.tres",
+     "size": 1603,
+     "sha256": "d7a56465562916425fb176d380a0a4657eedc69861e2f05d4b22d76ccb5e636e"
+    },
+    {
+     "path": "Ego/Roadster2/Meshes/RD_TurnRR.tres",
+     "size": 2106,
+     "sha256": "9415605a501fc4aedb34bd3fc5a9f1250609e346fa0c8d438921bca44362dca3"
+    },
+    {
+     "path": "Ego/Roadster2/Meshes/RD_Wheel.tres",
+     "size": 1005587,
+     "sha256": "361eee8d09283fb430fa2cd7fa0b2a072b251bb9ddd8a069f838fb960f5e7bf1"
+    },
+    {
+     "path": "Ego/Roadster2/RD_Wheel.tscn",
+     "size": 296,
+     "sha256": "8d0f3f44459430dd005e584a5095227ddbc1fac058f704a6b46ebd968969a4cd"
+    },
+    {
+     "path": "Ego/Roadster2/Textures/Roadster2_BC.png",
+     "size": 2429316,
+     "sha256": "bbeaaa92a2fb59358cc71a8271afd7e9f30202e9199e5e88a376348a6d0cd320"
+    },
+    {
+     "path": "Ego/Roadster2/Textures/Roadster2_BC.png.import",
+     "size": 687,
+     "sha256": "6c7e1c7dd5daf1b51f19e46c7ad973e6cf1c42d7f3c3d6c6c4a546bdc118444d"
+    },
+    {
+     "path": "Ego/Roadster2/Textures/shadow.png",
+     "size": 5295,
+     "sha256": "af5d8906214a33abdb6c5a18a9e32c945c37ae526b637403a56375ac2ff56b9e"
+    },
+    {
+     "path": "Ego/Roadster2/Textures/shadow.png.import",
+     "size": 669,
+     "sha256": "927bc71c306a8870b7351b826c83fbb47777c22b7fbc1b3159f91a5d6235f40c"
+    },
+    {
+     "path": "Ego/Wheels/Wheel_Pinwheel.tscn",
+     "size": 302,
+     "sha256": "d436b143811b086ab2eb61985d0eda99f0cdaef682a71c2fddc9fc73e496ba4e"
+    }
+   ],
+   "needs": [
+    "Ego/3/Chargeport.material",
+    "Ego/3/Headlights_Projection.material",
+    "Ego/3/Objects/Headlights_Projections.obj",
+    "Ego/3/Objects/Stoplights_Projections.obj",
+    "Ego/3/Stoplights_Projection.material",
+    "misc_geom/Plate_Viewport.tscn",
+    "mobile/materials/airflow.material",
+    "mobile/materials/defrost_front.material",
+    "mobile/materials/defrost_rear_3.material",
+    "mobile/scripts/Airflow.gd",
+    "mobile/scripts/DefrostFront.gd",
+    "mobile/scripts/DefrostRear.gd",
+    "mobile/scripts/Marker.gd",
+    "mobile/scripts/Vehicles/Model_3.gd",
+    "scripts/ChargePortLED.gd"
+   ],
+   "preview": {
+    "spin": [
+     {
+      "path": "models/roadster2/preview/spin_00.jpg",
+      "size": 43659,
+      "sha256": "de42f1a324324eeca164b6e5779945649e21ac766dd4d9458591a46ec4fe21d5"
+     },
+     {
+      "path": "models/roadster2/preview/spin_01.jpg",
+      "size": 45166,
+      "sha256": "3309f62de243cd7f28bbd6e3d9d4f027c4fd3c2329e1e077daceb2f924c66baa"
+     },
+     {
+      "path": "models/roadster2/preview/spin_02.jpg",
+      "size": 46224,
+      "sha256": "d3f8f671f1432783cf5b5f25f9508cd9561400dfbd3482dc7bfbd3b4db111d8b"
+     },
+     {
+      "path": "models/roadster2/preview/spin_03.jpg",
+      "size": 46938,
+      "sha256": "47fdc47db904572e2fe6506593c1659400e4c8ce2290db3631602e230a3369e6"
+     },
+     {
+      "path": "models/roadster2/preview/spin_04.jpg",
+      "size": 47655,
+      "sha256": "3a39c977d367686ed47298b4db6c390345e9710e09ce66f6ec30c757d8f436e3"
+     },
+     {
+      "path": "models/roadster2/preview/spin_05.jpg",
+      "size": 47770,
+      "sha256": "f1f59cd5567f928967726061a5c9404f484bc063972767ab2ddfae972026ee65"
+     },
+     {
+      "path": "models/roadster2/preview/spin_06.jpg",
+      "size": 48144,
+      "sha256": "074a60ba44d055b40cbc129ce4bfee429eb9a45141042a395e97236d47b2f6ae"
+     },
+     {
+      "path": "models/roadster2/preview/spin_07.jpg",
+      "size": 48166,
+      "sha256": "a57becae5485d77367e23fa8c774707d4ee0d6c66352d60ed01a4d6580b960aa"
+     },
+     {
+      "path": "models/roadster2/preview/spin_08.jpg",
+      "size": 47823,
+      "sha256": "3bea3d7a03e60b217beb03742dc21bbfa075bd0ddc7c53fc3904431b972032b3"
+     },
+     {
+      "path": "models/roadster2/preview/spin_09.jpg",
+      "size": 47507,
+      "sha256": "c17c2e974ae4fcd90534326e2f9124e72667b7fcfbf7aee682516313fc84f824"
+     },
+     {
+      "path": "models/roadster2/preview/spin_10.jpg",
+      "size": 47133,
+      "sha256": "526ded99c24b912a0c9a1a5729ba029b6f7ad17cc5cd16c804dea7e4db889c9c"
+     },
+     {
+      "path": "models/roadster2/preview/spin_11.jpg",
+      "size": 46958,
+      "sha256": "ec6b8851c3616941c98ce7765cd137a4d127048dedeb46ae2bc2b61fd7a0ca7c"
+     },
+     {
+      "path": "models/roadster2/preview/spin_12.jpg",
+      "size": 46970,
+      "sha256": "3cb891a43d3e346af6ed11d3bbb425899646107c88eda3671645228a64b761d0"
+     },
+     {
+      "path": "models/roadster2/preview/spin_13.jpg",
+      "size": 46765,
+      "sha256": "a45edcc0df45a41dbd95171850b4b4a68b5376d5295a77b5f4a573478a91c820"
+     },
+     {
+      "path": "models/roadster2/preview/spin_14.jpg",
+      "size": 46620,
+      "sha256": "e808c820e8def5ccc31d03dd447d90206c1a2785cea889bf42e4a7caf2bd340e"
+     },
+     {
+      "path": "models/roadster2/preview/spin_15.jpg",
+      "size": 46535,
+      "sha256": "f57fc55b931d13f79747bcec7fabcf774e663cd8ea390b56c57f6867a5360893"
+     },
+     {
+      "path": "models/roadster2/preview/spin_16.jpg",
+      "size": 46993,
+      "sha256": "abf70d3f093839aa1a3f00aedd4dc955b9fdb8529b7831bc03c793e3e60158c9"
+     },
+     {
+      "path": "models/roadster2/preview/spin_17.jpg",
+      "size": 46964,
+      "sha256": "3654ba92ef2114c1a84c15c963fa5582a3c63818e98335cd5f0d45bbded70fae"
+     },
+     {
+      "path": "models/roadster2/preview/spin_18.jpg",
+      "size": 46886,
+      "sha256": "b21b2e6b33786a6dd76314039324bcb3b1ad63fc549b13016d3ca338ab3b0d56"
+     },
+     {
+      "path": "models/roadster2/preview/spin_19.jpg",
+      "size": 46236,
+      "sha256": "453d887d192b850da1db4d1acc679265f29157b381c522f0e8e5bbe2a43b3e4a"
+     },
+     {
+      "path": "models/roadster2/preview/spin_20.jpg",
+      "size": 45346,
+      "sha256": "e3ead9f982d67b483f34eeaaea5bb0723fe0cbf9c153a930e19883153d273ae5"
+     },
+     {
+      "path": "models/roadster2/preview/spin_21.jpg",
+      "size": 44240,
+      "sha256": "26f085564439c074dd490e31e0879ae097bc8faef3f328d472a652b8b227f960"
+     },
+     {
+      "path": "models/roadster2/preview/spin_22.jpg",
+      "size": 42794,
+      "sha256": "d00a9937300baea714f780c536525e4e95b66255cffc394f11660ea5cb7cc6f9"
+     },
+     {
+      "path": "models/roadster2/preview/spin_23.jpg",
+      "size": 41478,
+      "sha256": "e591d66b489ec28f51e4db76e94528a6f49ee3dd630e8c31083f886f8d8e4f55"
+     },
+     {
+      "path": "models/roadster2/preview/spin_24.jpg",
+      "size": 39793,
+      "sha256": "db8a5f8960918d1cf73c591807af4e273fd94ee1c4372eb4b85f10fde712b295"
+     },
+     {
+      "path": "models/roadster2/preview/spin_25.jpg",
+      "size": 37195,
+      "sha256": "1d449a21f4649d0cd9d6780fea9f9f2b3d60c551e7c9dcf110eff9e851414a21"
+     },
+     {
+      "path": "models/roadster2/preview/spin_26.jpg",
+      "size": 34279,
+      "sha256": "d4dec8d8a43c55e4c1e3515a027d418636f9197ad827cd155bd9b48b220dd345"
+     },
+     {
+      "path": "models/roadster2/preview/spin_27.jpg",
+      "size": 31983,
+      "sha256": "2febb137bccc03edc6525da139594ef40127381c530b88043682462a3f3904db"
+     },
+     {
+      "path": "models/roadster2/preview/spin_28.jpg",
+      "size": 30668,
+      "sha256": "da6e340fc9e4cf058f7b92cebf1cca8495bef12b626d8ffe920f8936db79371c"
+     },
+     {
+      "path": "models/roadster2/preview/spin_29.jpg",
+      "size": 30209,
+      "sha256": "61620a216ff6fe7b81bf0c0776b7553c75cdec9e4cf044d1bb7fff3766afd926"
+     },
+     {
+      "path": "models/roadster2/preview/spin_30.jpg",
+      "size": 31961,
+      "sha256": "82249a86c3473b5c6a74496ba1caa63d0feaa5870b53d583efd4898b745e42af"
+     },
+     {
+      "path": "models/roadster2/preview/spin_31.jpg",
+      "size": 34293,
+      "sha256": "b959c4e275867ba1d1741e6f09dc54c03f23d7d71929111a6201f224e30db87e"
+     },
+     {
+      "path": "models/roadster2/preview/spin_32.jpg",
+      "size": 36860,
+      "sha256": "82d2e1702388d79e742eb390f1ae8403d322ecc9914ab5c3e3a9e70d04e1ee20"
+     },
+     {
+      "path": "models/roadster2/preview/spin_33.jpg",
+      "size": 39398,
+      "sha256": "83f1a4221e23a0fbbdcacb63a1f35eac2517fe6cf976b6cbac7291149fc982e4"
+     },
+     {
+      "path": "models/roadster2/preview/spin_34.jpg",
+      "size": 41307,
+      "sha256": "8cac050dcc6eeff067ba4d9b82c800568721b45b4a1b98e869fc64e796a3d6a6"
+     },
+     {
+      "path": "models/roadster2/preview/spin_35.jpg",
+      "size": 43124,
+      "sha256": "3b56368f02d71832a30413626185f7cf1ce46ed1c680b53ebfe18ce7c3306c07"
+     },
+     {
+      "path": "models/roadster2/preview/spin_36.jpg",
+      "size": 44486,
+      "sha256": "73c9c0c545669a14d20dd8a94ac97eae66e9c892e6abcb41ec09099ffb9898a6"
+     },
+     {
+      "path": "models/roadster2/preview/spin_37.jpg",
+      "size": 45779,
+      "sha256": "c29489c19f2fb101605397c13258fad9d5b97796461d6b4c5852befdaa25fda0"
+     },
+     {
+      "path": "models/roadster2/preview/spin_38.jpg",
+      "size": 46812,
+      "sha256": "95af271e17367b89d726c1de628acc05024be5397f37819ff1c5e548cda8b8ab"
+     },
+     {
+      "path": "models/roadster2/preview/spin_39.jpg",
+      "size": 47270,
+      "sha256": "8c1110fccd133a8eb65d77584a6f4318ef776e493b587a6eb67f023a4fba8b58"
+     },
+     {
+      "path": "models/roadster2/preview/spin_40.jpg",
+      "size": 47492,
+      "sha256": "ba53591c7c55d89f52a6457cc0126e58896ba66b9eca38e910febf9be4d91fdb"
+     },
+     {
+      "path": "models/roadster2/preview/spin_41.jpg",
+      "size": 47277,
+      "sha256": "70fb0406ab7874f1e4dbb3ec63539ea01693ef9ff7c5a07b5910255abbc25a92"
+     },
+     {
+      "path": "models/roadster2/preview/spin_42.jpg",
+      "size": 47151,
+      "sha256": "332c7bb7ee02e32c409d6c04e7e931e2aacc0e7b0e81a80446d68929c29f4898"
+     },
+     {
+      "path": "models/roadster2/preview/spin_43.jpg",
+      "size": 46677,
+      "sha256": "3383698d0adce746c83f6f906921ebbf61ce1c6456a6965f449b058f95c98c10"
+     },
+     {
+      "path": "models/roadster2/preview/spin_44.jpg",
+      "size": 47123,
+      "sha256": "0b86482c60508c86f0814655f179ea17211ca30a067f5eba511e9321c262ab5a"
+     },
+     {
+      "path": "models/roadster2/preview/spin_45.jpg",
+      "size": 47278,
+      "sha256": "c5d09ed882f8c7f5b85dd12642a4ef6bf0df71f3c13c1cd3ea338fba0fb310aa"
+     },
+     {
+      "path": "models/roadster2/preview/spin_46.jpg",
+      "size": 47296,
+      "sha256": "e62070cec49c4e2de35bbadc52f0efe29102fe1d309e36010f8b1ae0b78d67fe"
+     },
+     {
+      "path": "models/roadster2/preview/spin_47.jpg",
+      "size": 47304,
+      "sha256": "adacdd7dfbc3afdbc46eccb0a7a93af9035a32d9e475785ed2979da9bad80846"
+     },
+     {
+      "path": "models/roadster2/preview/spin_48.jpg",
+      "size": 47511,
+      "sha256": "2ad0890ee70b3324a4542efa9feeb3e5062d7d3c507d0edeff987157aa7b0f02"
+     },
+     {
+      "path": "models/roadster2/preview/spin_49.jpg",
+      "size": 48145,
+      "sha256": "f3808812383e5a8386516c759466a9a5098df235a1574dab078ebea907d60b34"
+     },
+     {
+      "path": "models/roadster2/preview/spin_50.jpg",
+      "size": 48355,
+      "sha256": "02148c247045ff272ae2dd4377679392426796adead4ccf5dc95d6d36cf90e46"
+     },
+     {
+      "path": "models/roadster2/preview/spin_51.jpg",
+      "size": 48443,
+      "sha256": "f329abe6a2866b94c9cdc4b4c5dd998fa292c0b0a087d99667a06730997d4196"
+     },
+     {
+      "path": "models/roadster2/preview/spin_52.jpg",
+      "size": 48383,
+      "sha256": "eb59d47c066fd80b712498b7bff16726988731e06ae70025ed188864defea78f"
+     },
+     {
+      "path": "models/roadster2/preview/spin_53.jpg",
+      "size": 48192,
+      "sha256": "92259027a18a077a49998dcbd15f3bddf295c484e93eaec829f24947b2ff7c9d"
+     },
+     {
+      "path": "models/roadster2/preview/spin_54.jpg",
+      "size": 47513,
+      "sha256": "96968820f0c7d6a1d1eaab4b14fa713f0be9cc9358d44a298ec37dcf97681acd"
+     },
+     {
+      "path": "models/roadster2/preview/spin_55.jpg",
+      "size": 47035,
+      "sha256": "6594860c2e8a680ca09d55376dcf10e9bb4a10dbed5b192a9bb258193ea1e825"
+     },
+     {
+      "path": "models/roadster2/preview/spin_56.jpg",
+      "size": 45857,
+      "sha256": "621fed37fb4df3b45fd460bb4b17ca1f1e70b9e1deef7e1cab6fbe153489e0c3"
+     },
+     {
+      "path": "models/roadster2/preview/spin_57.jpg",
+      "size": 44664,
+      "sha256": "90aab0f8230a997ce3958c44045a86888aa9522f94f0b37e399b04c1775936c1"
+     },
+     {
+      "path": "models/roadster2/preview/spin_58.jpg",
+      "size": 42835,
+      "sha256": "885b7dec014c7d5158ece2d9064acddadef45780aee50373ce3698b7f067abdd"
+     },
+     {
+      "path": "models/roadster2/preview/spin_59.jpg",
+      "size": 41001,
+      "sha256": "8c6d3b89f47a6697e0e7c9896cf6ab0020f25eafdc26c6b31b34d5b79014bf1d"
+     },
+     {
+      "path": "models/roadster2/preview/spin_60.jpg",
+      "size": 39012,
+      "sha256": "38cab6a08526d7f75a6017724c14fa166f171bdf7574e8ce04ecf5dfdb0442e8"
+     },
+     {
+      "path": "models/roadster2/preview/spin_61.jpg",
+      "size": 36501,
+      "sha256": "5312eb15975a6837985a35bce6ad89c0208df5fc01657dcdcddb7a0b578ecdf3"
+     },
+     {
+      "path": "models/roadster2/preview/spin_62.jpg",
+      "size": 33508,
+      "sha256": "c9de7cb96372a36ccafc422486020da2aca9fbc5cad4391929d33a4e9e9db2ea"
+     },
+     {
+      "path": "models/roadster2/preview/spin_63.jpg",
+      "size": 31208,
+      "sha256": "1ff05dc20ed7f157015db283f3e79f29b6feba228259869520f2602676ee61ed"
+     },
+     {
+      "path": "models/roadster2/preview/spin_64.jpg",
+      "size": 30327,
+      "sha256": "650271b0e62b03252b6c1dd6c99eba181f6530fd4e9c26a9f47574703dd9f596"
+     },
+     {
+      "path": "models/roadster2/preview/spin_65.jpg",
+      "size": 30567,
+      "sha256": "64669f2d2f6b840a24c0a2dc3d8e4194401005e852453ee144ebbde977e2fdd7"
+     },
+     {
+      "path": "models/roadster2/preview/spin_66.jpg",
+      "size": 31382,
+      "sha256": "ce73821900612c567e230364ca2637c9a3c7cac12706acbce62d4bbdb0bd5cfa"
+     },
+     {
+      "path": "models/roadster2/preview/spin_67.jpg",
+      "size": 33077,
+      "sha256": "9db1a0c2d0c2b39c0815d3a41a83b2c7ab80de8108039b1a48dfd9d911b4b33e"
+     },
+     {
+      "path": "models/roadster2/preview/spin_68.jpg",
+      "size": 35706,
+      "sha256": "bf1ca3a3577d755440bd4dfdcbf00a59069475c05add997444e80a4972f2ca20"
+     },
+     {
+      "path": "models/roadster2/preview/spin_69.jpg",
+      "size": 38323,
+      "sha256": "832a1c98765f846bf9c00c7b7d1bcdc039d98b17c9d296dbc3dc1b715a3ecced"
+     },
+     {
+      "path": "models/roadster2/preview/spin_70.jpg",
+      "size": 40331,
+      "sha256": "a80e555368493a32ffe522703cc4e9d03825f1a80d3c3f49f83fb4b03b41577f"
+     },
+     {
+      "path": "models/roadster2/preview/spin_71.jpg",
+      "size": 42157,
+      "sha256": "a599c619fd87da49c90df1edcd2c746ef69cd7b39e127f6ec245b81372522d83"
+     }
+    ],
+    "shots": [
+     {
+      "title": "大灯",
+      "path": "models/roadster2/preview/shot_lights.jpg",
+      "size": 22749,
+      "sha256": "f7e6a14fa3d9632a7e5d7184523f272fae826a4c5196d9485918e0bec1619749"
+     },
+     {
+      "title": "刹车",
+      "path": "models/roadster2/preview/shot_brake.jpg",
+      "size": 22142,
+      "sha256": "5f72112d8fc973dcacbd698d6eab29c5421759201d5b603831be7dd6adee4e35"
+     },
+     {
+      "title": "转向",
+      "path": "models/roadster2/preview/shot_turn.jpg",
+      "size": 22557,
+      "sha256": "b5e8791a26c49f02051216ce520ac9e6da0f6989a0493385685ed92c6c3c6844"
+     },
+     {
+      "title": "倒车",
+      "path": "models/roadster2/preview/shot_reverse.jpg",
+      "size": 21942,
+      "sha256": "745392d371d20e521be59e9d978b2190d04630bc13fe7c1becb68ed42071c5fb"
+     },
+     {
+      "title": "关闭状态",
+      "path": "models/roadster2/preview/shot_closed.jpg",
+      "size": 22435,
+      "sha256": "dd8b32fab8cd23d2efb04b6bf324a485271c77cb19cdd7f8d0266fd1f79d9862"
+     },
+     {
+      "title": "侧面",
+      "path": "models/roadster2/preview/shot_side.jpg",
+      "size": 25799,
+      "sha256": "be52440510855512ce2053c63c175655e292091fcb301254b049e0c58b185502"
+     },
+     {
+      "title": "俯视",
+      "path": "models/roadster2/preview/shot_top.jpg",
+      "size": 17113,
+      "sha256": "7733f520ffaa8fa925e27a1da58a7fb34e28b4fa86068c2aa40e4fef0acb9b85"
+     },
+     {
+      "title": "车轮",
+      "path": "models/roadster2/preview/shot_wheel.jpg",
+      "size": 45822,
+      "sha256": "1d733b7074ab19233609de688468d46417f38c859ea7e2ae21ec57cab9e98cc6"
+     }
+    ]
+   },
+   "download_size": 8464332
+  }
+ ]
+}
