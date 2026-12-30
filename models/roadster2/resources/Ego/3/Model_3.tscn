@@ -554,7 +554,7 @@ visible = false
 mesh = ExtResource( 33 )
 
 [node name="Door_LF_Spatial" type="Spatial" parent="."]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.92500, 0.80000, -0.90191 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.96500, 0.78000, -0.89387 )
 
 [node name="Door_LF_Mirror_Spatial" type="Spatial" parent="Door_LF_Spatial"]
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.09372, 0.43595, -0.08436 )
@@ -576,7 +576,7 @@ transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.78549, 0.85942, 0.20648 )
 mesh = ExtResource( 36 )
 
 [node name="Door_RF_Spatial" type="Spatial" parent="."]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.92500, 0.80000, 0.90191 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.96500, 0.78000, 0.89387 )
 
 [node name="Door_RF_Mirror_Spatial" type="Spatial" parent="Door_RF_Spatial"]
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.09372, 0.43595, 0.08436 )
@@ -626,7 +626,7 @@ transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.09667, 0.82944, -0.19272 )
 mesh = ExtResource( 43 )
 
 [node name="Hood_Spatial" type="Spatial" parent="."]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.94000, 0.84953, 0.00000 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 1.00000, 0.72480, 0.00000 )
 
 [node name="Hood" type="Spatial" parent="Hood_Spatial"]
 
@@ -642,7 +642,7 @@ transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.45, -0.25, 0 )
 shape = SubResource( 1 )
 
 [node name="Charge_Cap_Spatial" type="Spatial" parent="."]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.58000, 0.80000, -0.92500 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.60000, 0.76000, -0.90000 )
 
 [node name="Charge_Cap" type="MeshInstance" parent="Charge_Cap_Spatial"]
 visible = false
@@ -657,7 +657,7 @@ mesh = ExtResource( 45 )
 mesh = ExtResource( 18 )
 
 [node name="Trunk_Spatial" type="Spatial" parent="Trunk_Bracket_Main_Spatial"]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.14000, 0.98531, 0.00000 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.16000, 0.95056, 0.00000 )
 
 [node name="Fog_Lights_Rear_Left_GLOBAL" type="MeshInstance" parent="Trunk_Bracket_Main_Spatial/Trunk_Spatial"]
 visible = false
@@ -774,7 +774,7 @@ anims/Main = SubResource( 14 )
 anims/Main = SubResource( 15 )
 
 [node name="FrontMarker" type="Position3D" parent="."]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 1.98000, 0.00000, 0.00000 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 2.00000, 0.00000, 0.00000 )
 visible = false
 
 [node name="RearMarker" type="Position3D" parent="."]
@@ -782,23 +782,23 @@ transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -2.02000, 0.00000, 0.00000 )
 visible = false
 
 [node name="FrontLeftMarker" type="Position3D" parent="."]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 1.82000, 0.00000, -0.90000 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 1.84000, 0.00000, -0.86000 )
 visible = false
 
 [node name="FrontRightMarker" type="Position3D" parent="."]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 1.82000, 0.00000, 0.90000 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 1.84000, 0.00000, 0.86000 )
 visible = false
 
 [node name="RearLeftMarker" type="Position3D" parent="."]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.86000, 0.00000, -0.82000 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.88000, 0.00000, -0.82000 )
 visible = false
 
 [node name="RearRightMarker" type="Position3D" parent="."]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.86000, 0.00000, 0.82000 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.88000, 0.00000, 0.82000 )
 visible = false
 
 [node name="RearAxleCenter" type="Position3D" parent="."]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.41000, 0.34500, 0.00000 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.41000, 0.33000, 0.00000 )
 visible = false
 
 [node name="LeftMarker" type="Position3D" parent="."]
@@ -826,28 +826,28 @@ material = ExtResource( 2 )
 script = ExtResource( 3 )
 
 [node name="Wheel_LF_Spatial" type="Spatial" parent="Spatials"]
-transform = Transform( -1, 0, 0, 0, 1, 0, 0, 0, -1, 1.45000, 0.34500, -0.78000 )
+transform = Transform( -1, 0, 0, 0, 1, 0, 0, 0, -1, 1.45000, 0.33000, -0.78000 )
 
 [node name="Brakes_LF_Spatial" type="Spatial" parent="Spatials"]
-transform = Transform( -1, 0, 0, 0, 1, 0, 0, 0, -1, 1.45000, 0.34500, -0.78000 )
+transform = Transform( -1, 0, 0, 0, 1, 0, 0, 0, -1, 1.45000, 0.33000, -0.78000 )
 
 [node name="Wheel_LR_Spatial" type="Spatial" parent="Spatials"]
-transform = Transform( -1, 0, 0, 0, 1, 0, 0, 0, -1, -1.41000, 0.34500, -0.78000 )
+transform = Transform( -1, 0, 0, 0, 1, 0, 0, 0, -1, -1.41000, 0.33000, -0.78000 )
 
 [node name="Brakes_LR_Spatial" type="Spatial" parent="Spatials"]
-transform = Transform( -1, 0, 0, 0, 1, 0, 0, 0, -1, -1.41000, 0.34500, -0.78000 )
+transform = Transform( -1, 0, 0, 0, 1, 0, 0, 0, -1, -1.41000, 0.33000, -0.78000 )
 
 [node name="Wheel_RF_Spatial" type="Spatial" parent="Spatials"]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 1.45000, 0.34500, 0.78000 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 1.45000, 0.33000, 0.78000 )
 
 [node name="Brakes_RF_Spatial" type="Spatial" parent="Spatials"]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 1.45000, 0.34500, 0.78000 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 1.45000, 0.33000, 0.78000 )
 
 [node name="Wheel_RR_Spatial" type="Spatial" parent="Spatials"]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.41000, 0.34500, 0.78000 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.41000, 0.33000, 0.78000 )
 
 [node name="Brakes_RR_Spatial" type="Spatial" parent="Spatials"]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.41000, 0.34500, 0.78000 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.41000, 0.33000, 0.78000 )
 
 [node name="Defrost_Front" type="MeshInstance" parent="Spatials"]
 visible = false
@@ -862,15 +862,15 @@ mesh = ExtResource( 18 )
 material/0 = ExtResource( 6 )
 
 [node name="ChargePort" type="Spatial" parent="Spatials"]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.58000, 0.80000, -0.92500 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.60000, 0.76000, -0.90000 )
 
 [node name="ChargerOrigin" type="Spatial" parent="Spatials"]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.58000, 0.80000, -0.92500 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.60000, 0.76000, -0.90000 )
 
 [node name="Tween" type="Tween" parent="Spatials"]
 
 [node name="Dashboard" type="Spatial" parent="Spatials"]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.55000, 1.00000, 0.00000 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.55000, 0.95000, 0.00000 )
 script = ExtResource( 4 )
 marker_name = "dashboard"
 
@@ -900,31 +900,31 @@ script = ExtResource( 4 )
 marker_name = "seatRow2M"
 
 [node name="FrunkMarker" type="Spatial" parent="Spatials"]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 1.25000, 0.82000, 0.00000 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 1.25000, 0.74000, 0.00000 )
 script = ExtResource( 4 )
 marker_name = "frunk"
 
 [node name="TrunkMarker" type="Spatial" parent="Spatials"]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.50000, 0.96000, 0.00000 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.50000, 0.86000, 0.00000 )
 script = ExtResource( 4 )
 marker_name = "trunk"
 
 [node name="ChargePortMarker" type="Spatial" parent="Spatials"]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.58000, 0.80000, -0.92500 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.60000, 0.76000, -0.90000 )
 script = ExtResource( 4 )
 marker_name = "chargePort"
 
 [node name="Chargeport_Marker" type="Spatial" parent="."]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.58000, 0.80000, -0.92500 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.60000, 0.76000, -0.90000 )
 
 [node name="Chargeport_Static_Collision_Area" type="Area" parent="."]
 
 [node name="CollisionShape" type="CollisionShape" parent="Chargeport_Static_Collision_Area"]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.58000, 0.80000, -0.92500 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.60000, 0.76000, -0.90000 )
 shape = SubResource( 1 )
 
 [node name="Lock_Marker" type="Spatial" parent="."]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00000, 1.25000, 0.00000 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00000, 1.15000, 0.00000 )
 
 [node name="Plate_Viewport" parent="." instance=ExtResource( 9 )]
 
