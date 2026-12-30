@@ -1,4 +1,4 @@
-[gd_scene load_steps=68 format=2]
+[gd_scene load_steps=76 format=2]
 [ext_resource path="res://mobile/scripts/Vehicles/Model_3.gd" type="Script" id=1]
 [ext_resource path="res://mobile/materials/airflow.material" type="Material" id=2]
 [ext_resource path="res://mobile/scripts/Airflow.gd" type="Script" id=3]
@@ -14,8 +14,8 @@
 [ext_resource path="res://Ego/3/Objects/Stoplights_Projections.obj" type="ArrayMesh" id=13]
 [ext_resource path="res://Ego/3/Headlights_Projection.material" type="Material" id=14]
 [ext_resource path="res://Ego/3/Stoplights_Projection.material" type="Material" id=15]
-[ext_resource path="res://Ego/Roadster2/Brakes_F.tscn" type="PackedScene" id=16]
-[ext_resource path="res://Ego/Roadster2/Brakes_R.tscn" type="PackedScene" id=17]
+[ext_resource path="res://Ego/Roadster2/Brakes_FL.tscn" type="PackedScene" id=16]
+[ext_resource path="res://Ego/Roadster2/Brakes_FR.tscn" type="PackedScene" id=17]
 [ext_resource path="res://Ego/Roadster2/Meshes/RD_Empty.tres" type="ArrayMesh" id=18]
 [ext_resource path="res://Ego/Roadster2/Meshes/RD_Body.tres" type="ArrayMesh" id=19]
 [ext_resource path="res://Ego/Roadster2/Meshes/RD_DRL.tres" type="ArrayMesh" id=20]
@@ -23,7 +23,7 @@
 [ext_resource path="res://Ego/Roadster2/Meshes/RD_Headlights.tres" type="ArrayMesh" id=22]
 [ext_resource path="res://Ego/Roadster2/Meshes/RD_TurnFL.tres" type="ArrayMesh" id=23]
 [ext_resource path="res://Ego/Roadster2/Meshes/RD_TurnFR.tres" type="ArrayMesh" id=24]
-[ext_resource path="res://Ego/Roadster2/Meshes/RD_DRL.tres" type="ArrayMesh" id=25]
+[ext_resource path="res://Ego/Roadster2/Meshes/RD_Empty.tres" type="ArrayMesh" id=25]
 [ext_resource path="res://Ego/Roadster2/Meshes/RD_BrakeC.tres" type="ArrayMesh" id=26]
 [ext_resource path="res://Ego/Roadster2/Meshes/RD_BrakeL.tres" type="ArrayMesh" id=27]
 [ext_resource path="res://Ego/Roadster2/Meshes/RD_BrakeR.tres" type="ArrayMesh" id=28]
@@ -31,26 +31,35 @@
 [ext_resource path="res://Ego/Roadster2/Meshes/RD_TurnRL.tres" type="ArrayMesh" id=30]
 [ext_resource path="res://Ego/Roadster2/Meshes/RD_TurnRR.tres" type="ArrayMesh" id=31]
 [ext_resource path="res://Ego/Roadster2/Meshes/RD_Empty.tres" type="ArrayMesh" id=32]
-[ext_resource path="res://Ego/Roadster2/Meshes/RD_BrakeAll.tres" type="ArrayMesh" id=33]
+[ext_resource path="res://Ego/Roadster2/Meshes/RD_Empty.tres" type="ArrayMesh" id=33]
 [ext_resource path="res://Ego/Roadster2/Meshes/RD_Empty.tres" type="ArrayMesh" id=34]
-[ext_resource path="res://Ego/Roadster2/Meshes/RD_Empty.tres" type="ArrayMesh" id=35]
+[ext_resource path="res://Ego/Roadster2/Meshes/RD_DoorLF.tres" type="ArrayMesh" id=35]
 [ext_resource path="res://Ego/Roadster2/Meshes/RD_Empty.tres" type="ArrayMesh" id=36]
 [ext_resource path="res://Ego/Roadster2/Meshes/RD_Empty.tres" type="ArrayMesh" id=37]
-[ext_resource path="res://Ego/Roadster2/Meshes/RD_Empty.tres" type="ArrayMesh" id=38]
+[ext_resource path="res://Ego/Roadster2/Meshes/RD_DoorRF.tres" type="ArrayMesh" id=38]
 [ext_resource path="res://Ego/Roadster2/Meshes/RD_Empty.tres" type="ArrayMesh" id=39]
 [ext_resource path="res://Ego/Roadster2/Meshes/RD_Empty.tres" type="ArrayMesh" id=40]
 [ext_resource path="res://Ego/Roadster2/Meshes/RD_Empty.tres" type="ArrayMesh" id=41]
 [ext_resource path="res://Ego/Roadster2/Meshes/RD_Empty.tres" type="ArrayMesh" id=42]
 [ext_resource path="res://Ego/Roadster2/Meshes/RD_Empty.tres" type="ArrayMesh" id=43]
-[ext_resource path="res://Ego/Roadster2/Meshes/RD_Empty.tres" type="ArrayMesh" id=44]
+[ext_resource path="res://Ego/Roadster2/Meshes/RD_Hood.tres" type="ArrayMesh" id=44]
 [ext_resource path="res://Ego/Roadster2/Meshes/RD_Empty.tres" type="ArrayMesh" id=45]
 [ext_resource path="res://Ego/Roadster2/Meshes/RD_Empty.tres" type="ArrayMesh" id=46]
 [ext_resource path="res://Ego/Roadster2/Meshes/RD_Empty.tres" type="ArrayMesh" id=47]
 [ext_resource path="res://Ego/Roadster2/Meshes/RD_ReverseL.tres" type="ArrayMesh" id=48]
 [ext_resource path="res://Ego/Roadster2/Meshes/RD_ReverseR.tres" type="ArrayMesh" id=49]
-[ext_resource path="res://Ego/Roadster2/Meshes/RD_Empty.tres" type="ArrayMesh" id=50]
+[ext_resource path="res://Ego/Roadster2/Meshes/RD_Trunk.tres" type="ArrayMesh" id=50]
 [ext_resource path="res://Ego/Roadster2/Meshes/RD_Empty.tres" type="ArrayMesh" id=51]
 [ext_resource path="res://Ego/Roadster2/Meshes/RD_Empty.tres" type="ArrayMesh" id=52]
+
+[ext_resource path="res://Ego/Roadster2/Meshes/RD_Empty.tres" type="ArrayMesh" id=53]
+[ext_resource path="res://Ego/Roadster2/Meshes/RD_Empty.tres" type="ArrayMesh" id=54]
+[ext_resource path="res://Ego/Roadster2/Meshes/RD_Empty.tres" type="ArrayMesh" id=55]
+[ext_resource path="res://Ego/Roadster2/Meshes/RD_Empty.tres" type="ArrayMesh" id=56]
+[ext_resource path="res://Ego/Roadster2/Meshes/RD_Empty.tres" type="ArrayMesh" id=57]
+[ext_resource path="res://Ego/Roadster2/Brakes_RL.tscn" type="PackedScene" id=58]
+[ext_resource path="res://Ego/Roadster2/Brakes_RR.tscn" type="PackedScene" id=59]
+[ext_resource path="res://Ego/Roadster2/Meshes/RD_Empty.tres" type="ArrayMesh" id=60]
 
 [sub_resource type="BoxShape" id=1]
 extents = Vector3( 0.1, 0.1, 0.1 )
@@ -350,13 +359,13 @@ interior_lhd_path = NodePath("Interior")
 local_dir = "Ego/3"
 terrain_dir = "Ego/v2023/Poppyseed/Terrain"
 brakes_standard_front_left = ExtResource( 16 )
-brakes_standard_rear_left = ExtResource( 17 )
-brakes_standard_front_right = ExtResource( 16 )
-brakes_standard_rear_right = ExtResource( 17 )
+brakes_standard_rear_left = ExtResource( 58 )
+brakes_standard_front_right = ExtResource( 17 )
+brakes_standard_rear_right = ExtResource( 59 )
 brakes_perf_front_left = ExtResource( 16 )
-brakes_perf_rear_left = ExtResource( 17 )
-brakes_perf_front_right = ExtResource( 16 )
-brakes_perf_rear_right = ExtResource( 17 )
+brakes_perf_rear_left = ExtResource( 58 )
+brakes_perf_front_right = ExtResource( 17 )
+brakes_perf_rear_right = ExtResource( 59 )
 defrost_front_path = NodePath("Spatials/Defrost_Front")
 defrost_rear_path = NodePath("Spatials/Defrost_Rear")
 marker_locators_paths = [ NodePath("Chargeport_Marker"), NodePath("Hood_Spatial/Frunk_Marker"), NodePath("Trunk_Bracket_Main_Spatial/Trunk_Spatial/Trunk_Marker"), NodePath("Lock_Marker"), NodePath("Trunk_Bracket_Main_Spatial/Trunk_Spatial/Plate_Marker") ]
@@ -545,7 +554,7 @@ visible = false
 mesh = ExtResource( 33 )
 
 [node name="Door_LF_Spatial" type="Spatial" parent="."]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.64900, 0.75000, -0.92700 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.92500, 0.80000, -0.90191 )
 
 [node name="Door_LF_Mirror_Spatial" type="Spatial" parent="Door_LF_Spatial"]
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.09372, 0.43595, -0.08436 )
@@ -567,7 +576,7 @@ transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.78549, 0.85942, 0.20648 )
 mesh = ExtResource( 36 )
 
 [node name="Door_RF_Spatial" type="Spatial" parent="."]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.64900, 0.75000, 0.92700 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.92500, 0.80000, 0.90191 )
 
 [node name="Door_RF_Mirror_Spatial" type="Spatial" parent="Door_RF_Spatial"]
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.09372, 0.43595, 0.08436 )
@@ -617,7 +626,7 @@ transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.09667, 0.82944, -0.19272 )
 mesh = ExtResource( 43 )
 
 [node name="Hood_Spatial" type="Spatial" parent="."]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.64900, 1.10000, 0.00000 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.94000, 0.84953, 0.00000 )
 
 [node name="Hood" type="Spatial" parent="Hood_Spatial"]
 
@@ -633,7 +642,7 @@ transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.45, -0.25, 0 )
 shape = SubResource( 1 )
 
 [node name="Charge_Cap_Spatial" type="Spatial" parent="."]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.78000, 0.78000, -0.92000 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.58000, 0.80000, -0.92500 )
 
 [node name="Charge_Cap" type="MeshInstance" parent="Charge_Cap_Spatial"]
 visible = false
@@ -648,7 +657,7 @@ mesh = ExtResource( 45 )
 mesh = ExtResource( 18 )
 
 [node name="Trunk_Spatial" type="Spatial" parent="Trunk_Bracket_Main_Spatial"]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.38900, 1.55000, 0.00000 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.14000, 0.98531, 0.00000 )
 
 [node name="Fog_Lights_Rear_Left_GLOBAL" type="MeshInstance" parent="Trunk_Bracket_Main_Spatial/Trunk_Spatial"]
 visible = false
@@ -765,39 +774,39 @@ anims/Main = SubResource( 14 )
 anims/Main = SubResource( 15 )
 
 [node name="FrontMarker" type="Position3D" parent="."]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 2.30000, 0.00000, 0.00000 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 1.98000, 0.00000, 0.00000 )
 visible = false
 
 [node name="RearMarker" type="Position3D" parent="."]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -2.30000, 0.00000, 0.00000 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -2.02000, 0.00000, 0.00000 )
 visible = false
 
 [node name="FrontLeftMarker" type="Position3D" parent="."]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 2.05000, 0.00000, -0.95000 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 1.82000, 0.00000, -0.90000 )
 visible = false
 
 [node name="FrontRightMarker" type="Position3D" parent="."]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 2.05000, 0.00000, 0.95000 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 1.82000, 0.00000, 0.90000 )
 visible = false
 
 [node name="RearLeftMarker" type="Position3D" parent="."]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -2.05000, 0.00000, -0.95000 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.86000, 0.00000, -0.82000 )
 visible = false
 
 [node name="RearRightMarker" type="Position3D" parent="."]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -2.05000, 0.00000, 0.95000 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.86000, 0.00000, 0.82000 )
 visible = false
 
 [node name="RearAxleCenter" type="Position3D" parent="."]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.53000, 0.33800, 0.00000 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.41000, 0.34500, 0.00000 )
 visible = false
 
 [node name="LeftMarker" type="Position3D" parent="."]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00000, 0.00000, -0.97000 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00000, 0.00000, -0.95000 )
 visible = false
 
 [node name="RightMarker" type="Position3D" parent="."]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00000, 0.00000, 0.97000 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00000, 0.00000, 0.95000 )
 visible = false
 
 [node name="Spatials" type="Spatial" parent="."]
@@ -817,28 +826,28 @@ material = ExtResource( 2 )
 script = ExtResource( 3 )
 
 [node name="Wheel_LF_Spatial" type="Spatial" parent="Spatials"]
-transform = Transform( -1, 0, 0, 0, 1, 0, 0, 0, -1, 1.28000, 0.33800, -0.79000 )
+transform = Transform( -1, 0, 0, 0, 1, 0, 0, 0, -1, 1.45000, 0.34500, -0.78000 )
 
 [node name="Brakes_LF_Spatial" type="Spatial" parent="Spatials"]
-transform = Transform( -1, 0, 0, 0, 1, 0, 0, 0, -1, 1.28000, 0.33800, -0.79000 )
+transform = Transform( -1, 0, 0, 0, 1, 0, 0, 0, -1, 1.45000, 0.34500, -0.78000 )
 
 [node name="Wheel_LR_Spatial" type="Spatial" parent="Spatials"]
-transform = Transform( -1, 0, 0, 0, 1, 0, 0, 0, -1, -1.53000, 0.33800, -0.80000 )
+transform = Transform( -1, 0, 0, 0, 1, 0, 0, 0, -1, -1.41000, 0.34500, -0.78000 )
 
 [node name="Brakes_LR_Spatial" type="Spatial" parent="Spatials"]
-transform = Transform( -1, 0, 0, 0, 1, 0, 0, 0, -1, -1.53000, 0.33800, -0.80000 )
+transform = Transform( -1, 0, 0, 0, 1, 0, 0, 0, -1, -1.41000, 0.34500, -0.78000 )
 
 [node name="Wheel_RF_Spatial" type="Spatial" parent="Spatials"]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 1.28000, 0.33800, 0.79000 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 1.45000, 0.34500, 0.78000 )
 
 [node name="Brakes_RF_Spatial" type="Spatial" parent="Spatials"]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 1.28000, 0.33800, 0.79000 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 1.45000, 0.34500, 0.78000 )
 
 [node name="Wheel_RR_Spatial" type="Spatial" parent="Spatials"]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.53000, 0.33800, 0.80000 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.41000, 0.34500, 0.78000 )
 
 [node name="Brakes_RR_Spatial" type="Spatial" parent="Spatials"]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.53000, 0.33800, 0.80000 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.41000, 0.34500, 0.78000 )
 
 [node name="Defrost_Front" type="MeshInstance" parent="Spatials"]
 visible = false
@@ -853,65 +862,65 @@ mesh = ExtResource( 18 )
 material/0 = ExtResource( 6 )
 
 [node name="ChargePort" type="Spatial" parent="Spatials"]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.78000, 0.78000, -0.92000 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.58000, 0.80000, -0.92500 )
 
 [node name="ChargerOrigin" type="Spatial" parent="Spatials"]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.78000, 0.78000, -0.92000 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.58000, 0.80000, -0.92500 )
 
 [node name="Tween" type="Tween" parent="Spatials"]
 
 [node name="Dashboard" type="Spatial" parent="Spatials"]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.62000, 1.00000, 0.00000 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.55000, 1.00000, 0.00000 )
 script = ExtResource( 4 )
 marker_name = "dashboard"
 
 [node name="SeatRow1LMarker" type="Spatial" parent="Spatials"]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.05000, 0.78000, -0.40000 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00000, 0.78000, -0.38000 )
 script = ExtResource( 4 )
 marker_name = "seatRow1L"
 
 [node name="SeatRow1RMarker" type="Spatial" parent="Spatials"]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.05000, 0.78000, 0.40000 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00000, 0.78000, 0.38000 )
 script = ExtResource( 4 )
 marker_name = "seatRow1R"
 
 [node name="SeatRow2LMarker" type="Spatial" parent="Spatials"]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.85000, 0.75000, -0.40000 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.80000, 0.76000, -0.38000 )
 script = ExtResource( 4 )
 marker_name = "seatRow2L"
 
 [node name="SeatRow2RMarker" type="Spatial" parent="Spatials"]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.85000, 0.75000, 0.40000 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.80000, 0.76000, 0.38000 )
 script = ExtResource( 4 )
 marker_name = "seatRow2R"
 
 [node name="SeatRow2MMarker" type="Spatial" parent="Spatials"]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.85000, 0.75000, 0.00000 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.80000, 0.76000, 0.00000 )
 script = ExtResource( 4 )
 marker_name = "seatRow2M"
 
 [node name="FrunkMarker" type="Spatial" parent="Spatials"]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 1.45000, 0.85000, 0.00000 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 1.25000, 0.82000, 0.00000 )
 script = ExtResource( 4 )
 marker_name = "frunk"
 
 [node name="TrunkMarker" type="Spatial" parent="Spatials"]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.95000, 1.00000, 0.00000 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.50000, 0.96000, 0.00000 )
 script = ExtResource( 4 )
 marker_name = "trunk"
 
 [node name="ChargePortMarker" type="Spatial" parent="Spatials"]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.78000, 0.78000, -0.92000 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.58000, 0.80000, -0.92500 )
 script = ExtResource( 4 )
 marker_name = "chargePort"
 
 [node name="Chargeport_Marker" type="Spatial" parent="."]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.78000, 0.78000, -0.92000 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.58000, 0.80000, -0.92500 )
 
 [node name="Chargeport_Static_Collision_Area" type="Area" parent="."]
 
 [node name="CollisionShape" type="CollisionShape" parent="Chargeport_Static_Collision_Area"]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.78000, 0.78000, -0.92000 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.58000, 0.80000, -0.92500 )
 shape = SubResource( 1 )
 
 [node name="Lock_Marker" type="Spatial" parent="."]

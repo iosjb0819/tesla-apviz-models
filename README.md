@@ -29,18 +29,18 @@
 
 ## 当前已收录的模型
 
-前三个来自 [Zhangtaiy/tesla-apviz-models-ty](https://github.com/Zhangtaiy/tesla-apviz-models-ty)（模型与预览图原样收录，条目文本做了整理），`roadster2` 与 `roadster2hd` 为本仓库按抖音视频中的白色 Roadster 2 自行转制（前者为初版静态模型，后者为精修高清版，两者可任选其一）。
+前三个来自 [Zhangtaiy/tesla-apviz-models-ty](https://github.com/Zhangtaiy/tesla-apviz-models-ty)（模型与预览图原样收录，条目文本做了整理），`roadster2` 与 `roadster2hd` 为本仓库按抖音视频中的白色 Roadster 2 自行制作（前者完全按视频外观从零程序化建模，后者为第三方源模型精修版，两者可任选其一）。
 五个模型均面向 **Model 3 Intel MCU2**，原厂包哈希对应 `2026.26.200.11` / `2025.45.32.1`，**均未实车上车验证**，建议先在 P 挡试用、异常时切回原厂。
 
 | id | 名称 | 版本 | 增量文件 | 预览图 | 说明 / 署名 |
 |---|---|---|---|---|---|
 | `roadster2hd` | Roadster 2 白色 高清 | 1.0 | 73 | 72 环绕 + 10 状态 | `roadster2` 的精修高清版：高面数车身 + 清理过的车漆/玻璃/尾灯贴图；车门（前排双门前开）/前备箱/尾门可动并带深色内腔；细长黑色灯罩 + 白色日行灯条、分段式贯穿尾灯、倒车灯、TESLA 字标与前 T 标、侧面琥珀/红反光板、轮毂刹车盘；含开门与前后备箱状态图。源模型同 `roadster2`（asiphy007，CC BY 4.0） |
-| `roadster2` | Roadster 2 白色 | 1.0 | 38 | 72 环绕 + 8 状态 | 白色车身/黑顶/五辐轮毂，前日行灯/大灯/转向灯与后刹车/倒车灯随车机信号点亮；一体静态车身，无车门/前后备箱动画。源模型 [Tesla Roadtser 2026 · asiphy007](https://sketchfab.com/)（经 [colasun-ai/Roadster-Flight-Lab](https://github.com/colasun-ai/Roadster-Flight-Lab) 获取），CC BY 4.0 |
+| `roadster2` | Roadster 2 白色（视频外观版） | 2.0 | 65 | 72 环绕 + 10 状态 | 完全按抖音视频 `QQ0IBuADz_4` 的白色 Roadster 原型车外观从零程序化生成：低矮宽体车身、黑色玻璃座舱与泪滴侧窗、细长黑灯罩 + 白色日行灯条、翼子板斜槽与琥珀/红侧标、鸭尾 + 贯穿尾灯带 + 黑色扩散器与 TESLA 字标；五组双辐轮毂 + 红卡钳；车门/前备箱/尾门可动并带深色内腔，前后灯光随车机信号点亮。不参考任何实车或第三方模型 |
 | `cybertruck` | Cybertruck 金属A档 | 1.3 | 161 | 72 环绕 + 3 状态 | 四门/前备箱/尾门/车窗/后视镜/充电口动画；Ty / 钢铁侠 转换 |
 | `ae86` | Toyota AE86 Trueno (Initial D) | 1.5 | 88 | 72 环绕 + 3 状态 | 翻灯、机盖、尾门、车门动画；源模型 [Flamestroke](https://sketchfab.com/3d-models/toyota-trueno-ae86-initial-d-40c0a445f8fa42568c7ecf208b6d97bd)，CC-BY-4.0，Ty 转换 |
 | `harrier-gr7` | Harrier GR7 鹞式战斗机 | 1.7 | 120 | 72 环绕 + 3 状态 | 开门=起落架放下、前备箱=座舱盖、后备箱=减速板；源模型 [UraTera](https://sketchfab.com/3d-models/harrier-gr7-7c274e5c4e4145af86c479aa73e7f027)，CC BY，Ty 转换 |
 
-> 关于 Roadster：公开的 apviz 订阅仓库里没有 Roadster 成品包，因此 `roadster2` / `roadster2hd` 是本地用 Godot 3.2.2 转制的版本——沿用了 `ae86` 的场景节点与灯光接线，车身/轮毂/灯光几何替换为 Roadster 2，并用 Godot 离线渲染了预览图。`roadster2hd` 在初版基础上精修：面板按贴图缝线分区（边缘做细分）+ 常量内移生成深色内腔，实现门/前备箱/尾门开合；由于源模型是双排座 GT 比例而非真车 2+2 中置轮廓，外形为近似复刻。
+> 关于 Roadster：公开的 apviz 订阅仓库里没有 Roadster 成品包，因此 `roadster2` / `roadster2hd` 是本地用 Godot 3.2.2 制作的版本。`roadster2`（2.0 起）不再使用第三方源模型，而是只参照抖音视频 `QQ0IBuADz_4` 中白色原型车的外观，用参数化横截面车身 + 程序化烘焙贴图从零生成，沿用了 `ae86` 的场景节点与灯光接线；`roadster2hd` 则是基于第三方源模型精修的高清版（面板按贴图缝线分区 + 深色内腔实现门/前备箱/尾门开合），由于源模型是双排座 GT 比例而非真车 2+2 中置轮廓，外形为近似复刻。
 > 尚未在实车上验证灯光位置与车机信号对应关系；如果你手上有其他 Roadster 成品包，按下面「从成品包转换」一条命令即可收录。
 
 ## 快速开始：从别的订阅仓库收录模型
