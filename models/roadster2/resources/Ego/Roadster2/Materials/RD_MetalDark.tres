@@ -3,4 +3,4 @@
 [resource]
 flags_unshaded = true
 params_cull_mode = 2
-albedo_color = Color( 0.13, 0.13, 0.15, 1 )
+albedo_color = Color( 0.065, 0.066, 0.074, 1 )
