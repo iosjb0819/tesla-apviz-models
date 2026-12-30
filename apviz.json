@@ -3757,6 +3757,836 @@
     ]
    },
    "download_size": 8464332
+  },
+  {
+   "id": "roadster2hd",
+   "name": "Roadster 2 白色 高清",
+   "version": "1.0",
+   "author": "asiphy007 (CC BY 4.0) / 3D 转换",
+   "description": "按抖音视频白色 Tesla Roadster 2 原型车精修的高精度 Model 3 (MCU2) 自车模型：白色车身、黑色座舱顶、黑色五辐轮毂、细长黑色灯罩+白色日行灯条、贯穿式红色尾灯、TESLA 字标与前 T 标、侧面琥珀/红色反光板；支持左右车门前开、前备箱与尾门开合，灯光随车机信号点亮。未上车验证。",
+   "changes": "首版：高面数车身（约 19 万面）+ 清理后的车漆/玻璃/尾灯贴图，车门/前备箱/尾门可动并带深色内腔，新增灯罩/日行灯条/尾灯分段/倒车灯/字标/反光板/轮毂刹车盘等细节，72 帧环绕 + 10 张状态图（含开门与前后备箱）。未上车验证。",
+   "requires": {
+    "cars": [
+     "MODEL_3"
+    ],
+    "base_sha256": [
+     "de19bdb307f9d75a5684745602d7da0356d2a789592e6d827d0462460f74bcce",
+     "a2581d407ed84973323ecd858d4871c890270b5e29cbd456a4a6959a6d94d6f7"
+    ]
+   },
+   "root": "models/roadster2hd/resources",
+   "pictures": "models/roadster2hd/preview",
+   "files": [
+    {
+     "path": ".import/FrontBadge.png-b1d5cb6e4a5080f9c285a2d6c2ab48a4.md5",
+     "size": 91,
+     "sha256": "804e37c5da6a222a96e673b7ff8834fff19b22ecee00d21b196580df9e0e40e4"
+    },
+    {
+     "path": ".import/FrontBadge.png-b1d5cb6e4a5080f9c285a2d6c2ab48a4.stex",
+     "size": 1411,
+     "sha256": "bcdf8022f4a5aee09020328b9e6771396a2994133c707f6f561a91572f7ec10d"
+    },
+    {
+     "path": ".import/Roadster2_BC.png-7a4e465de98e82266266b8d6f4cf0fdf.md5",
+     "size": 91,
+     "sha256": "3abb6993516f1b50d1b3fdf8d64872156960167a8af75906fc84411d6914eef4"
+    },
+    {
+     "path": ".import/Roadster2_BC.png-7a4e465de98e82266266b8d6f4cf0fdf.stex",
+     "size": 1385003,
+     "sha256": "d2d340142d50e9959dc0e33c9b22a7907e92b6d1a7eee2a6649adf5ba6f0c06c"
+    },
+    {
+     "path": ".import/Roadster2_Wheel_BC.png-572e3287fa1d88dae6be0cc42fd7714d.md5",
+     "size": 91,
+     "sha256": "3fec1f0e0c08bfe64c5986b1ec9de11b68a465f61c6bd7d9f8c2b2bdb36f3e30"
+    },
+    {
+     "path": ".import/Roadster2_Wheel_BC.png-572e3287fa1d88dae6be0cc42fd7714d.stex",
+     "size": 649931,
+     "sha256": "8a1100be4cd5aca76aeb1e8fda9566b22960f1f4376eb4c311ec4fbbf6fcfd69"
+    },
+    {
+     "path": ".import/TeslaLetters.png-d93b7ba605c1623010ecda089015bf9c.md5",
+     "size": 91,
+     "sha256": "3a07ea75b7339092efa12943e55fd83c83c44e657164b017507c9a146778b1d6"
+    },
+    {
+     "path": ".import/TeslaLetters.png-d93b7ba605c1623010ecda089015bf9c.stex",
+     "size": 4798,
+     "sha256": "5904362e31d6621d7e617fbf20991a35206d0a45bb562ee236980382766810cb"
+    },
+    {
+     "path": ".import/shadow.png-d940922d47061679e10f3458bd79d78f.md5",
+     "size": 91,
+     "sha256": "e4617efaf3f75f141409e900aaed3f04e5a476336b0a7c8ed92d445c3cacb363"
+    },
+    {
+     "path": ".import/shadow.png-d940922d47061679e10f3458bd79d78f.stex",
+     "size": 5403,
+     "sha256": "55e09cc62844c97674e90a48635b7ba56d1b8e801f215d92b550f6f208784776"
+    },
+    {
+     "path": "Ego/3/Model_3.tscn",
+     "size": 37226,
+     "sha256": "d7d6906e140ed4b175b4dd36c9f4bbe8f1757ae8d04452072ab46c8f36fe5593"
+    },
+    {
+     "path": "Ego/Roadster2/Brakes_FL.tscn",
+     "size": 401,
+     "sha256": "cdead663992b44cb053d4bb8ff004f18374f8862b89a0f6d98d5dd65f118a5d3"
+    },
+    {
+     "path": "Ego/Roadster2/Brakes_FR.tscn",
+     "size": 401,
+     "sha256": "34d8fafd91ddc815947fe7017aee87735128ff7e48f71e1339b94a85b80d92b1"
+    },
+    {
+     "path": "Ego/Roadster2/Brakes_RL.tscn",
+     "size": 401,
+     "sha256": "5dc2816f882d728877b34dda119b813ed293287b1229d853152fde87b1d45ede"
+    },
+    {
+     "path": "Ego/Roadster2/Brakes_RR.tscn",
+     "size": 401,
+     "sha256": "cd4d3c9f8a1aea8fcc5880565538445c56d7ac6c3cf404194cbf56a0c1294551"
+    },
+    {
+     "path": "Ego/Roadster2/Materials/RD_BadgeText.tres",
+     "size": 303,
+     "sha256": "ac629166893203026988f55811a41bf28fa5d1f10fe857e0680c856fbb1ffbc5"
+    },
+    {
+     "path": "Ego/Roadster2/Materials/RD_Body.tres",
+     "size": 272,
+     "sha256": "35d5b403f9763a1351c922460d9910a663bc49a7f8477b039a9094ceb3f97a6e"
+    },
+    {
+     "path": "Ego/Roadster2/Materials/RD_Caliper.tres",
+     "size": 147,
+     "sha256": "1b81e53ed298b17cc8a504df592d068f391e75f83b2b0d141ffe00e7e41788fa"
+    },
+    {
+     "path": "Ego/Roadster2/Materials/RD_Ground.tres",
+     "size": 291,
+     "sha256": "685daebb12d4fdde439d93ea78cee9b50b23c4d2e39ad238883ffe73719e2a51"
+    },
+    {
+     "path": "Ego/Roadster2/Materials/RD_Hidden.tres",
+     "size": 139,
+     "sha256": "d9eae7b014aa62ab7a2c9c1d3afae5461a0466beee208533ad177794a321ad5b"
+    },
+    {
+     "path": "Ego/Roadster2/Materials/RD_Inner.tres",
+     "size": 156,
+     "sha256": "fbb8eda694d908bbc8514dc8f7239b71a5ead8c96f99a0b7319ef86ed03d9c20"
+    },
+    {
+     "path": "Ego/Roadster2/Materials/RD_Lamp_Amber.tres",
+     "size": 142,
+     "sha256": "ee7cf8300f25efe1b4559819dfdddbc4ae639ed0115136d7498b155bb8d6ab7e"
+    },
+    {
+     "path": "Ego/Roadster2/Materials/RD_Lamp_Blue.tres",
+     "size": 142,
+     "sha256": "caf61fd9989296967ef551c9e99f09ce31878ca620cbda38b1dba5bb47c7ec7b"
+    },
+    {
+     "path": "Ego/Roadster2/Materials/RD_Lamp_Red.tres",
+     "size": 145,
+     "sha256": "4789c85cff0169dd189a9183145b3b3272f857a00177b0894eaf329eae624d87"
+    },
+    {
+     "path": "Ego/Roadster2/Materials/RD_Lamp_White.tres",
+     "size": 141,
+     "sha256": "28551a2e8cc0499534423653128b1c7863222a49d82c2e71cf4be92cd77bd29b"
+    },
+    {
+     "path": "Ego/Roadster2/Materials/RD_LensBlack.tres",
+     "size": 147,
+     "sha256": "0acde4cb3ad139e849b5ae111dd1706dabf68bcdfcb0319c380f5a5c0c6a57ec"
+    },
+    {
+     "path": "Ego/Roadster2/Materials/RD_LensTrim.tres",
+     "size": 144,
+     "sha256": "8d740c7e4384f8a4eca2d94675a9a5150256e1ffa5a07ba6bdc8525dbbaa1b62"
+    },
+    {
+     "path": "Ego/Roadster2/Materials/RD_ReflectorAmber.tres",
+     "size": 144,
+     "sha256": "5ff176809a48f8d44f83366416167103c568b834ea9dd3af5f4c9f8b8b1c5d57"
+    },
+    {
+     "path": "Ego/Roadster2/Materials/RD_ReflectorRed.tres",
+     "size": 145,
+     "sha256": "8f28a8b2e3a459da72589666a39ef28c170b01c71c6f5ca8950faa93367b0539"
+    },
+    {
+     "path": "Ego/Roadster2/Materials/RD_Rotor.tres",
+     "size": 145,
+     "sha256": "12caf6948df42a122c1e52ea6ff2d6f5fa57b2924aca63544d2bb00d8b2d194f"
+    },
+    {
+     "path": "Ego/Roadster2/Materials/RD_TeslaText.tres",
+     "size": 306,
+     "sha256": "8a568f044930a3ccfcf60605d5857cc9fb0b3f8f49af9a81b2ebd610f0c528b7"
+    },
+    {
+     "path": "Ego/Roadster2/Materials/RD_Wheel.tres",
+     "size": 278,
+     "sha256": "1f87310bcc3ecbc7bd5f454c3427364625aab8fcb578e9697e19dbee6803f932"
+    },
+    {
+     "path": "Ego/Roadster2/Materials/RD_Wheelwell.tres",
+     "size": 155,
+     "sha256": "9a6e0ccb15e897b7a89a1bb18fc781962b0447f3004c11f66bd4c571dacd71a1"
+    },
+    {
+     "path": "Ego/Roadster2/Meshes/RD_Body.tres",
+     "size": 17882867,
+     "sha256": "91ef27d0de843fdba2c56ea31484cf5198e733209388901ba09dafc38132a17f"
+    },
+    {
+     "path": "Ego/Roadster2/Meshes/RD_BrakeAll.tres",
+     "size": 67301,
+     "sha256": "aa446824ecc9f2b67d6a213451c25944b0c85046eec795809ffcb821fb400ec6"
+    },
+    {
+     "path": "Ego/Roadster2/Meshes/RD_BrakeC.tres",
+     "size": 14009,
+     "sha256": "e288c1a098e616f5a1bbbfab54fe3be172624aad84da1dcedfda9dfbdfd3bad1"
+    },
+    {
+     "path": "Ego/Roadster2/Meshes/RD_BrakeL.tres",
+     "size": 19869,
+     "sha256": "5bdc1b06e588885f30b983316de94afd32c9f0bc498200753553af96e90b3ffe"
+    },
+    {
+     "path": "Ego/Roadster2/Meshes/RD_BrakeR.tres",
+     "size": 24401,
+     "sha256": "b6656acd749e44bdb24b91ef28b9b62e9876bbc599b1617498fe62f9dd5a503d"
+    },
+    {
+     "path": "Ego/Roadster2/Meshes/RD_CaliperL.tres",
+     "size": 5788,
+     "sha256": "8c8443fdd67cae82101a55be99e85a9f3122587c448a91068fbcd23b2f5a03df"
+    },
+    {
+     "path": "Ego/Roadster2/Meshes/RD_CaliperR.tres",
+     "size": 5829,
+     "sha256": "3f327ca4406e07e2947de22afcc1730a7e8ded0541a6ed0cdd26658bfbd2ba33"
+    },
+    {
+     "path": "Ego/Roadster2/Meshes/RD_DRL.tres",
+     "size": 5679,
+     "sha256": "698c34be57ad139a697c42372ba253dbe787038aea173989c763fee06ffb37d1"
+    },
+    {
+     "path": "Ego/Roadster2/Meshes/RD_DoorLF.tres",
+     "size": 890963,
+     "sha256": "1e7138a6bfbefb1c1f3b23d67cc5e945d36467f4c46e750ddfb451ef22bdbb31"
+    },
+    {
+     "path": "Ego/Roadster2/Meshes/RD_DoorRF.tres",
+     "size": 868697,
+     "sha256": "cdb854fae414c97d8df8547d25a0c4b1fe63b2a2088bb0e059d05836fb419d41"
+    },
+    {
+     "path": "Ego/Roadster2/Meshes/RD_Empty.tres",
+     "size": 637,
+     "sha256": "839dc0693616776006155daca7d4d62a9b4aa7d245bd486bd70db5d784d40243"
+    },
+    {
+     "path": "Ego/Roadster2/Meshes/RD_Floor.tres",
+     "size": 814,
+     "sha256": "f3835e26fd8be0108c2625ac73945ad2ef39083b451430c497457406478d8655"
+    },
+    {
+     "path": "Ego/Roadster2/Meshes/RD_FrontBadge.tres",
+     "size": 2500,
+     "sha256": "8d480540d5961498f58963533eff9258f1d3c28ada69b5170190ecd4f933e2ce"
+    },
+    {
+     "path": "Ego/Roadster2/Meshes/RD_Headlights.tres",
+     "size": 4011,
+     "sha256": "2cf35748e2c1de3befea919fb85cc415cb7cae5bbdfa8c100a65eeb729707381"
+    },
+    {
+     "path": "Ego/Roadster2/Meshes/RD_Hood.tres",
+     "size": 755246,
+     "sha256": "f7be0761355b3a8b89dc956939d212404a159d74489175fee73105197604165d"
+    },
+    {
+     "path": "Ego/Roadster2/Meshes/RD_Lens.tres",
+     "size": 8079,
+     "sha256": "607cc44f39b72dcc28807680d715840e23bd7ace89731166b3838bbe5fd3d9ab"
+    },
+    {
+     "path": "Ego/Roadster2/Meshes/RD_LensTrim.tres",
+     "size": 6498,
+     "sha256": "34ced2823bdfc6656a0170a3acfc979f4c17b9548a5024f6a58e8e6c1e6ed5be"
+    },
+    {
+     "path": "Ego/Roadster2/Meshes/RD_ReverseL.tres",
+     "size": 2120,
+     "sha256": "a819f02fa1129efbacba143d4506a82af034d50fde0c41c9359d186d66b97caf"
+    },
+    {
+     "path": "Ego/Roadster2/Meshes/RD_ReverseR.tres",
+     "size": 2081,
+     "sha256": "31c702ea93d9a0436ae652d9b7758551022d7271e9b315fd60fa01a58c478666"
+    },
+    {
+     "path": "Ego/Roadster2/Meshes/RD_Rotor.tres",
+     "size": 7318,
+     "sha256": "2d59ba74e07ebd7250e987186d9fb4d67fd057ba4123bc6027efa87fd9c2e0da"
+    },
+    {
+     "path": "Ego/Roadster2/Meshes/RD_SideAmber.tres",
+     "size": 2884,
+     "sha256": "628e15792f3773dcdd363ba7828c87b2bd4a533bdbff2a90069bc5c8d9ee9a40"
+    },
+    {
+     "path": "Ego/Roadster2/Meshes/RD_SideRed.tres",
+     "size": 2899,
+     "sha256": "32972d4f3457ca85217dad3ccbd25e26f3d485daeddaa8092edea1d1d1fe649c"
+    },
+    {
+     "path": "Ego/Roadster2/Meshes/RD_TeslaLetters.tres",
+     "size": 8627,
+     "sha256": "e610f462b1717deb736d45cfc32ff86107361f9ebe766ac5900395e3ab78ab15"
+    },
+    {
+     "path": "Ego/Roadster2/Meshes/RD_Trunk.tres",
+     "size": 636524,
+     "sha256": "e86452df6c12547ba27816708f8676633bd9e84c046535d6073adcdff22036b4"
+    },
+    {
+     "path": "Ego/Roadster2/Meshes/RD_TurnFL.tres",
+     "size": 1444,
+     "sha256": "a5f6be3e5a7797380797fd91da07375d5594347696e10d63d50bb90dc65abaf3"
+    },
+    {
+     "path": "Ego/Roadster2/Meshes/RD_TurnFR.tres",
+     "size": 1413,
+     "sha256": "7e15a36faf64a74f83220da0e51b33eaae34777055b6c105e0092a8c9f4200ad"
+    },
+    {
+     "path": "Ego/Roadster2/Meshes/RD_TurnRL.tres",
+     "size": 7576,
+     "sha256": "216fc573686c4b2f5e7591825bffe76cdd68d2b6b260b9539478fb111d232300"
+    },
+    {
+     "path": "Ego/Roadster2/Meshes/RD_TurnRR.tres",
+     "size": 5728,
+     "sha256": "e050017319fa2f9976d0b20ca7069b6e3fdf0656b2a2e7fffc3c1b96309a6ca1"
+    },
+    {
+     "path": "Ego/Roadster2/Meshes/RD_Wheel.tres",
+     "size": 1147907,
+     "sha256": "e29e22d57b088df564d13819991c1a4fefee1e04027c94cc8d73589f5e18a4e0"
+    },
+    {
+     "path": "Ego/Roadster2/RD_Wheel.tscn",
+     "size": 296,
+     "sha256": "8d0f3f44459430dd005e584a5095227ddbc1fac058f704a6b46ebd968969a4cd"
+    },
+    {
+     "path": "Ego/Roadster2/Textures/FrontBadge.png",
+     "size": 1336,
+     "sha256": "e7e9446e67ef89ba77c83147a4308e5c8b4ad1cdd16c40ee7bba39b4c2258fb4"
+    },
+    {
+     "path": "Ego/Roadster2/Textures/FrontBadge.png.import",
+     "size": 681,
+     "sha256": "969143ac89be9c7a1830d784cbbdbf299bac59bb27abded49e595d408cca7bb4"
+    },
+    {
+     "path": "Ego/Roadster2/Textures/Roadster2_BC.png",
+     "size": 1364563,
+     "sha256": "1408248c8605ad8c27998cc9c2092f8ccb9d82afe23c11e275fbb2d56cc1f5a3"
+    },
+    {
+     "path": "Ego/Roadster2/Textures/Roadster2_BC.png.import",
+     "size": 687,
+     "sha256": "6c7e1c7dd5daf1b51f19e46c7ad973e6cf1c42d7f3c3d6c6c4a546bdc118444d"
+    },
+    {
+     "path": "Ego/Roadster2/Textures/Roadster2_Wheel_BC.png",
+     "size": 646289,
+     "sha256": "d86bb7d7ffc6919bf36b1a544e35d122439e15f98a8ed0013ca5b220e0ceed93"
+    },
+    {
+     "path": "Ego/Roadster2/Textures/Roadster2_Wheel_BC.png.import",
+     "size": 705,
+     "sha256": "73caf4db17962582b8195ee9a5395a1ac6064a7fc63cd49c0d53b03f0563b4ed"
+    },
+    {
+     "path": "Ego/Roadster2/Textures/TeslaLetters.png",
+     "size": 4657,
+     "sha256": "f144b99f5baf35bedb9c366d4fedc3dac7492bb37c8d042f2efd2f80482358e2"
+    },
+    {
+     "path": "Ego/Roadster2/Textures/TeslaLetters.png.import",
+     "size": 687,
+     "sha256": "864f5e314c0f24430c0539fb4cc08cfc45d9214dc345641429e8192c383e0333"
+    },
+    {
+     "path": "Ego/Roadster2/Textures/shadow.png",
+     "size": 5295,
+     "sha256": "af5d8906214a33abdb6c5a18a9e32c945c37ae526b637403a56375ac2ff56b9e"
+    },
+    {
+     "path": "Ego/Roadster2/Textures/shadow.png.import",
+     "size": 669,
+     "sha256": "927bc71c306a8870b7351b826c83fbb47777c22b7fbc1b3159f91a5d6235f40c"
+    }
+   ],
+   "needs": [
+    "Ego/3/Chargeport.material",
+    "Ego/3/Headlights_Projection.material",
+    "Ego/3/Objects/Headlights_Projections.obj",
+    "Ego/3/Objects/Stoplights_Projections.obj",
+    "Ego/3/Stoplights_Projection.material",
+    "misc_geom/Plate_Viewport.tscn",
+    "mobile/materials/airflow.material",
+    "mobile/materials/defrost_front.material",
+    "mobile/materials/defrost_rear_3.material",
+    "mobile/scripts/Airflow.gd",
+    "mobile/scripts/DefrostFront.gd",
+    "mobile/scripts/DefrostRear.gd",
+    "mobile/scripts/Marker.gd",
+    "mobile/scripts/Vehicles/Model_3.gd",
+    "scripts/ChargePortLED.gd"
+   ],
+   "preview": {
+    "spin": [
+     {
+      "path": "models/roadster2hd/preview/spin_00.jpg",
+      "size": 41230,
+      "sha256": "a0bc380e76c12cabb53bd9f1ece11544d3d6875727882663c37f55c95d788f3b"
+     },
+     {
+      "path": "models/roadster2hd/preview/spin_01.jpg",
+      "size": 42390,
+      "sha256": "00b34a21db9fd988ccba0b8f6c859e5b656729e7c68c99391c6ea3479ea5bf30"
+     },
+     {
+      "path": "models/roadster2hd/preview/spin_02.jpg",
+      "size": 43281,
+      "sha256": "f27bd663dd7647cdaefbb0bd0fc7cbf693d03889e0f100b73aa1b809c0bf52fb"
+     },
+     {
+      "path": "models/roadster2hd/preview/spin_03.jpg",
+      "size": 43893,
+      "sha256": "c772b1c4194112fbf1bae4ac087f70a3d5b7086342816d67b598338e4d6aa51d"
+     },
+     {
+      "path": "models/roadster2hd/preview/spin_04.jpg",
+      "size": 44087,
+      "sha256": "0fc200f77866c0ad46796ea9bb10af6f73ba231e5c2cf2ba2e50666ad1dfe697"
+     },
+     {
+      "path": "models/roadster2hd/preview/spin_05.jpg",
+      "size": 44337,
+      "sha256": "2aa3b30b37c5fe9b66576324ac4bb69155c72bdc4641f8acba18649fd0138b8f"
+     },
+     {
+      "path": "models/roadster2hd/preview/spin_06.jpg",
+      "size": 44316,
+      "sha256": "184098cf366ecc2f16fcecf35605510c96b8645af91b1e3541e42e6f9df7bef9"
+     },
+     {
+      "path": "models/roadster2hd/preview/spin_07.jpg",
+      "size": 44213,
+      "sha256": "64e35cfc0b5b998fefbad2d6ec94a4571d376f29688ba7f676807c7f8b4979f9"
+     },
+     {
+      "path": "models/roadster2hd/preview/spin_08.jpg",
+      "size": 44081,
+      "sha256": "80af5e5cab7b739436e00e59c8eb06ead3aa1d21c27198e087ecbfd543e75183"
+     },
+     {
+      "path": "models/roadster2hd/preview/spin_09.jpg",
+      "size": 43649,
+      "sha256": "41b450c6ae44a1239808fc31bb619af3996f8da9e8aa2f45fea8c1ecb9148564"
+     },
+     {
+      "path": "models/roadster2hd/preview/spin_10.jpg",
+      "size": 43119,
+      "sha256": "ce0858cfb1bb1a97c4d85779ab849cf7aeeb4d8dd09e90c2a42b6041a635eaf3"
+     },
+     {
+      "path": "models/roadster2hd/preview/spin_11.jpg",
+      "size": 43198,
+      "sha256": "f73be481ebcb68845b417ea8b72c3040009407935c600719f1c6117b31052101"
+     },
+     {
+      "path": "models/roadster2hd/preview/spin_12.jpg",
+      "size": 42925,
+      "sha256": "6282d9c9792be6a4cd830c226f10cf004e5278ea9211bb652779f8d68bac11f3"
+     },
+     {
+      "path": "models/roadster2hd/preview/spin_13.jpg",
+      "size": 42895,
+      "sha256": "3c07bed14eb49dd6190eae8599cf10b8aaa6a2de517c2b604b9e8d453a37cba7"
+     },
+     {
+      "path": "models/roadster2hd/preview/spin_14.jpg",
+      "size": 42807,
+      "sha256": "4f0701efdf7d81960d405fbbb4b37b649773689d3298fbf6e6db4c92b9dfb523"
+     },
+     {
+      "path": "models/roadster2hd/preview/spin_15.jpg",
+      "size": 42451,
+      "sha256": "835bd601683a17975eda82944778a718680a813cdf27a0a60486fa87e4c35375"
+     },
+     {
+      "path": "models/roadster2hd/preview/spin_16.jpg",
+      "size": 42845,
+      "sha256": "376c30d41b254b047d1570fe19ffc8a7a40d3ea3d636339c092a55a2609ff695"
+     },
+     {
+      "path": "models/roadster2hd/preview/spin_17.jpg",
+      "size": 42682,
+      "sha256": "fd89cba0550a24ae8b85a34b6a5771967c9c45c7411c1f2b57344dbb48b480be"
+     },
+     {
+      "path": "models/roadster2hd/preview/spin_18.jpg",
+      "size": 42704,
+      "sha256": "594b35553dc16151266ec29a50202dddf233efe5d50408942b3ce3ebd0a41260"
+     },
+     {
+      "path": "models/roadster2hd/preview/spin_19.jpg",
+      "size": 42259,
+      "sha256": "6813ef03d6545c1e328d5497447ed278fe53f37a363216c1b6c642915edf0df0"
+     },
+     {
+      "path": "models/roadster2hd/preview/spin_20.jpg",
+      "size": 41484,
+      "sha256": "800cb533a5f0e8ac46e2b599c34c4608af8d9373177338c5325bd47da894d815"
+     },
+     {
+      "path": "models/roadster2hd/preview/spin_21.jpg",
+      "size": 40524,
+      "sha256": "17752787b13a3eccff52800ec6fee16cfd433989f51481fa59935543fdcd3f6f"
+     },
+     {
+      "path": "models/roadster2hd/preview/spin_22.jpg",
+      "size": 39609,
+      "sha256": "e9d8fdb7ddf0a132774b505ccf29f643a86c299e4437018baabca11a9f138272"
+     },
+     {
+      "path": "models/roadster2hd/preview/spin_23.jpg",
+      "size": 38645,
+      "sha256": "76750ff5d106f2c9c249dfb86bb3b679323a78aafb591ab9f29bf67a5892ed03"
+     },
+     {
+      "path": "models/roadster2hd/preview/spin_24.jpg",
+      "size": 37412,
+      "sha256": "e11427289e9e5ac9b8494d2ead2778d9e9f497f0da755afc3f3b56d332e2cf0c"
+     },
+     {
+      "path": "models/roadster2hd/preview/spin_25.jpg",
+      "size": 35420,
+      "sha256": "0d5968c4bedccd3041b395e17001397e13e9ea77a2be1eb74dd1f7597c587af9"
+     },
+     {
+      "path": "models/roadster2hd/preview/spin_26.jpg",
+      "size": 33305,
+      "sha256": "e5ee58e1228cf7808d5fb66bcfae5bf1b267e2fc8bd13891b712a3f75e9ffbb6"
+     },
+     {
+      "path": "models/roadster2hd/preview/spin_27.jpg",
+      "size": 31343,
+      "sha256": "b233230d4e0aaf8471a1bb6ece71095eb7b4091fb5b5074c8c298827a389433e"
+     },
+     {
+      "path": "models/roadster2hd/preview/spin_28.jpg",
+      "size": 30145,
+      "sha256": "c7d098871bacc98a2a9c2f13e0b982d23bc01ca030ad2a9e0f97ba5bac02ec10"
+     },
+     {
+      "path": "models/roadster2hd/preview/spin_29.jpg",
+      "size": 29974,
+      "sha256": "42cfbc00464539628151f7044f5054979891b16046ed170dcb8a34e659bf8f72"
+     },
+     {
+      "path": "models/roadster2hd/preview/spin_30.jpg",
+      "size": 31130,
+      "sha256": "0b3c14eb7b6f2b0fafdce767a142a5c14e66b83c40c6be176c51d2bff02ec391"
+     },
+     {
+      "path": "models/roadster2hd/preview/spin_31.jpg",
+      "size": 33189,
+      "sha256": "f138beb7076c9af4e6a6cbe1e6127518e5a57716ed809496d7d4af91b4e87d49"
+     },
+     {
+      "path": "models/roadster2hd/preview/spin_32.jpg",
+      "size": 35122,
+      "sha256": "f693492f6a3561f5d02b03d93408607aabe396dfdb0b40a7c73bdc61fd873708"
+     },
+     {
+      "path": "models/roadster2hd/preview/spin_33.jpg",
+      "size": 36969,
+      "sha256": "fa479d0cfbf1ae257daad0c4d6e62c5824b27c0bb679fa5910f6dfe543246525"
+     },
+     {
+      "path": "models/roadster2hd/preview/spin_34.jpg",
+      "size": 38600,
+      "sha256": "8de5cb6545ac828aa3f1d41657f30e19e012de6c67ce341addd2e24a0d8a16cf"
+     },
+     {
+      "path": "models/roadster2hd/preview/spin_35.jpg",
+      "size": 39859,
+      "sha256": "4818ef841078bcefdc368130a3168ef1fb8607b34b5aaa70b2df2b4379ea6d51"
+     },
+     {
+      "path": "models/roadster2hd/preview/spin_36.jpg",
+      "size": 40591,
+      "sha256": "e49f9864d0ff53822531317e103869d266cbdd2b2ba2a101572a0c693cbd74c4"
+     },
+     {
+      "path": "models/roadster2hd/preview/spin_37.jpg",
+      "size": 41656,
+      "sha256": "d3ca09b0cd58a1bf8dbd4134e62dfe6b024a035445ecd934e6d4a1a08f973876"
+     },
+     {
+      "path": "models/roadster2hd/preview/spin_38.jpg",
+      "size": 42348,
+      "sha256": "155b3633c140731540da40a8d798bd932127c628ca53bacc1d66664424bf319d"
+     },
+     {
+      "path": "models/roadster2hd/preview/spin_39.jpg",
+      "size": 42886,
+      "sha256": "d6c6e224dfe91e7ffe6eb446c01964b6ab89f1eb4880e22671a7ae43133692a0"
+     },
+     {
+      "path": "models/roadster2hd/preview/spin_40.jpg",
+      "size": 43245,
+      "sha256": "267f402bf27192be8c81af437a7e68e66daf51ee973f5a9e10457068daf9b105"
+     },
+     {
+      "path": "models/roadster2hd/preview/spin_41.jpg",
+      "size": 43033,
+      "sha256": "c7dcff32a5cd70b74c8b4ed0a14c813208ea97344643181a2dc41afc9d96a143"
+     },
+     {
+      "path": "models/roadster2hd/preview/spin_42.jpg",
+      "size": 42542,
+      "sha256": "04e84bf58a599646c37f3e95dea385ef5bcf9d5c02628541b534a3465465261a"
+     },
+     {
+      "path": "models/roadster2hd/preview/spin_43.jpg",
+      "size": 42596,
+      "sha256": "f089664758dcd1c1f66040ff90f97a02a0bd3c55f2a7df51c43d08d49e17db65"
+     },
+     {
+      "path": "models/roadster2hd/preview/spin_44.jpg",
+      "size": 42968,
+      "sha256": "376494e915db121e8f0bbd2e42b97b31ef1fc02f94277fe3800614273812b9e8"
+     },
+     {
+      "path": "models/roadster2hd/preview/spin_45.jpg",
+      "size": 42851,
+      "sha256": "435f309cc63f61d507d6088b43d33c6c0872bea91923d4000b3a4258986dbb04"
+     },
+     {
+      "path": "models/roadster2hd/preview/spin_46.jpg",
+      "size": 43047,
+      "sha256": "e24f30c5e0ff4cce8df012f7e6e379f39ea98feb60e28b8bd884bbb6e7058203"
+     },
+     {
+      "path": "models/roadster2hd/preview/spin_47.jpg",
+      "size": 42907,
+      "sha256": "eaecd032f766aedc78ede588978490979e2a53f853a37462158af8ddfd3e2b7e"
+     },
+     {
+      "path": "models/roadster2hd/preview/spin_48.jpg",
+      "size": 43498,
+      "sha256": "14e97e40236bd17b05c08345045fe7334aadcdebbc313c707c7298655ef32b08"
+     },
+     {
+      "path": "models/roadster2hd/preview/spin_49.jpg",
+      "size": 44236,
+      "sha256": "95de5eaf113d89c635e4ab517706ca22b4c77ba08a0ff28764eac87f9126106a"
+     },
+     {
+      "path": "models/roadster2hd/preview/spin_50.jpg",
+      "size": 44485,
+      "sha256": "e49a87c5000fb8d63626d684fe91a5657c08a11abf3d43850a52e304a382b9e4"
+     },
+     {
+      "path": "models/roadster2hd/preview/spin_51.jpg",
+      "size": 44760,
+      "sha256": "887d3274ed861bc613c652d506e74a181750f6d46ee76eb15a692870c0a05bc8"
+     },
+     {
+      "path": "models/roadster2hd/preview/spin_52.jpg",
+      "size": 44358,
+      "sha256": "fc460d8264c557a3aa3db4bb0f41110e7065069342f6f7e9def986b2a93e351f"
+     },
+     {
+      "path": "models/roadster2hd/preview/spin_53.jpg",
+      "size": 44596,
+      "sha256": "d7096c6097bac5770b1a43fd9331443f2691843f9900c0fbef30172bf65756d9"
+     },
+     {
+      "path": "models/roadster2hd/preview/spin_54.jpg",
+      "size": 44330,
+      "sha256": "354af14fa51c8cd84a439a5290fe919fad59f217f2048f17eee1ea869345630f"
+     },
+     {
+      "path": "models/roadster2hd/preview/spin_55.jpg",
+      "size": 43704,
+      "sha256": "539d7814fa210495dbb352a652386d917370b21d4515c3371257d12d1b860fa5"
+     },
+     {
+      "path": "models/roadster2hd/preview/spin_56.jpg",
+      "size": 43116,
+      "sha256": "baefd72963d2d531ec2f369ca647e1fcc7ddf20d40ec0e20b725e6cd79473b28"
+     },
+     {
+      "path": "models/roadster2hd/preview/spin_57.jpg",
+      "size": 42376,
+      "sha256": "4540c5a02de96a86e20be3372b66808febbc60321a5853f692bfbfc4414f66f7"
+     },
+     {
+      "path": "models/roadster2hd/preview/spin_58.jpg",
+      "size": 41020,
+      "sha256": "b2aa6f1f12a4451d5b4aee8f0b12b053711f4700ff8d7ee1841b10300790b11c"
+     },
+     {
+      "path": "models/roadster2hd/preview/spin_59.jpg",
+      "size": 39473,
+      "sha256": "0f5b4eff8308dfea5c72f962523be6733c7017052b4bbc2e162391e27db88ee5"
+     },
+     {
+      "path": "models/roadster2hd/preview/spin_60.jpg",
+      "size": 37756,
+      "sha256": "312699414fbfd09d5eb7cee7dd396d043dcc340199038963d69e70b05e8f2a33"
+     },
+     {
+      "path": "models/roadster2hd/preview/spin_61.jpg",
+      "size": 35637,
+      "sha256": "882afe796f660b5a409ffa652e0e854fca344d04df5b6a4fbc0300393878ba0b"
+     },
+     {
+      "path": "models/roadster2hd/preview/spin_62.jpg",
+      "size": 33242,
+      "sha256": "f12daba1301976d9162503975d96062290b493357377cbdfcda89f640e219f55"
+     },
+     {
+      "path": "models/roadster2hd/preview/spin_63.jpg",
+      "size": 31590,
+      "sha256": "19f48391da481fefc7f2686ee91a161f3d30fbb16006d0500a6a54630363086c"
+     },
+     {
+      "path": "models/roadster2hd/preview/spin_64.jpg",
+      "size": 30831,
+      "sha256": "928d55a1650688fb5b3349267f5a123331919a51c11052620260229ee5a377a5"
+     },
+     {
+      "path": "models/roadster2hd/preview/spin_65.jpg",
+      "size": 31052,
+      "sha256": "c1293d3f167bf8406073efbaaa5585891eed28fef9fe484f6870bd1c12e44c14"
+     },
+     {
+      "path": "models/roadster2hd/preview/spin_66.jpg",
+      "size": 31670,
+      "sha256": "429bdbd498f883540354ff70336ca748cde20def5804eea2120f9bb04c8610c0"
+     },
+     {
+      "path": "models/roadster2hd/preview/spin_67.jpg",
+      "size": 33080,
+      "sha256": "08efe5ae62c7f0a94b0fa927cb151fd2940988a99703c3e1b6cc2a8fd1999a39"
+     },
+     {
+      "path": "models/roadster2hd/preview/spin_68.jpg",
+      "size": 35191,
+      "sha256": "7031e2a20d58dfa242173e1e90ee122757029bfb16e626d8530a9ffcf3eca2de"
+     },
+     {
+      "path": "models/roadster2hd/preview/spin_69.jpg",
+      "size": 37266,
+      "sha256": "1c259eabc440a2e92e1e98fe98c49a9f1888615a7ba2db955c42dcb09c22e7a2"
+     },
+     {
+      "path": "models/roadster2hd/preview/spin_70.jpg",
+      "size": 38771,
+      "sha256": "69d0a5b3f649fb2b515c03e13190507b913f09f8a96212a0b99305216e7dd6a4"
+     },
+     {
+      "path": "models/roadster2hd/preview/spin_71.jpg",
+      "size": 40346,
+      "sha256": "765f0ae7b24f684053cf3eead6d843485220894a7727c05d4a7a6b9b7353f194"
+     }
+    ],
+    "shots": [
+     {
+      "title": "大灯",
+      "path": "models/roadster2hd/preview/shot_lights.jpg",
+      "size": 21630,
+      "sha256": "3bb2605b58ad118bc7d04ffe62035b3a16489ddd39f41061402c1286b992815c"
+     },
+     {
+      "title": "刹车",
+      "path": "models/roadster2hd/preview/shot_brake.jpg",
+      "size": 20924,
+      "sha256": "4f3976c8d2a341bc29d84c49063762bb2475dc66ff254802ca0b4399c47e9607"
+     },
+     {
+      "title": "转向",
+      "path": "models/roadster2hd/preview/shot_turn.jpg",
+      "size": 21657,
+      "sha256": "100ff3ff772566a17b463945f18f2d3e41730386f40470365caf1ed3b6f5f1a0"
+     },
+     {
+      "title": "倒车",
+      "path": "models/roadster2hd/preview/shot_reverse.jpg",
+      "size": 20774,
+      "sha256": "9cbce40b46dec955e1affc9d7dab02f2cafa8184bfd76890cd3b1188b870bdeb"
+     },
+     {
+      "title": "车门",
+      "path": "models/roadster2hd/preview/shot_doors.jpg",
+      "size": 23756,
+      "sha256": "9caf69331d86abbc07901c03aa9e0ebfdb6898f155661d80af88f825e6fb6b6d"
+     },
+     {
+      "title": "前后备箱",
+      "path": "models/roadster2hd/preview/shot_flaps.jpg",
+      "size": 22922,
+      "sha256": "88cb492cf3a9503ead1c27b1890a75a99b2e5361b1b3a71438bf2375ed08453d"
+     },
+     {
+      "title": "关闭状态",
+      "path": "models/roadster2hd/preview/shot_closed.jpg",
+      "size": 21513,
+      "sha256": "7ac789e6cc6e2e48c11982fce11f59be8e4f6540b76eb75618aa4f49582434d0"
+     },
+     {
+      "title": "侧面",
+      "path": "models/roadster2hd/preview/shot_side.jpg",
+      "size": 23500,
+      "sha256": "bc5dab9be9504473c01a13121d29c84936c3ef673a29fdb36e0c7b6456d3a876"
+     },
+     {
+      "title": "俯视",
+      "path": "models/roadster2hd/preview/shot_top.jpg",
+      "size": 16240,
+      "sha256": "f5a11b2d36f292cf89c30ed7773674285791f8b0bad78b31a4cef403bcf63795"
+     },
+     {
+      "title": "车轮",
+      "path": "models/roadster2hd/preview/shot_wheel.jpg",
+      "size": 30611,
+      "sha256": "7a3fed227c26fb0b8b00264bda54badb1b8c87951e5dc2945ed066d092126df9"
+     }
+    ]
+   },
+   "download_size": 11470548
   }
  ]
 }

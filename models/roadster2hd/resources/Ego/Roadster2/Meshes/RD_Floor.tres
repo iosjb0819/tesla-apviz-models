@@ -1,0 +1,17 @@
+[gd_resource type="ArrayMesh" load_steps=2 format=2]
+
+[ext_resource path="res://Ego/Roadster2/Materials/RD_Ground.tres" type="Material" id=1]
+
+[resource]
+surfaces/0 = {
+"aabb": AABB( -2.45, 0.012, -1.1, 4.9, 9.99961e-06, 2.2 ),
+"array_data": PoolByteArray( 205, 204, 28, 192, 166, 155, 68, 60, 205, 204, 140, 191, 0, 127, 0, 0, 0, 0, 0, 60, 205, 204, 28, 64, 166, 155, 68, 60, 205, 204, 140, 191, 0, 127, 0, 0, 0, 60, 0, 60, 205, 204, 28, 64, 166, 155, 68, 60, 205, 204, 140, 63, 0, 127, 0, 0, 0, 60, 0, 0, 205, 204, 28, 192, 166, 155, 68, 60, 205, 204, 140, 63, 0, 127, 0, 0, 0, 0, 0, 0 ),
+"array_index_data": PoolByteArray( 0, 0, 1, 0, 2, 0, 0, 0, 2, 0, 3, 0 ),
+"blend_shape_data": [  ],
+"format": 97555,
+"index_count": 6,
+"material": ExtResource( 1 ),
+"primitive": 4,
+"skeleton_aabb": [  ],
+"vertex_count": 4
+}
