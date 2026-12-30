@@ -1,8 +1,8 @@
 [gd_resource type="ArrayMesh" load_steps=5 format=2]
 
-[ext_resource path="res://Ego/Roadster2/Materials/RD_Tire.tres" type="Material" id=1]
-[ext_resource path="res://Ego/Roadster2/Materials/RD_Spoke.tres" type="Material" id=2]
-[ext_resource path="res://Ego/Roadster2/Materials/RD_Rim.tres" type="Material" id=3]
+[ext_resource path="res://Ego/Roadster2/Materials/RD_Rim.tres" type="Material" id=1]
+[ext_resource path="res://Ego/Roadster2/Materials/RD_Tire.tres" type="Material" id=2]
+[ext_resource path="res://Ego/Roadster2/Materials/RD_Spoke.tres" type="Material" id=3]
 [ext_resource path="res://Ego/Roadster2/Materials/RD_MetalDark.tres" type="Material" id=4]
 
 [resource]
@@ -13,7 +13,7 @@ surfaces/0 = {
 "blend_shape_data": [  ],
 "format": 97563,
 "index_count": 8208,
-"material": ExtResource( 1 ),
+"material": ExtResource( 2 ),
 "primitive": 4,
 "skeleton_aabb": [  ],
 "vertex_count": 1440
@@ -25,7 +25,7 @@ surfaces/1 = {
 "blend_shape_data": [  ],
 "format": 97563,
 "index_count": 288,
-"material": ExtResource( 3 ),
+"material": ExtResource( 1 ),
 "primitive": 4,
 "skeleton_aabb": [  ],
 "vertex_count": 96
@@ -37,7 +37,7 @@ surfaces/2 = {
 "blend_shape_data": [  ],
 "format": 97563,
 "index_count": 2160,
-"material": ExtResource( 2 ),
+"material": ExtResource( 3 ),
 "primitive": 4,
 "skeleton_aabb": [  ],
 "vertex_count": 432
@@ -49,7 +49,7 @@ surfaces/3 = {
 "blend_shape_data": [  ],
 "format": 97563,
 "index_count": 2400,
-"material": ExtResource( 2 ),
+"material": ExtResource( 3 ),
 "primitive": 4,
 "skeleton_aabb": [  ],
 "vertex_count": 1600
@@ -61,7 +61,7 @@ surfaces/4 = {
 "blend_shape_data": [  ],
 "format": 97563,
 "index_count": 1344,
-"material": ExtResource( 2 ),
+"material": ExtResource( 3 ),
 "primitive": 4,
 "skeleton_aabb": [  ],
 "vertex_count": 256

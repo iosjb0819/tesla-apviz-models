@@ -554,7 +554,7 @@ visible = false
 mesh = ExtResource( 33 )
 
 [node name="Door_LF_Spatial" type="Spatial" parent="."]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.96500, 0.78000, -0.88964 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.96500, 0.78000, -0.88250 )
 
 [node name="Door_LF_Mirror_Spatial" type="Spatial" parent="Door_LF_Spatial"]
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.09372, 0.43595, -0.08436 )
@@ -576,7 +576,7 @@ transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.78549, 0.85942, 0.20648 )
 mesh = ExtResource( 36 )
 
 [node name="Door_RF_Spatial" type="Spatial" parent="."]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.96500, 0.78000, 0.88964 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.96500, 0.78000, 0.88250 )
 
 [node name="Door_RF_Mirror_Spatial" type="Spatial" parent="Door_RF_Spatial"]
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.09372, 0.43595, 0.08436 )
@@ -657,7 +657,7 @@ mesh = ExtResource( 45 )
 mesh = ExtResource( 18 )
 
 [node name="Trunk_Spatial" type="Spatial" parent="Trunk_Bracket_Main_Spatial"]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.05000, 0.89677, 0.00000 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.05000, 0.89477, 0.00000 )
 
 [node name="Fog_Lights_Rear_Left_GLOBAL" type="MeshInstance" parent="Trunk_Bracket_Main_Spatial/Trunk_Spatial"]
 visible = false
