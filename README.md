@@ -1,5 +1,7 @@
 # 自车模型订阅仓库（Tesla Model 3 MCU2 / apviz）
 
+> **当前订阅状态：暂停分发。** 2027-01-01 在 Model 3 Intel MCU2（2026.26.200.11）上反馈 Cybertruck 无法正常显示、AE86 与 Harrier GR7 主体配色异常、Roadster 2 高清版车窗联动异常，现已从订阅清单移除上述模型。下文为上游原始说明与署名留档，不表示实车兼容。
+
 供 [MCU2-Model-Manager（车辆模型）](https://github.com/DooperJ/MCU2-Model-Manager) 订阅的自车模型仓库模板。
 把 [DooperJ/tesla-apviz-models](https://github.com/DooperJ/tesla-apviz-models) 的自车模型（如 F1 RB22 / SF-26）或你自己做的模型，
 按增量文件格式整理到这里，就能在车机「车辆模型 → 订阅」里添加本仓库链接并下载切换。
